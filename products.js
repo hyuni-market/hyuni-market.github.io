@@ -203799,5 +203799,27 @@ window.HYEONMARKET_DATA = {
       ],
       description: ['색상 · 아이보리 / 소라 / 브릭', '사이즈 · S / M / L / XL / XXL', 'S~XXL까지 나오는 아동 라인이에요. 키 기준으로 고르고, 통통한 아이라면 한 치수 크게 보세요.']
     },
+    {
+      id: 'oho-023',
+      brandId: 'oho',
+      brand: '오호',
+      name: '모찌반목폴라티',
+      itId: 'OH1243518',
+      releaseDate: '2026-11-10',
+      price: 13000,
+      categories: ['girl'],
+      itemType: 'top',
+      colors: ['블루', '머스타드', '아이보리', '그레이', '핑크'],
+      colorHex: { '블루': '#7fb2d9', '아이보리': '#f3ece0', '그레이': '#9a9a9a', '핑크': '#e9a7b8' },
+      sizes: ['S', 'M', 'L', 'XL', 'XXL'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1243518-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1243518-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1243518-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1243518-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1243518-3.webp'
+      ],
+      description: ['색상 · 블루 / 머스타드 / 아이보리 / 그레이 / 핑크', '사이즈 · S / M / L / XL / XXL', 'S~XXL까지 나오는 아동 라인이에요. 키 기준으로 고르고, 통통한 아이라면 한 치수 크게 보세요.']
+    },
   ]
 };
