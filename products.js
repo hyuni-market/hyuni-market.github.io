@@ -794,7 +794,7 @@ window.HYEONMARKET_DATA = {
       id: 'soye',
       name: '소예',
       nameEn: 'SOYE',
-      categories: ['girl'],
+      categories: ['girl', 'bebe'],
       sizeImage: 'assets/catalog/sizes/soye.jpg',
     },
     {
@@ -145280,6 +145280,1241 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/soye/1244280-1.webp'
       ],
       description: ['색상 · 크림 / 네이비 / 메란지', '사이즈 · XS / S / M / L / XL / JS']
+    },
+    {
+      id: 'soye-059',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베스너그세트',
+      itId: 'GN1248087',
+      releaseDate: '2026-12-02',
+      price: 29000,
+      categories: ['bebe'],
+      itemType: 'set',
+      colors: ['블루', '브라운'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-059-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-059-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-059-1.webp'
+      ],
+      description: ['색상 · 블루 / 브라운', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-060',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베마이벨세트-도트',
+      itId: 'GN1248086',
+      releaseDate: '2026-12-02',
+      price: 37000,
+      categories: ['bebe'],
+      itemType: 'set',
+      colors: ['도트'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-060-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-060-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-060-1.webp'
+      ],
+      description: ['색상 · 도트', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-061',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베마이벨세트',
+      itId: 'GN1248085',
+      releaseDate: '2026-12-02',
+      price: 38000,
+      categories: ['bebe'],
+      itemType: 'set',
+      colors: ['스트라이프'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-061-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-061-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-061-1.webp'
+      ],
+      description: ['색상 · 스트라이프', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-062',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베잉크블루머',
+      itId: 'GN1248084',
+      releaseDate: '2026-12-02',
+      price: 16000,
+      categories: ['bebe'],
+      itemType: 'bottom',
+      colors: ['푸시아핑크', '블루'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-062-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-062-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-062-1.webp'
+      ],
+      description: ['색상 · 푸시아핑크 / 블루', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-063',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베웜리버시블팬츠',
+      itId: 'GN1248083',
+      releaseDate: '2026-12-02',
+      price: 34000,
+      categories: ['bebe'],
+      itemType: 'bottom',
+      colors: ['엘로우', '블루', '브라운'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-063-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-063-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-063-1.webp'
+      ],
+      description: ['색상 · 엘로우 / 블루 / 브라운', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-064',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베브러쉬데님',
+      itId: 'GN1248082',
+      releaseDate: '2026-12-02',
+      price: 31000,
+      categories: ['bebe'],
+      itemType: 'bottom',
+      colors: ['중청', '진청'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-064-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-064-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-064-1.webp'
+      ],
+      description: ['색상 · 중청 / 진청', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-065',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베미떼팬츠',
+      itId: 'GN1248081',
+      releaseDate: '2026-12-02',
+      price: 16000,
+      categories: ['bebe'],
+      itemType: 'bottom',
+      colors: ['버터', '핑크', '메란지', '네이비'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-065-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-065-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-065-1.webp'
+      ],
+      description: ['색상 · 버터 / 핑크 / 메란지 / 네이비', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-066',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베마고팬츠',
+      itId: 'GN1248080',
+      releaseDate: '2026-12-02',
+      price: 18000,
+      categories: ['bebe'],
+      itemType: 'bottom',
+      colors: ['크림', '핑크', '검정', '브릭래드', '진블루'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-066-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-066-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-066-1.webp'
+      ],
+      description: ['색상 · 크림 / 핑크 / 검정 / 브릭래드 / 진블루', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-067',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베스웨터팬츠',
+      itId: 'GN1248079',
+      releaseDate: '2026-12-02',
+      price: 19000,
+      categories: ['bebe'],
+      itemType: 'bottom',
+      colors: ['크림', '살구', '블루', '버건디브라운'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-067-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-067-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-067-1.webp'
+      ],
+      description: ['색상 · 크림 / 살구 / 블루 / 버건디브라운', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-068',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베퍼지레깅스',
+      itId: 'GN1248078',
+      releaseDate: '2026-12-02',
+      price: 12000,
+      categories: ['bebe'],
+      itemType: 'bottom',
+      colors: ['보카베이지', '연밤', '차콜'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-068-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-068-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-068-1.webp'
+      ],
+      description: ['색상 · 보카베이지 / 연밤 / 차콜', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-069',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베베니레깅스',
+      itId: 'GN1248077',
+      releaseDate: '2026-12-02',
+      price: 12000,
+      categories: ['bebe'],
+      itemType: 'bottom',
+      colors: ['퍼플', '블루', '메란지'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-069-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-069-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-069-1.webp'
+      ],
+      description: ['색상 · 퍼플 / 블루 / 메란지', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-070',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베마리나립팬츠',
+      itId: 'GN1248076',
+      releaseDate: '2026-12-02',
+      price: 15000,
+      categories: ['bebe'],
+      itemType: 'bottom',
+      colors: ['베이지옐로우', '그레이소라', '차콜곤'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-070-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-070-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-070-1.webp'
+      ],
+      description: ['색상 · 베이지옐로우 / 그레이소라 / 차콜곤', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-071',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베베니룸퍼',
+      itId: 'GN1248075',
+      releaseDate: '2026-12-02',
+      price: 23000,
+      categories: ['bebe'],
+      itemType: 'homewear',
+      colors: ['퍼플', '블루', '메란지'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-071-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-071-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-071-1.webp'
+      ],
+      description: ['색상 · 퍼플 / 블루 / 메란지', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-072',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베핀콧스트라이프립티',
+      itId: 'GN1248074',
+      releaseDate: '2026-12-02',
+      price: 18000,
+      categories: ['bebe'],
+      itemType: 'top',
+      colors: ['블루', '차콜'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-072-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-072-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-072-1.webp'
+      ],
+      description: ['색상 · 블루 / 차콜', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-073',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베프레야프릴티',
+      itId: 'GN1248073',
+      releaseDate: '2026-12-02',
+      price: 18000,
+      categories: ['bebe'],
+      itemType: 'top',
+      colors: ['버터', '민트', '핑크'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-073-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-073-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-073-1.webp'
+      ],
+      description: ['색상 · 버터 / 민트 / 핑크', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-074',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베파우더티',
+      itId: 'GN1248072',
+      releaseDate: '2026-12-02',
+      price: 14000,
+      categories: ['bebe'],
+      itemType: 'top',
+      colors: ['옐로우', '그린', '브릭퍼플'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-074-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-074-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-074-1.webp'
+      ],
+      description: ['색상 · 옐로우 / 그린 / 브릭퍼플', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-075',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베잉크폴라',
+      itId: 'GN1248071',
+      releaseDate: '2026-12-02',
+      price: 13000,
+      categories: ['bebe'],
+      itemType: 'top',
+      colors: ['크림', '민트', '핑크', '소라'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-075-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-075-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-075-1.webp'
+      ],
+      description: ['색상 · 크림 / 민트 / 핑크 / 소라', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-076',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베롤롤스트라이프셔츠',
+      itId: 'GN1248070',
+      releaseDate: '2026-12-02',
+      price: 15000,
+      categories: ['bebe'],
+      itemType: 'top',
+      colors: ['아검줄', '와인줄', '블루바탕', '차콜바탕'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-076-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-076-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-076-1.webp'
+      ],
+      description: ['색상 · 아검줄 / 와인줄 / 블루바탕 / 차콜바탕', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-077',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베골지레그워머',
+      itId: 'GN1248067',
+      releaseDate: '2026-12-02',
+      price: 15000,
+      categories: ['bebe'],
+      itemType: 'acc',
+      subcat: 'sock',
+      colors: ['브릭브라운', '블루', '크림'],
+      sizes: ['프리'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-077-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-077-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-077-1.webp'
+      ],
+      description: ['색상 · 브릭브라운 / 블루 / 크림', '사이즈 · 프리']
+    },
+    {
+      id: 'soye-078',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베리움보넷',
+      itId: 'GN1248066',
+      releaseDate: '2026-12-02',
+      price: 21000,
+      categories: ['bebe'],
+      itemType: 'acc',
+      subcat: 'hat',
+      colors: ['메란', '브릭', '카멜베이지', '퍼플'],
+      sizes: ['프리'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-078-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-078-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-078-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-078-2.webp'
+      ],
+      description: ['색상 · 메란 / 브릭 / 카멜베이지 / 퍼플', '사이즈 · 프리']
+    },
+    {
+      id: 'soye-079',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베로우코트',
+      itId: 'GN1248065',
+      releaseDate: '2026-12-02',
+      price: 71000,
+      categories: ['bebe'],
+      itemType: 'outer',
+      colors: ['브라운'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-079-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-079-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-079-1.webp'
+      ],
+      description: ['색상 · 브라운', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-080',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베울리자켓',
+      itId: 'GN1248064',
+      releaseDate: '2026-12-02',
+      price: 69000,
+      categories: ['bebe'],
+      itemType: 'outer',
+      colors: ['베이지', '브라운'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-080-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-080-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-080-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-080-2.webp'
+      ],
+      description: ['색상 · 베이지 / 브라운', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-081',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베테디베스트',
+      itId: 'GN1248063',
+      releaseDate: '2026-12-02',
+      price: 25000,
+      categories: ['bebe'],
+      itemType: 'outer',
+      colors: ['크림', '브라운'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-081-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-081-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-081-1.webp'
+      ],
+      description: ['색상 · 크림 / 브라운', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-082',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베스플레원피스',
+      itId: 'GN1248062',
+      releaseDate: '2026-12-02',
+      price: 48000,
+      categories: ['bebe'],
+      itemType: 'dress',
+      colors: ['아이', '노랑'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-082-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-082-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-082-1.webp'
+      ],
+      description: ['색상 · 아이 / 노랑', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-083',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베코지리브팬츠',
+      itId: 'GN1248061',
+      releaseDate: '2026-12-02',
+      price: 21000,
+      categories: ['bebe'],
+      itemType: 'bottom',
+      colors: ['아이', '핑크', '버터', '블루', '먹색'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-083-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-083-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-083-1.webp'
+      ],
+      description: ['색상 · 아이 / 핑크 / 버터 / 블루 / 먹색', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-084',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베소프트골지폴라',
+      itId: 'GN1248060',
+      releaseDate: '2026-12-02',
+      price: 22000,
+      categories: ['bebe'],
+      itemType: 'top',
+      colors: ['핑크', '딥브라운', '옐로우', '틸블루', '네이비'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-084-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-084-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-084-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-084-2.webp'
+      ],
+      description: ['색상 · 핑크 / 딥브라운 / 옐로우 / 틸블루 / 네이비', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-085',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베헤리티지케이블',
+      itId: 'GN1248059',
+      releaseDate: '2026-12-02',
+      price: 38000,
+      categories: ['bebe'],
+      itemType: 'top',
+      colors: ['핑크', '그레이', '블루'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-085-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-085-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-085-1.webp'
+      ],
+      description: ['색상 · 핑크 / 그레이 / 블루', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-086',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베소울라운드',
+      itId: 'GN1248058',
+      releaseDate: '2026-12-02',
+      price: 35000,
+      categories: ['bebe'],
+      itemType: 'top',
+      colors: ['그레이', '민트', '블루'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-086-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-086-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-086-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-086-2.webp'
+      ],
+      description: ['색상 · 그레이 / 민트 / 블루', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-087',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베소울가디건',
+      itId: 'GN1248057',
+      releaseDate: '2026-12-02',
+      price: 41000,
+      categories: ['bebe'],
+      itemType: 'top',
+      colors: ['아이', '핑크', '소라'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-087-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-087-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-087-1.webp'
+      ],
+      description: ['색상 · 아이 / 핑크 / 소라', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-088',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베멜로우블루머',
+      itId: 'GN1248056',
+      releaseDate: '2026-12-02',
+      price: 31000,
+      categories: ['bebe'],
+      itemType: 'bottom',
+      colors: ['오트멜론', '그레이', '네이비'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-088-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-088-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-088-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-088-2.webp'
+      ],
+      description: ['색상 · 오트멜론 / 그레이 / 네이비', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-089',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베스노우블로썸니트',
+      itId: 'GN1248055',
+      releaseDate: '2026-12-02',
+      price: 36000,
+      categories: ['bebe'],
+      itemType: 'top',
+      colors: ['크레', '크먹', '파밤'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-089-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-089-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-089-1.webp'
+      ],
+      description: ['색상 · 크레 / 크먹 / 파밤', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-090',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베멜로우부클가디건',
+      itId: 'GN1248054',
+      releaseDate: '2026-12-02',
+      price: 46000,
+      categories: ['bebe'],
+      itemType: 'top',
+      colors: ['오트멜론', '진베이지', '브라운', '네이비'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-090-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-090-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-090-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-090-2.webp'
+      ],
+      description: ['색상 · 오트멜론 / 진베이지 / 브라운 / 네이비', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-091',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베립레깅스',
+      itId: 'GN1234257',
+      releaseDate: '2026-09-30',
+      price: 12000,
+      categories: ['bebe'],
+      itemType: 'bottom',
+      colors: ['크림', '블루', '브라운', '차콜'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-091-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-091-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-091-1.webp'
+      ],
+      description: ['색상 · 크림 / 블루 / 브라운 / 차콜', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-092',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베스트라이프붐세트',
+      itId: 'GN1234256',
+      releaseDate: '2026-09-30',
+      price: 36000,
+      categories: ['bebe'],
+      itemType: 'set',
+      colors: ['브라운', '핑크'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-092-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-092-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-092-1.webp'
+      ],
+      description: ['색상 · 브라운 / 핑크', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-093',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베쿠키팬츠',
+      itId: 'GN1234255',
+      releaseDate: '2026-09-30',
+      price: 27000,
+      categories: ['bebe'],
+      itemType: 'bottom',
+      colors: ['핑크', '민트', '블루', '꽃'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-093-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-093-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-093-1.webp'
+      ],
+      description: ['색상 · 핑크 / 민트 / 블루 / 꽃', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-094',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베세이팬츠',
+      itId: 'GN1234254',
+      releaseDate: '2026-09-30',
+      price: 14000,
+      categories: ['bebe'],
+      itemType: 'bottom',
+      colors: ['옐로우', '핑크'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-094-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-094-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-094-1.webp'
+      ],
+      description: ['색상 · 옐로우 / 핑크', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-095',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베도티블루머',
+      itId: 'GN1234253',
+      releaseDate: '2026-09-30',
+      price: 13000,
+      categories: ['bebe'],
+      itemType: 'bottom',
+      colors: ['크림', '네이비'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-095-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-095-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-095-1.webp'
+      ],
+      description: ['색상 · 크림 / 네이비', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-096',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베깅엄블루머',
+      itId: 'GN1234252',
+      releaseDate: '2026-09-30',
+      price: 22000,
+      categories: ['bebe'],
+      itemType: 'bottom',
+      colors: ['옐로우', '블루', '핑크'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-096-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-096-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-096-1.webp'
+      ],
+      description: ['색상 · 옐로우 / 블루 / 핑크', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-097',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베듀스트라이프레깅스',
+      itId: 'GN1234251',
+      releaseDate: '2026-09-30',
+      price: 14000,
+      categories: ['bebe'],
+      itemType: 'bottom',
+      colors: ['브라운', '네이비'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-097-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-097-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-097-1.webp'
+      ],
+      description: ['색상 · 브라운 / 네이비', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-098',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베듀스트라이프바디슈트',
+      itId: 'GN1234250',
+      releaseDate: '2026-09-30',
+      price: 21000,
+      categories: ['bebe'],
+      itemType: 'homewear',
+      colors: ['브라운', '네이비'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-098-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-098-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-098-1.webp'
+      ],
+      description: ['색상 · 브라운 / 네이비', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-099',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베레이크체크원피스',
+      itId: 'GN1234249',
+      releaseDate: '2026-09-30',
+      price: 34000,
+      categories: ['bebe'],
+      itemType: 'dress',
+      colors: ['네이비', '레드'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-099-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-099-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-099-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-099-2.webp'
+      ],
+      description: ['색상 · 네이비 / 레드', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-100',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베피버가디건',
+      itId: 'GN1234248',
+      releaseDate: '2026-09-30',
+      price: 36000,
+      categories: ['bebe'],
+      itemType: 'top',
+      colors: ['크림', '옐로우', '틸블루'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-100-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-100-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-100-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-100-2.webp'
+      ],
+      description: ['색상 · 크림 / 옐로우 / 틸블루', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-101',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베엘리울골지가디건',
+      itId: 'GN1234247',
+      releaseDate: '2026-09-30',
+      price: 37000,
+      categories: ['bebe'],
+      itemType: 'top',
+      colors: ['러지크림', '핑크', '민트', '브릭레드', '브라운'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-101-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-101-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-101-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-101-2.webp'
+      ],
+      description: ['색상 · 러지크림 / 핑크 / 민트 / 브릭레드 / 브라운', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-102',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베베이직캐시가디건',
+      itId: 'GN1234246',
+      releaseDate: '2026-09-30',
+      price: 38000,
+      categories: ['bebe'],
+      itemType: 'top',
+      colors: ['아이', '그레이', '인핑', '카멜베이지'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-102-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-102-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-102-1.webp'
+      ],
+      description: ['색상 · 아이 / 그레이 / 인핑 / 카멜베이지', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-103',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베버튼울캐시R',
+      itId: 'GN1234245',
+      releaseDate: '2026-09-30',
+      price: 35000,
+      categories: ['bebe'],
+      itemType: 'top',
+      colors: ['크림', '블루', '옐로우', '그레이'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-103-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-103-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-103-1.webp'
+      ],
+      description: ['색상 · 크림 / 블루 / 옐로우 / 그레이', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-104',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베모리룸퍼',
+      itId: 'GN1234244',
+      releaseDate: '2026-09-30',
+      price: 27000,
+      categories: ['bebe'],
+      itemType: 'homewear',
+      colors: ['브릭', '블루', '카키'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-104-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-104-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-104-1.webp'
+      ],
+      description: ['색상 · 브릭 / 블루 / 카키', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-105',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베마일로울캐시R',
+      itId: 'GN1234243',
+      releaseDate: '2026-09-30',
+      price: 35000,
+      categories: ['bebe'],
+      itemType: 'top',
+      colors: ['아이', '핑크', '브릭레드', '네이비'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-105-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-105-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-105-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-105-2.webp'
+      ],
+      description: ['색상 · 아이 / 핑크 / 브릭레드 / 네이비', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-106',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베알토체크자켓',
+      itId: 'GN1234242',
+      releaseDate: '2026-09-30',
+      price: 52000,
+      categories: ['bebe'],
+      itemType: 'outer',
+      colors: ['네이비체크'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-106-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-106-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-106-1.webp'
+      ],
+      description: ['색상 · 네이비체크', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-107',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베프림베스트',
+      itId: 'GN1234241',
+      releaseDate: '2026-09-30',
+      price: 48000,
+      categories: ['bebe'],
+      itemType: 'outer',
+      colors: ['크림'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-107-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-107-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-107-1.webp'
+      ],
+      description: ['색상 · 크림', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-108',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베로샤프릴스커트',
+      itId: 'GN1234240',
+      releaseDate: '2026-09-30',
+      price: 58000,
+      categories: ['bebe'],
+      itemType: 'bottom',
+      colors: ['크림', '핑크'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-108-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-108-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-108-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-108-2.webp'
+      ],
+      description: ['색상 · 크림 / 핑크', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-109',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베포인트패딩스커트',
+      itId: 'GN1234239',
+      releaseDate: '2026-09-30',
+      price: 30000,
+      categories: ['bebe'],
+      itemType: 'bottom',
+      colors: ['크림', '브라운'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-109-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-109-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-109-1.webp'
+      ],
+      description: ['색상 · 크림 / 브라운', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-110',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베폴스트라이프패치티',
+      itId: 'GN1234238',
+      releaseDate: '2026-09-30',
+      price: 23000,
+      categories: ['bebe'],
+      itemType: 'top',
+      colors: ['핑크', '네이비'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-110-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-110-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-110-1.webp'
+      ],
+      description: ['색상 · 핑크 / 네이비', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-111',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베샤이레글런티',
+      itId: 'GN1234237',
+      releaseDate: '2026-09-30',
+      price: 17000,
+      categories: ['bebe'],
+      itemType: 'top',
+      colors: ['겨자', '블루'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-111-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-111-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-111-1.webp'
+      ],
+      description: ['색상 · 겨자 / 블루', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-112',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베바이오셔링티',
+      itId: 'GN1234236',
+      releaseDate: '2026-09-30',
+      price: 15000,
+      categories: ['bebe'],
+      itemType: 'top',
+      colors: ['연베이지', '블루', '딥네이비'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-112-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-112-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-112-1.webp'
+      ],
+      description: ['색상 · 연베이지 / 블루 / 딥네이비', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-113',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베랩스트라이프티셔츠',
+      itId: 'GN1234235',
+      releaseDate: '2026-09-30',
+      price: 14000,
+      categories: ['bebe'],
+      itemType: 'top',
+      colors: ['메란지', '브라운', '레드'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-113-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-113-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-113-1.webp'
+      ],
+      description: ['색상 · 메란지 / 브라운 / 레드', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-114',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베그라운드티',
+      itId: 'GN1234234',
+      releaseDate: '2026-09-30',
+      price: 13000,
+      categories: ['bebe'],
+      itemType: 'top',
+      colors: ['크림베이지', '핑크', '브라운', '블루'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-114-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-114-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-114-1.webp'
+      ],
+      description: ['색상 · 크림베이지 / 핑크 / 브라운 / 블루', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-115',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베필로블라우스',
+      itId: 'GN1234233',
+      releaseDate: '2026-09-30',
+      price: 31000,
+      categories: ['bebe'],
+      itemType: 'top',
+      colors: ['아이'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-115-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-115-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-115-1.webp'
+      ],
+      description: ['색상 · 아이', '사이즈 · 12M / 18M']
+    },
+    {
+      id: 'soye-116',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베테리보넷',
+      itId: 'GN1234232',
+      releaseDate: '2026-09-30',
+      price: 10000,
+      categories: ['bebe'],
+      itemType: 'acc',
+      subcat: 'hat',
+      colors: ['크림', '핑크', '네이비'],
+      sizes: ['프리'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-116-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-116-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-116-1.webp'
+      ],
+      description: ['색상 · 크림 / 핑크 / 네이비', '사이즈 · 프리']
+    },
+    {
+      id: 'soye-117',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베리버빕',
+      itId: 'GN1234231',
+      releaseDate: '2026-09-30',
+      price: 13000,
+      categories: ['bebe'],
+      itemType: 'goods',
+      colors: ['크림', '핑크', '그레이시블루', '메란지', '카멜브라운', '네이비'],
+      sizes: ['프리'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-117-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-117-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-117-1.webp'
+      ],
+      description: ['색상 · 크림 / 핑크 / 그레이시블루 / 메란지 / 카멜브라운 / 네이비', '사이즈 · 프리']
+    },
+    {
+      id: 'soye-118',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베미뇽보넷(방울)',
+      itId: 'GN1234230',
+      releaseDate: '2026-09-30',
+      price: 20000,
+      categories: ['bebe'],
+      itemType: 'acc',
+      subcat: 'hat',
+      colors: ['네이비', '블루', '크림'],
+      sizes: ['프리'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-118-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-118-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-118-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-118-2.webp'
+      ],
+      description: ['색상 · 네이비 / 블루 / 크림', '사이즈 · 프리']
+    },
+    {
+      id: 'soye-119',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베모모보넷',
+      itId: 'GN1234229',
+      releaseDate: '2026-09-30',
+      price: 17000,
+      categories: ['bebe'],
+      itemType: 'acc',
+      subcat: 'hat',
+      colors: ['네이비', '브라운', '아이', '핑크'],
+      sizes: ['프리'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-119-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-119-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-119-1.webp'
+      ],
+      description: ['색상 · 네이비 / 브라운 / 아이 / 핑크', '사이즈 · 프리']
+    },
+    {
+      id: 'soye-120',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베이비타이즈',
+      itId: 'GN1248069',
+      releaseDate: '2026-12-02',
+      price: 12000,
+      categories: ['bebe'],
+      itemType: 'acc',
+      subcat: 'sock',
+      colors: ['버터', '레드', '핑크', '블루', '네이비', '차콜'],
+      sizes: ['S(100~120)', 'M(120~140)'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-120-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-120-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-120-1.webp'
+      ],
+      description: ['색상 · 버터 / 레드 / 핑크 / 블루 / 네이비 / 차콜', '사이즈 · S(100~120) / M(120~140)', 'S 총기장 52cm · 발바닥 100~120 / M 총기장 60cm · 발바닥 120~140']
+    },
+    {
+      id: 'soye-121',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베이비베이직삭스',
+      itId: 'GN1248068',
+      releaseDate: '2026-12-02',
+      price: 6400,
+      categories: ['bebe'],
+      itemType: 'acc',
+      subcat: 'sock',
+      colors: ['네이비', '민트', '소라', '오렌지', '크림', '핑크'],
+      sizes: ['S(100~120)', 'M(120~140)'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-121-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-121-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-121-1.webp'
+      ],
+      description: ['색상 · 네이비 / 민트 / 소라 / 오렌지 / 크림 / 핑크', '사이즈 · S(100~120) / M(120~140)']
+    },
+    {
+      id: 'soye-122',
+      brandId: 'soye',
+      brand: '소예',
+      name: '베베모니데님블루머',
+      itId: 'GN1234258',
+      releaseDate: '2026-09-30',
+      price: 22000,
+      categories: ['bebe'],
+      itemType: 'bottom',
+      colors: ['데님'],
+      sizes: ['12M', '18M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-122-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-122-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/soye/soye-122-1.webp'
+      ],
+      description: ['색상 · 데님', '사이즈 · 12M / 18M']
     },
     {
       id: 'aosta-001',
