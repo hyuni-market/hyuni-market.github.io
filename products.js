@@ -95635,17 +95635,10 @@ window.HYEONMARKET_DATA = {
       itemType: 'outer',
       colors: ['딸기', '도트', '단가라'],
       sizes: ['XS', 'S', 'M', 'L', 'XL'],
-      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/020-t.webp',
-      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/020-1.webp',
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248140-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248140-1.webp',
       detailImages: [
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/020-1.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/020-2.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/020-3.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/020-4.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/020-5.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/020-6.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/020-7.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/020-8.webp'
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248140-1.webp'
       ],
       description: ['색상 · 딸기 / 도트 / 단가라', '사이즈 · XS / S / M / L / XL']
     },
