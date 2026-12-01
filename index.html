@@ -792,7 +792,7 @@
 })();
 </script>
 
-<script src="products.js?v=202612012120"></script>
+<script src="products.js?v=202612012134"></script>
 <script>
 (function () {
   'use strict';
@@ -826,7 +826,7 @@
     });
   }
   /* 출시일 라벨 -----------------------------------------------------------
-     · 오늘(한국 시간) 출시 상품  → 'M/D 신상'
+     · 오늘(한국 시간) 또는 그 이후 출시 상품 → 'M/D 신상'  (미리 올려 둔 내일 신상도 오늘부터 보여요)
      · 아래 브랜드의 지난 출시 상품 → 'M/D'  (날짜가 지나면 신상만 빠지고 날짜가 남아요)
      products.js에 박아 둔 글자 대신 releaseDate로 그때그때 계산해서, 내일이 되어도
      코드를 고치지 않아도 자동으로 바뀝니다. */
@@ -841,7 +841,8 @@
     'koenko': 1,       // 코엔코
     'nounou': 1,       // 누누
     'aoyu': 1,         // 아오유
-    'dajoa': 1         // 다조아
+    'dajoa': 1,        // 다조아
+    'soye': 1          // 소예
   };
   /* 기기 시간대와 상관없이 한국(Asia/Seoul) 기준 오늘 날짜 */
   function todayKST() {
@@ -855,7 +856,7 @@
     var rd = p.releaseDate || '';
     if (!/^\d{4}-\d{2}-\d{2}$/.test(rd)) return null;
     var t = todayKST();
-    if (rd === t) return { text: monthDay(rd) + ' 신상', cls: 'badge badge-new' };
+    if (rd >= t) return { text: monthDay(rd) + ' 신상', cls: 'badge badge-new' };
     if (rd < t && RELEASE_DATE_BRANDS[p.brandId]) return { text: monthDay(rd), cls: 'badge badge-date' };
     return null;
   }
