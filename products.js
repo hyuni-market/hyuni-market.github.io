@@ -200613,7 +200613,7 @@ window.HYEONMARKET_DATA = {
       brand: '미니진-성인공구(12월4일까지진행)',
       name: '쌍쌍맨투맨',
       releaseDate: '2026-11-27',
-      price: 20500,
+      price: 19900,
       categories: ['groupbuy'],
       itemType: 'top',
       colors: ['검정', '메란지'],
