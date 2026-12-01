@@ -1150,6 +1150,23 @@ window.HYEONMARKET_DATA = {
       categories: ['groupbuy'],
       sizeNote: '성인 프리(44~100) 상품이에요. 12월 4일까지만 진행하고, 마감 후 평일 3~5일(리오더 시 1주 추가) 걸려요.',
     },
+    {
+      id: 'oho',
+      name: '오호',
+      nameEn: 'OHO',
+      categories: ['girl'],
+      sizeTable: {
+        columns: ['사이즈', '키', '참고'],
+        rows: [
+          ['S', '85~95cm', '돌 지나 3~4세'],
+          ['M', '95~105cm', '4~5세'],
+          ['L', '100~110cm', '5~6세'],
+          ['XL', '110~120cm', '모델 117cm·19kg 착용'],
+          ['XXL', '120~130cm', '7~9세']
+        ]
+      },
+      sizeNote: '키 기준으로 고르시고, 통통한 아이라면 한 치수 크게 보세요. 모델 착용 기준(117cm·19kg → XL)으로 맞춘 참고표예요.',
+    },
   ],
 
   products: [
@@ -95645,17 +95662,12 @@ window.HYEONMARKET_DATA = {
       colors: ['레드', '청록', '브라운'],
       colorHex: { '레드': '#b23a48', '브라운': '#7b5640' },
       sizes: ['XS', 'S', 'M', 'L', 'XL'],
-      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/021-t.webp',
-      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/021-1.webp',
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248141-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248141-1.webp',
       detailImages: [
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/021-1.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/021-2.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/021-3.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/021-4.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/021-5.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/021-6.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/021-7.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/021-8.webp'
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248141-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248141-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248141-3.webp'
       ],
       description: ['색상 · 레드 / 청록 / 브라운', '사이즈 · XS / S / M / L / XL']
     },
@@ -95672,17 +95684,10 @@ window.HYEONMARKET_DATA = {
       colors: ['베이지', '머스타드', '레드'],
       colorHex: { '베이지': '#d8c3a5', '머스타드': '#d5a93f', '레드': '#b23a48' },
       sizes: ['XS', 'S', 'M', 'L', 'XL'],
-      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/022-t.webp',
-      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/022-1.webp',
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248142-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248142-1.webp',
       detailImages: [
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/022-1.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/022-2.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/022-3.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/022-4.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/022-5.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/022-6.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/022-7.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/022-8.webp'
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248142-1.webp'
       ],
       description: ['색상 · 베이지 / 머스타드 / 레드', '사이즈 · XS / S / M / L / XL']
     },
@@ -95699,17 +95704,12 @@ window.HYEONMARKET_DATA = {
       colors: ['레드', '그린'],
       colorHex: { '레드': '#b23a48', '그린': '#6f9e74' },
       sizes: ['XS', 'S', 'M', 'L', 'XL'],
-      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/023-t.webp',
-      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/023-1.webp',
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248143-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248143-1.webp',
       detailImages: [
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/023-1.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/023-2.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/023-3.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/023-4.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/023-5.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/023-6.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/023-7.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/023-8.webp'
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248143-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248143-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248143-3.webp'
       ],
       description: ['색상 · 레드 / 그린', '사이즈 · XS / S / M / L / XL']
     },
@@ -95726,17 +95726,12 @@ window.HYEONMARKET_DATA = {
       colors: ['레드', '브라운'],
       colorHex: { '레드': '#b23a48', '브라운': '#7b5640' },
       sizes: ['XS', 'S', 'M', 'L', 'XL'],
-      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/024-t.webp',
-      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/024-1.webp',
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248144-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248144-1.webp',
       detailImages: [
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/024-1.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/024-2.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/024-3.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/024-4.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/024-5.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/024-6.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/024-7.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/024-8.webp'
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248144-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248144-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248144-3.webp'
       ],
       description: ['색상 · 레드 / 브라운', '사이즈 · XS / S / M / L / XL']
     },
@@ -95753,17 +95748,10 @@ window.HYEONMARKET_DATA = {
       colors: ['아검', '레드'],
       colorHex: { '레드': '#b23a48' },
       sizes: ['XS', 'S', 'M', 'L', 'XL'],
-      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/025-t.webp',
-      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/025-1.webp',
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248145-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248145-1.webp',
       detailImages: [
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/025-1.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/025-2.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/025-3.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/025-4.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/025-5.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/025-6.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/025-7.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/025-8.webp'
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248145-1.webp'
       ],
       description: ['색상 · 아검 / 레드', '사이즈 · XS / S / M / L / XL']
     },
@@ -95779,17 +95767,10 @@ window.HYEONMARKET_DATA = {
       itemType: 'bottom',
       colors: ['검정ST', '와인ST'],
       sizes: ['XS', 'S', 'M', 'L', 'XL'],
-      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/026-t.webp',
-      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/026-1.webp',
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248146-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248146-1.webp',
       detailImages: [
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/026-1.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/026-2.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/026-3.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/026-4.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/026-5.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/026-6.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/026-7.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/026-8.webp'
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248146-1.webp'
       ],
       description: ['색상 · 검정ST / 와인ST', '사이즈 · XS / S / M / L / XL']
     },
@@ -95805,17 +95786,12 @@ window.HYEONMARKET_DATA = {
       itemType: 'outer',
       colors: ['검정ST', '와인ST'],
       sizes: ['XS', 'S', 'M', 'L', 'XL'],
-      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/027-t.webp',
-      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/027-1.webp',
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248147-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248147-1.webp',
       detailImages: [
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/027-1.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/027-2.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/027-3.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/027-4.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/027-5.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/027-6.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/027-7.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/027-8.webp'
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248147-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248147-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248147-3.webp'
       ],
       description: ['색상 · 검정ST / 와인ST', '사이즈 · XS / S / M / L / XL']
     },
@@ -95832,17 +95808,14 @@ window.HYEONMARKET_DATA = {
       colors: ['아이', '브라운'],
       colorHex: { '브라운': '#7b5640' },
       sizes: ['XS', 'S', 'M', 'L', 'XL'],
-      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/028-t.webp',
-      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/028-1.webp',
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248148-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248148-1.webp',
       detailImages: [
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/028-1.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/028-2.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/028-3.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/028-4.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/028-5.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/028-6.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/028-7.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/028-8.webp'
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248148-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248148-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248148-3.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248148-4.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248148-5.webp'
       ],
       description: ['색상 · 아이 / 브라운', '사이즈 · XS / S / M / L / XL']
     },
@@ -95859,17 +95832,12 @@ window.HYEONMARKET_DATA = {
       colors: ['아이', '브라운'],
       colorHex: { '브라운': '#7b5640' },
       sizes: ['S', 'M'],
-      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/029-t.webp',
-      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/029-1.webp',
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248149-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248149-1.webp',
       detailImages: [
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/029-1.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/029-2.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/029-3.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/029-4.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/029-5.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/029-6.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/029-7.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/029-8.webp'
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248149-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248149-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248149-3.webp'
       ],
       description: ['색상 · 아이 / 브라운', '사이즈 · S / M']
     },
@@ -95886,17 +95854,12 @@ window.HYEONMARKET_DATA = {
       colors: ['아검', '레드'],
       colorHex: { '레드': '#b23a48' },
       sizes: ['XS', 'S', 'M', 'L', 'XL'],
-      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/030-t.webp',
-      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/030-1.webp',
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248151-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248151-1.webp',
       detailImages: [
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/030-1.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/030-2.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/030-3.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/030-4.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/030-5.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/030-6.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/030-7.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/030-8.webp'
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248151-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248151-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248151-3.webp'
       ],
       description: ['색상 · 아검 / 레드', '사이즈 · XS / S / M / L / XL']
     },
@@ -95912,17 +95875,10 @@ window.HYEONMARKET_DATA = {
       itemType: 'bottom',
       colors: ['도트', '스트라이프'],
       sizes: ['S', 'M'],
-      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/031-t.webp',
-      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/031-1.webp',
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248150-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248150-1.webp',
       detailImages: [
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/031-1.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/031-2.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/031-3.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/031-4.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/031-5.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/031-6.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/031-7.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/031-8.webp'
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248150-1.webp'
       ],
       description: ['색상 · 도트 / 스트라이프', '사이즈 · S / M']
     },
@@ -95939,17 +95895,10 @@ window.HYEONMARKET_DATA = {
       colors: ['소라', '핑크'],
       colorHex: { '소라': '#8fc4dd', '핑크': '#e9a7b8' },
       sizes: ['XS', 'S', 'M', 'L', 'XL'],
-      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/032-t.webp',
-      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/032-1.webp',
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248152-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248152-1.webp',
       detailImages: [
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/032-1.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/032-2.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/032-3.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/032-4.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/032-5.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/032-6.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/032-7.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/032-8.webp'
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248152-1.webp'
       ],
       description: ['색상 · 소라 / 핑크', '사이즈 · XS / S / M / L / XL']
     },
@@ -95965,17 +95914,12 @@ window.HYEONMARKET_DATA = {
       itemType: 'etc',
       colors: ['도트', '사과'],
       sizes: ['S', 'M'],
-      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/033-t.webp',
-      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/033-1.webp',
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248153-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248153-1.webp',
       detailImages: [
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/033-1.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/033-2.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/033-3.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/033-4.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/033-5.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/033-6.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/033-7.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/033-8.webp'
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248153-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248153-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248153-3.webp'
       ],
       description: ['색상 · 도트 / 사과', '사이즈 · S / M']
     },
@@ -95991,17 +95935,10 @@ window.HYEONMARKET_DATA = {
       itemType: 'top',
       colors: ['브라운바닥', '하트'],
       sizes: ['XS', 'S', 'M', 'L', 'XL'],
-      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/034-t.webp',
-      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/034-1.webp',
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248154-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248154-1.webp',
       detailImages: [
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/034-1.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/034-2.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/034-3.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/034-4.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/034-5.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/034-6.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/034-7.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/034-8.webp'
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248154-1.webp'
       ],
       description: ['색상 · 브라운바닥 / 하트', '사이즈 · XS / S / M / L / XL']
     },
@@ -96018,17 +95955,10 @@ window.HYEONMARKET_DATA = {
       colors: ['브라운', '퍼플'],
       colorHex: { '브라운': '#7b5640', '퍼플': '#9b7fbf' },
       sizes: ['XS', 'S', 'M', 'L', 'XL'],
-      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/035-t.webp',
-      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/035-1.webp',
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248155-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248155-1.webp',
       detailImages: [
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/035-1.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/035-2.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/035-3.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/035-4.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/035-5.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/035-6.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/035-7.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/035-8.webp'
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248155-1.webp'
       ],
       description: ['색상 · 브라운 / 퍼플', '사이즈 · XS / S / M / L / XL']
     },
@@ -96045,17 +95975,10 @@ window.HYEONMARKET_DATA = {
       colors: ['베이지', '머스타드', '레드'],
       colorHex: { '베이지': '#d8c3a5', '머스타드': '#d5a93f', '레드': '#b23a48' },
       sizes: ['XS', 'S', 'M', 'L', 'XL'],
-      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/036-t.webp',
-      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/036-1.webp',
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248156-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248156-1.webp',
       detailImages: [
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/036-1.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/036-2.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/036-3.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/036-4.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/036-5.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/036-6.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/036-7.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/036-8.webp'
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248156-1.webp'
       ],
       description: ['색상 · 베이지 / 머스타드 / 레드', '사이즈 · XS / S / M / L / XL']
     },
@@ -96071,17 +95994,12 @@ window.HYEONMARKET_DATA = {
       itemType: 'bottom',
       colors: ['도트', '체크'],
       sizes: ['S', 'M'],
-      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/038-t.webp',
-      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/038-1.webp',
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248157-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248157-1.webp',
       detailImages: [
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/038-1.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/038-2.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/038-3.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/038-4.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/038-5.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/038-6.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/038-7.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/038-8.webp'
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248157-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248157-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248157-3.webp'
       ],
       description: ['색상 · 도트 / 체크', '사이즈 · S / M']
     },
@@ -96097,17 +96015,10 @@ window.HYEONMARKET_DATA = {
       itemType: 'top',
       colors: ['아이', '퍼플ST'],
       sizes: ['XS', 'S', 'M', 'L', 'XL'],
-      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/039-t.webp',
-      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/039-1.webp',
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248158-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248158-1.webp',
       detailImages: [
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/039-1.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/039-2.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/039-3.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/039-4.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/039-5.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/039-6.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/039-7.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/039-8.webp'
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248158-1.webp'
       ],
       description: ['색상 · 아이 / 퍼플ST', '사이즈 · XS / S / M / L / XL']
     },
@@ -96123,17 +96034,12 @@ window.HYEONMARKET_DATA = {
       itemType: 'etc',
       colors: ['하트', '호피'],
       sizes: ['S', 'M'],
-      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/044-t.webp',
-      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/044-1.webp',
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248159-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248159-1.webp',
       detailImages: [
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/044-1.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/044-2.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/044-3.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/044-4.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/044-5.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/044-6.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/044-7.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/044-8.webp'
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248159-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248159-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248159-3.webp'
       ],
       description: ['색상 · 하트 / 호피', '사이즈 · S / M']
     },
@@ -96149,17 +96055,12 @@ window.HYEONMARKET_DATA = {
       itemType: 'etc',
       colors: ['하트', '도트'],
       sizes: ['S', 'M'],
-      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/045-t.webp',
-      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/045-1.webp',
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248160-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248160-1.webp',
       detailImages: [
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/045-1.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/045-2.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/045-3.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/045-4.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/045-5.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/045-6.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/045-7.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/045-8.webp'
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248160-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248160-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248160-3.webp'
       ],
       description: ['색상 · 하트 / 도트', '사이즈 · S / M']
     },
@@ -96176,17 +96077,10 @@ window.HYEONMARKET_DATA = {
       colors: ['레드', '그린', '카키브라운'],
       colorHex: { '레드': '#b23a48', '그린': '#6f9e74' },
       sizes: ['S', 'M'],
-      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/046-t.webp',
-      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/046-1.webp',
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248161-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248161-1.webp',
       detailImages: [
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/046-1.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/046-2.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/046-3.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/046-4.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/046-5.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/046-6.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/046-7.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/046-8.webp'
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248161-1.webp'
       ],
       description: ['색상 · 레드 / 그린 / 카키브라운', '사이즈 · S / M']
     },
@@ -96202,17 +96096,10 @@ window.HYEONMARKET_DATA = {
       itemType: 'etc',
       colors: ['딸기', '하트'],
       sizes: ['S', 'M'],
-      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/047-t.webp',
-      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/047-1.webp',
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248162-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248162-1.webp',
       detailImages: [
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/047-1.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/047-2.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/047-3.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/047-4.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/047-5.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/047-6.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/047-7.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/047-8.webp'
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248162-1.webp'
       ],
       description: ['색상 · 딸기 / 하트', '사이즈 · S / M']
     },
@@ -96229,17 +96116,12 @@ window.HYEONMARKET_DATA = {
       colors: ['핑크', '베이지'],
       colorHex: { '핑크': '#e9a7b8', '베이지': '#d8c3a5' },
       sizes: ['S', 'M'],
-      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/051-t.webp',
-      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/051-1.webp',
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248163-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248163-1.webp',
       detailImages: [
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/051-1.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/051-2.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/051-3.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/051-4.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/051-5.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/051-6.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/051-7.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/051-8.webp'
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248163-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248163-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248163-3.webp'
       ],
       description: ['색상 · 핑크 / 베이지', '사이즈 · S / M']
     },
@@ -96256,17 +96138,12 @@ window.HYEONMARKET_DATA = {
       colors: ['레드', '베이지'],
       colorHex: { '레드': '#b23a48', '베이지': '#d8c3a5' },
       sizes: ['S', 'M'],
-      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/052-t.webp',
-      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/052-1.webp',
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248164-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248164-1.webp',
       detailImages: [
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/052-1.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/052-2.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/052-3.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/052-4.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/052-5.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/052-6.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/052-7.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-8/main/catalog/mybebe/052-8.webp'
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248164-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248164-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/mybebe/1248164-3.webp'
       ],
       description: ['색상 · 레드 / 베이지', '사이즈 · S / M']
     },
@@ -202894,6 +202771,1040 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/minijin/minijin-040-6.webp'
       ],
       description: ['색상 · 크림 / 핑크 / 검정', '사이즈 · 성인프리 (44-99 추천)', '실측 · 허리 31 / 힙 64 / 밑위 33 / 허벅지 37 / 종아리 28 / 총장 102 / 밑단 13', '도톰하게 나온 편안한 팬츠예요.', '12월 4일까지만 진행하는 상품이에요 · 마감 후 평일 3~5일(리오더 시 1주 추가)']
+    },
+    {
+      id: 'eji-133',
+      brandId: 'eji',
+      brand: '이지아이',
+      name: '이지방수방한부츠',
+      itId: 'GN1247946',
+      releaseDate: '2026-12-01',
+      price: 29000,
+      categories: ['acc'],
+      itemType: 'boot',
+      subcat: 'boot',
+      colors: ['블랙', '카키'],
+      colorHex: { '블랙': '#2f2b28', '카키': '#8a8a63' },
+      sizes: ['160', '170', '180', '190', '200', '210', '220', '230'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/eji/1247946-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/eji/1247946-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/eji/1247946-1.webp'
+      ],
+      description: ['색상 · 블랙 / 카키', '사이즈 · 160 / 170 / 180 / 190 / 200 / 210 / 220 / 230', '발 길이에 5~10mm 여유를 두고 골라 주세요.']
+    },
+    {
+      id: 'eji-134',
+      brandId: 'eji',
+      brand: '이지아이',
+      name: '아이방수가죽어그',
+      itId: 'GN1247945',
+      releaseDate: '2026-12-01',
+      price: 29000,
+      categories: ['acc'],
+      itemType: 'boot',
+      subcat: 'boot',
+      colors: ['블랙', '브라운'],
+      colorHex: { '블랙': '#2f2b28', '브라운': '#7b5640' },
+      sizes: ['150', '160', '170', '180', '190', '200', '210', '220'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/eji/1247945-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/eji/1247945-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/eji/1247945-1.webp'
+      ],
+      description: ['색상 · 블랙 / 브라운', '사이즈 · 150 / 160 / 170 / 180 / 190 / 200 / 210 / 220', '발 길이에 5~10mm 여유를 두고 골라 주세요.']
+    },
+    {
+      id: 'eji-135',
+      brandId: 'eji',
+      brand: '이지아이',
+      name: '뉴눈송이털어그(옆지퍼없음)',
+      itId: 'GN1247944',
+      releaseDate: '2026-12-01',
+      price: 23000,
+      categories: ['acc'],
+      itemType: 'boot',
+      subcat: 'boot',
+      colors: ['원칼라'],
+      sizes: ['170', '180', '190', '200', '210', '220'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/eji/1247944-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/eji/1247944-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/eji/1247944-1.webp'
+      ],
+      description: ['색상 · 원칼라', '사이즈 · 170 / 180 / 190 / 200 / 210 / 220', '발 길이에 5~10mm 여유를 두고 골라 주세요.']
+    },
+    {
+      id: 'eji-136',
+      brandId: 'eji',
+      brand: '이지아이',
+      name: '비비방한방수부츠',
+      itId: 'GN1247943',
+      releaseDate: '2026-12-01',
+      price: 25000,
+      categories: ['acc'],
+      itemType: 'boot',
+      subcat: 'boot',
+      colors: ['블랙', '실버'],
+      colorHex: { '블랙': '#2f2b28', '실버': '#c9c9cf' },
+      sizes: ['160', '170', '180', '190', '200', '210', '220'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/eji/1247943-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/eji/1247943-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/eji/1247943-1.webp'
+      ],
+      description: ['색상 · 블랙 / 실버', '사이즈 · 160 / 170 / 180 / 190 / 200 / 210 / 220', '발 길이에 5~10mm 여유를 두고 골라 주세요.']
+    },
+    {
+      id: 'eji-137',
+      brandId: 'eji',
+      brand: '이지아이',
+      name: '벨라털운동화',
+      itId: 'GN1247942',
+      releaseDate: '2026-12-01',
+      price: 26000,
+      categories: ['acc'],
+      itemType: 'sneaker',
+      subcat: 'sneaker',
+      colors: ['블랙', '퍼플'],
+      colorHex: { '블랙': '#2f2b28', '퍼플': '#9b7fbf' },
+      sizes: ['170', '180', '190', '200', '210', '220'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/eji/1247942-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/eji/1247942-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/eji/1247942-1.webp'
+      ],
+      description: ['색상 · 블랙 / 퍼플', '사이즈 · 170 / 180 / 190 / 200 / 210 / 220', '발 길이에 5~10mm 여유를 두고 골라 주세요.']
+    },
+    {
+      id: 'eji-138',
+      brandId: 'eji',
+      brand: '이지아이',
+      name: '크리스탈투명털어그',
+      itId: 'GN1247941',
+      releaseDate: '2026-12-01',
+      price: 26000,
+      categories: ['acc'],
+      itemType: 'boot',
+      subcat: 'boot',
+      colors: ['아이보리', '그레이'],
+      colorHex: { '아이보리': '#f3ece0', '그레이': '#9a9a9a' },
+      sizes: ['160', '170', '180', '190', '200', '210', '220'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/eji/1247941-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/eji/1247941-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/eji/1247941-1.webp'
+      ],
+      description: ['색상 · 아이보리 / 그레이', '사이즈 · 160 / 170 / 180 / 190 / 200 / 210 / 220', '발 길이에 5~10mm 여유를 두고 골라 주세요.']
+    },
+    {
+      id: 'eji-139',
+      brandId: 'eji',
+      brand: '이지아이',
+      name: '에몽털어그',
+      itId: 'GN1247940',
+      releaseDate: '2026-12-01',
+      price: 19000,
+      categories: ['acc'],
+      itemType: 'boot',
+      subcat: 'boot',
+      colors: ['베이지', '핑크', '그레이'],
+      colorHex: { '베이지': '#d8c3a5', '핑크': '#e9a7b8', '그레이': '#9a9a9a' },
+      sizes: ['150', '160', '170', '180', '190', '200'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/eji/1247940-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/eji/1247940-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/eji/1247940-1.webp'
+      ],
+      description: ['색상 · 베이지 / 핑크 / 그레이', '사이즈 · 150 / 160 / 170 / 180 / 190 / 200', '발 길이에 5~10mm 여유를 두고 골라 주세요.']
+    },
+    {
+      id: 'eji-140',
+      brandId: 'eji',
+      brand: '이지아이',
+      name: '포그벨트털로퍼',
+      itId: 'GN1247939',
+      releaseDate: '2026-12-01',
+      price: 22000,
+      categories: ['acc'],
+      itemType: 'formal',
+      subcat: 'formal',
+      colors: ['진베이지'],
+      colorHex: { '진베이지': '#c9b08f' },
+      sizes: ['155', '160', '170', '180', '190', '200', '210', '220'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/eji/1247939-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/eji/1247939-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/eji/1247939-1.webp'
+      ],
+      description: ['색상 · 진베이지', '사이즈 · 155 / 160 / 170 / 180 / 190 / 200 / 210 / 220', '발 길이에 5~10mm 여유를 두고 골라 주세요.']
+    },
+    {
+      id: 'eji-141',
+      brandId: 'eji',
+      brand: '이지아이',
+      name: '코알라털삑삑이',
+      itId: 'GN1247938',
+      releaseDate: '2026-12-01',
+      price: 17000,
+      categories: ['acc'],
+      itemType: 'sneaker',
+      subcat: 'sneaker',
+      colors: ['베이지', '핑크'],
+      colorHex: { '베이지': '#d8c3a5', '핑크': '#e9a7b8' },
+      sizes: ['110', '115', '120', '125', '130'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/eji/1247938-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/eji/1247938-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/eji/1247938-1.webp'
+      ],
+      description: ['색상 · 베이지 / 핑크', '사이즈 · 110 / 115 / 120 / 125 / 130', '발 길이에 5~10mm 여유를 두고 골라 주세요.']
+    },
+    {
+      id: 'eji-142',
+      brandId: 'eji',
+      brand: '이지아이',
+      name: '나모털어그',
+      itId: 'GN1247937',
+      releaseDate: '2026-12-01',
+      price: 21000,
+      categories: ['acc'],
+      itemType: 'boot',
+      subcat: 'boot',
+      colors: ['아이보리', '블랙'],
+      colorHex: { '아이보리': '#f3ece0', '블랙': '#2f2b28' },
+      sizes: ['120', '130', '140', '150', '160', '170'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/eji/1247937-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/eji/1247937-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/eji/1247937-1.webp'
+      ],
+      description: ['색상 · 아이보리 / 블랙', '사이즈 · 120 / 130 / 140 / 150 / 160 / 170', '발 길이에 5~10mm 여유를 두고 골라 주세요.']
+    },
+    {
+      id: 'eji-143',
+      brandId: 'eji',
+      brand: '이지아이',
+      name: '메리엠진주돌핀털LED',
+      itId: 'GN1247935',
+      releaseDate: '2026-12-01',
+      price: 32000,
+      categories: ['acc'],
+      itemType: 'formal',
+      subcat: 'formal',
+      colors: ['핑크', '퍼플'],
+      colorHex: { '핑크': '#e9a7b8', '퍼플': '#9b7fbf' },
+      sizes: ['150', '160', '170', '180', '190', '200'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/eji/1247935-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/eji/1247935-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/eji/1247935-1.webp'
+      ],
+      description: ['색상 · 핑크 / 퍼플', '사이즈 · 150 / 160 / 170 / 180 / 190 / 200', '발 길이에 5~10mm 여유를 두고 골라 주세요.']
+    },
+    {
+      id: 'eji-144',
+      brandId: 'eji',
+      brand: '이지아이',
+      name: '메리엠진주리본LED부츠',
+      itId: 'GN1247934',
+      releaseDate: '2026-12-01',
+      price: 35000,
+      categories: ['acc'],
+      itemType: 'boot',
+      subcat: 'boot',
+      colors: ['옆면핑크', '옆면퍼플'],
+      colorHex: { '옆면핑크': '#e9a7b8', '옆면퍼플': '#9b7fbf' },
+      sizes: ['150', '160', '170', '180', '190', '200'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/eji/1247934-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/eji/1247934-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/eji/1247934-1.webp'
+      ],
+      description: ['색상 · 옆면핑크 / 옆면퍼플', '사이즈 · 150 / 160 / 170 / 180 / 190 / 200', '발 길이에 5~10mm 여유를 두고 골라 주세요.']
+    },
+    {
+      id: 'eji-145',
+      brandId: 'eji',
+      brand: '이지아이',
+      name: '리틀쥬스타무지개털LED',
+      itId: 'GN1247933',
+      releaseDate: '2026-12-01',
+      price: 29000,
+      categories: ['acc'],
+      itemType: 'formal',
+      subcat: 'formal',
+      colors: ['핑크', '퍼플'],
+      colorHex: { '핑크': '#e9a7b8', '퍼플': '#9b7fbf' },
+      sizes: ['150', '160', '170', '180', '190', '200'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/eji/1247933-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/eji/1247933-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/eji/1247933-1.webp'
+      ],
+      description: ['색상 · 핑크 / 퍼플', '사이즈 · 150 / 160 / 170 / 180 / 190 / 200', '발 길이에 5~10mm 여유를 두고 골라 주세요.']
+    },
+    {
+      id: 'eji-146',
+      brandId: 'eji',
+      brand: '이지아이',
+      name: '해피걸엔젤패딩LED부츠',
+      itId: 'GN1247932',
+      releaseDate: '2026-12-01',
+      price: 33000,
+      categories: ['acc'],
+      itemType: 'boot',
+      subcat: 'boot',
+      colors: ['원칼라'],
+      sizes: ['150', '160', '170', '180', '190', '200'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/eji/1247932-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/eji/1247932-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/eji/1247932-1.webp'
+      ],
+      description: ['색상 · 원칼라', '사이즈 · 150 / 160 / 170 / 180 / 190 / 200', '발 길이에 5~10mm 여유를 두고 골라 주세요.']
+    },
+    {
+      id: 'limeandblue-020',
+      brandId: 'limeandblue',
+      brand: '라임앤블루',
+      name: '뉴히트텍스슈트',
+      itId: 'LB1248037',
+      releaseDate: '2026-12-01',
+      price: 16000,
+      categories: ['bebe'],
+      itemType: 'set',
+      colors: ['크림', '스킨베이지', '옐로우', '핑크', '퍼플', '멜론', '블루', '블랙'],
+      colorHex: { '크림': '#f2ede2', '스킨베이지': '#eddcc4', '옐로우': '#e8c95a', '핑크': '#e9a7b8', '퍼플': '#9b7fbf', '멜론': '#f6d48a', '블루': '#7fb2d9', '블랙': '#2f2b28' },
+      sizes: ['S(1~3M)', 'M(3~9M)', 'L(9~12M)'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/limeandblue/1248037-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/limeandblue/1248037-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/limeandblue/1248037-1.webp'
+      ],
+      description: ['색상 · 크림 / 스킨베이지 / 옐로우 / 핑크 / 퍼플 / 멜론 / 블루 / 블랙', '사이즈 · S(1~3M) / M(3~9M) / L(9~12M)']
+    },
+    {
+      id: 'limeandblue-021',
+      brandId: 'limeandblue',
+      brand: '라임앤블루',
+      name: '뉴히트텍스실내복맘',
+      itId: 'LB1248036',
+      releaseDate: '2026-12-01',
+      price: 27000,
+      categories: ['unisex'],
+      itemType: 'homewear',
+      colors: ['크림', '스킨베이지', '핑크', '블랙'],
+      colorHex: { '크림': '#f2ede2', '스킨베이지': '#eddcc4', '핑크': '#e9a7b8', '블랙': '#2f2b28' },
+      sizes: ['맘(55~77)'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/limeandblue/1248036-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/limeandblue/1248036-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/limeandblue/1248036-1.webp'
+      ],
+      description: ['색상 · 크림 / 스킨베이지 / 핑크 / 블랙', '사이즈 · 맘(55~77)']
+    },
+    {
+      id: 'limeandblue-022',
+      brandId: 'limeandblue',
+      brand: '라임앤블루',
+      name: '러브프린세스실내복맘',
+      itId: 'LB1248034',
+      releaseDate: '2026-12-01',
+      price: 35000,
+      categories: ['unisex'],
+      itemType: 'homewear',
+      colors: ['크림', '옐로우', '핑크', '퍼플'],
+      colorHex: { '크림': '#f2ede2', '옐로우': '#e8c95a', '핑크': '#e9a7b8', '퍼플': '#9b7fbf' },
+      sizes: ['맘(55~77)'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/limeandblue/1248034-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/limeandblue/1248034-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/limeandblue/1248034-1.webp'
+      ],
+      description: ['색상 · 크림 / 옐로우 / 핑크 / 퍼플', '사이즈 · 맘(55~77)']
+    },
+    {
+      id: 'limeandblue-023',
+      brandId: 'limeandblue',
+      brand: '라임앤블루',
+      name: '러브프린세스실내복',
+      itId: 'LB1248033',
+      releaseDate: '2026-12-01',
+      price: 21000,
+      categories: ['unisex'],
+      itemType: 'homewear',
+      colors: ['크림', '옐로우', '핑크', '퍼플'],
+      colorHex: { '크림': '#f2ede2', '옐로우': '#e8c95a', '핑크': '#e9a7b8', '퍼플': '#9b7fbf' },
+      sizes: ['XS', 'S', 'M', 'L', 'XL', 'JS', 'JM', 'JL'],
+      sizeAdd: { 'JS': 2000, 'JM': 2000, 'JL': 2000 },
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/limeandblue/1248033-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/limeandblue/1248033-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/limeandblue/1248033-1.webp'
+      ],
+      description: ['색상 · 크림 / 옐로우 / 핑크 / 퍼플', '사이즈 · XS / S / M / L / XL / JS / JM / JL', '사이즈 추가금 · JS +2,000원, JM +2,000원, JL +2,000원']
+    },
+    {
+      id: 'limeandblue-024',
+      brandId: 'limeandblue',
+      brand: '라임앤블루',
+      name: '로망스실내복성인',
+      itId: 'LB1248032',
+      releaseDate: '2026-12-01',
+      price: 32000,
+      categories: ['unisex'],
+      itemType: 'homewear',
+      colors: ['크림', '옐로우', '핑크베이지', '핑크', '블루'],
+      colorHex: { '크림': '#f2ede2', '옐로우': '#e8c95a', '핑크베이지': '#e8c6b8', '핑크': '#e9a7b8', '블루': '#7fb2d9' },
+      sizes: ['맘(55~77)', '대디(95~110)'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/limeandblue/1248032-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/limeandblue/1248032-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/limeandblue/1248032-1.webp'
+      ],
+      description: ['색상 · 크림 / 옐로우 / 핑크베이지 / 핑크 / 블루', '사이즈 · 맘(55~77) / 대디(95~110)']
+    },
+    {
+      id: 'limeandblue-025',
+      brandId: 'limeandblue',
+      brand: '라임앤블루',
+      name: '로망스실내복',
+      itId: 'LB1248031',
+      releaseDate: '2026-12-01',
+      price: 20000,
+      categories: ['unisex'],
+      itemType: 'homewear',
+      colors: ['크림', '옐로우', '핑크베이지', '핑크', '블루'],
+      colorHex: { '크림': '#f2ede2', '옐로우': '#e8c95a', '핑크베이지': '#e8c6b8', '핑크': '#e9a7b8', '블루': '#7fb2d9' },
+      sizes: ['XS', 'S', 'M', 'L', 'XL', 'JS', 'JM', 'JL'],
+      sizeAdd: { 'JS': 2000, 'JM': 2000, 'JL': 2000 },
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/limeandblue/1248031-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/limeandblue/1248031-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/limeandblue/1248031-1.webp'
+      ],
+      description: ['색상 · 크림 / 옐로우 / 핑크베이지 / 핑크 / 블루', '사이즈 · XS / S / M / L / XL / JS / JM / JL', '사이즈 추가금 · JS +2,000원, JM +2,000원, JL +2,000원']
+    },
+    {
+      id: 'limeandblue-026',
+      brandId: 'limeandblue',
+      brand: '라임앤블루',
+      name: '카피바라슈트',
+      itId: 'LB1248030',
+      releaseDate: '2026-12-01',
+      price: 32000,
+      categories: ['bebe'],
+      itemType: 'set',
+      colors: ['크림', '옐로우', '핑크', '멜론'],
+      colorHex: { '크림': '#f2ede2', '옐로우': '#e8c95a', '핑크': '#e9a7b8', '멜론': '#f6d48a' },
+      sizes: ['S(1~3M)', 'M(3~9M)', 'L(9~12M)'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/limeandblue/1248030-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/limeandblue/1248030-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/limeandblue/1248030-1.webp'
+      ],
+      description: ['색상 · 크림 / 옐로우 / 핑크 / 멜론', '사이즈 · S(1~3M) / M(3~9M) / L(9~12M)']
+    },
+    {
+      id: 'limeandblue-027',
+      brandId: 'limeandblue',
+      brand: '라임앤블루',
+      name: '오리베이비세트',
+      itId: 'LB1248027',
+      releaseDate: '2026-12-01',
+      price: 19000,
+      categories: ['bebe'],
+      itemType: 'set',
+      colors: ['크림', '옐로우', '핑크', '블루'],
+      colorHex: { '크림': '#f2ede2', '옐로우': '#e8c95a', '핑크': '#e9a7b8', '블루': '#7fb2d9' },
+      sizes: ['S(1~3M)', 'M(3~6M)', 'L(6~12M)'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/limeandblue/1248027-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/limeandblue/1248027-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/limeandblue/1248027-1.webp'
+      ],
+      description: ['색상 · 크림 / 옐로우 / 핑크 / 블루', '사이즈 · S(1~3M) / M(3~6M) / L(6~12M)']
+    },
+    {
+      id: 'limeandblue-028',
+      brandId: 'limeandblue',
+      brand: '라임앤블루',
+      name: '오리실내복성인',
+      itId: 'LB1248026',
+      releaseDate: '2026-12-01',
+      price: 32000,
+      categories: ['unisex'],
+      itemType: 'homewear',
+      colors: ['크림', '옐로우', '핑크', '블루'],
+      colorHex: { '크림': '#f2ede2', '옐로우': '#e8c95a', '핑크': '#e9a7b8', '블루': '#7fb2d9' },
+      sizes: ['맘(55~77)', '대디(95~110)'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/limeandblue/1248026-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/limeandblue/1248026-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/limeandblue/1248026-1.webp'
+      ],
+      description: ['색상 · 크림 / 옐로우 / 핑크 / 블루', '사이즈 · 맘(55~77) / 대디(95~110)']
+    },
+    {
+      id: 'limeandblue-029',
+      brandId: 'limeandblue',
+      brand: '라임앤블루',
+      name: '오리실내복',
+      itId: 'LB1248025',
+      releaseDate: '2026-12-01',
+      price: 20000,
+      categories: ['unisex'],
+      itemType: 'homewear',
+      colors: ['크림', '옐로우', '핑크', '블루'],
+      colorHex: { '크림': '#f2ede2', '옐로우': '#e8c95a', '핑크': '#e9a7b8', '블루': '#7fb2d9' },
+      sizes: ['XS', 'S', 'M', 'L', 'XL', 'JS', 'JM', 'JL'],
+      sizeAdd: { 'JS': 2000, 'JM': 2000, 'JL': 2000 },
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/limeandblue/1248025-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/limeandblue/1248025-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/limeandblue/1248025-1.webp'
+      ],
+      description: ['색상 · 크림 / 옐로우 / 핑크 / 블루', '사이즈 · XS / S / M / L / XL / JS / JM / JL', '사이즈 추가금 · JS +2,000원, JM +2,000원, JL +2,000원']
+    },
+    {
+      id: 'limeandblue-030',
+      brandId: 'limeandblue',
+      brand: '라임앤블루',
+      name: '체스실내복성인',
+      itId: 'LB1248024',
+      releaseDate: '2026-12-01',
+      price: 31000,
+      categories: ['unisex'],
+      itemType: 'homewear',
+      colors: ['옐로우', '핑크', '핑크브라운', '멜론', '블루', '블랙'],
+      colorHex: { '옐로우': '#e8c95a', '핑크': '#e9a7b8', '핑크브라운': '#c09a8e', '멜론': '#f6d48a', '블루': '#7fb2d9', '블랙': '#2f2b28' },
+      sizes: ['맘(55~77)', '대디(95~110)'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/limeandblue/1248024-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/limeandblue/1248024-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/limeandblue/1248024-1.webp'
+      ],
+      description: ['색상 · 옐로우 / 핑크 / 핑크브라운 / 멜론 / 블루 / 블랙', '사이즈 · 맘(55~77) / 대디(95~110)']
+    },
+    {
+      id: 'limeandblue-031',
+      brandId: 'limeandblue',
+      brand: '라임앤블루',
+      name: '체스실내복',
+      itId: 'LB1248023',
+      releaseDate: '2026-12-01',
+      price: 19000,
+      categories: ['unisex'],
+      itemType: 'homewear',
+      colors: ['옐로우', '핑크', '핑크브라운', '멜론', '블루', '블랙'],
+      colorHex: { '옐로우': '#e8c95a', '핑크': '#e9a7b8', '핑크브라운': '#c09a8e', '멜론': '#f6d48a', '블루': '#7fb2d9', '블랙': '#2f2b28' },
+      sizes: ['XS', 'S', 'M', 'L', 'XL', 'JS', 'JM', 'JL'],
+      sizeAdd: { 'JS': 2000, 'JM': 2000, 'JL': 2000 },
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/limeandblue/1248023-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/limeandblue/1248023-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/limeandblue/1248023-1.webp'
+      ],
+      description: ['색상 · 옐로우 / 핑크 / 핑크브라운 / 멜론 / 블루 / 블랙', '사이즈 · XS / S / M / L / XL / JS / JM / JL', '사이즈 추가금 · JS +2,000원, JM +2,000원, JL +2,000원']
+    },
+    {
+      id: 'limeandblue-032',
+      brandId: 'limeandblue',
+      brand: '라임앤블루',
+      name: '미키양털점퍼',
+      itId: 'LB1248022',
+      releaseDate: '2026-12-01',
+      price: 18000,
+      categories: ['unisex'],
+      itemType: 'outer',
+      colors: ['크림', '베이지', '옐로우', '핑크', '퍼플', '딥블루', '에쉬그레이', '블랙'],
+      colorHex: { '크림': '#f2ede2', '베이지': '#d8c3a5', '옐로우': '#e8c95a', '핑크': '#e9a7b8', '퍼플': '#9b7fbf', '딥블루': '#2b3a5b', '에쉬그레이': '#b4b4b4', '블랙': '#2f2b28' },
+      sizes: ['XS', 'S', 'M', 'L', 'XL', 'JS', 'JM', 'JL'],
+      sizeAdd: { 'JS': 2000, 'JM': 2000, 'JL': 2000 },
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/limeandblue/1248022-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/limeandblue/1248022-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/limeandblue/1248022-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/limeandblue/1248022-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/limeandblue/1248022-3.webp'
+      ],
+      description: ['색상 · 크림 / 베이지 / 옐로우 / 핑크 / 퍼플 / 딥블루 / 에쉬그레이 / 블랙', '사이즈 · XS / S / M / L / XL / JS / JM / JL', '사이즈 추가금 · JS +2,000원, JM +2,000원, JL +2,000원']
+    },
+    {
+      id: 'oho-001',
+      brandId: 'oho',
+      brand: '오호',
+      name: '프렌치밍크프릴부츠컷',
+      itId: 'OH1247998',
+      releaseDate: '2026-12-01',
+      price: 17000,
+      categories: ['girl'],
+      itemType: 'bottom',
+      colors: ['아이보리', '버터', '그레이시블루', '핑크베이지'],
+      colorHex: { '아이보리': '#f3ece0', '버터': '#f0dfa8', '그레이시블루': '#a9bccd', '핑크베이지': '#e8c6b8' },
+      sizes: ['S', 'M', 'L', 'XL', 'XXL'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247998-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247998-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247998-1.webp'
+      ],
+      description: ['색상 · 아이보리 / 버터 / 그레이시블루 / 핑크베이지', '사이즈 · S / M / L / XL / XXL', 'S~XXL까지 나오는 아동 라인이에요. 키 기준으로 고르고, 통통한 아이라면 한 치수 크게 보세요.']
+    },
+    {
+      id: 'oho-002',
+      brandId: 'oho',
+      brand: '오호',
+      name: '프렌치밍크날개티',
+      itId: 'OH1247997',
+      releaseDate: '2026-12-01',
+      price: 17000,
+      categories: ['girl'],
+      itemType: 'top',
+      colors: ['아이보리', '버터', '그레이시블루', '핑크베이지'],
+      colorHex: { '아이보리': '#f3ece0', '버터': '#f0dfa8', '그레이시블루': '#a9bccd', '핑크베이지': '#e8c6b8' },
+      sizes: ['S', 'M', 'L', 'XL', 'XXL'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247997-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247997-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247997-1.webp'
+      ],
+      description: ['색상 · 아이보리 / 버터 / 그레이시블루 / 핑크베이지', '사이즈 · S / M / L / XL / XXL', 'S~XXL까지 나오는 아동 라인이에요. 키 기준으로 고르고, 통통한 아이라면 한 치수 크게 보세요.']
+    },
+    {
+      id: 'oho-003',
+      brandId: 'oho',
+      brand: '오호',
+      name: '슈슈기모퍼프티',
+      itId: 'OH1247996',
+      releaseDate: '2026-12-01',
+      price: 22000,
+      categories: ['girl'],
+      itemType: 'top',
+      colors: ['아이토끼', '핑크별체크'],
+      sizes: ['S', 'M', 'L', 'XL', 'XXL'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247996-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247996-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247996-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247996-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247996-3.webp'
+      ],
+      description: ['색상 · 아이토끼 / 핑크별체크', '사이즈 · S / M / L / XL / XXL', 'S~XXL까지 나오는 아동 라인이에요. 키 기준으로 고르고, 통통한 아이라면 한 치수 크게 보세요.']
+    },
+    {
+      id: 'oho-004',
+      brandId: 'oho',
+      brand: '오호',
+      name: '슈슈기모고무줄바지',
+      itId: 'OH1247995',
+      releaseDate: '2026-12-01',
+      price: 23000,
+      categories: ['girl'],
+      itemType: 'bottom',
+      colors: ['아이토끼', '핑크별체크'],
+      sizes: ['S', 'M', 'L', 'XL', 'XXL'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247995-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247995-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247995-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247995-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247995-3.webp'
+      ],
+      description: ['색상 · 아이토끼 / 핑크별체크', '사이즈 · S / M / L / XL / XXL', 'S~XXL까지 나오는 아동 라인이에요. 키 기준으로 고르고, 통통한 아이라면 한 치수 크게 보세요.']
+    },
+    {
+      id: 'oho-005',
+      brandId: 'oho',
+      brand: '오호',
+      name: '벨벳와이드팬츠',
+      itId: 'OH1247994',
+      releaseDate: '2026-12-01',
+      price: 15000,
+      categories: ['girl'],
+      itemType: 'bottom',
+      colors: ['블랙', '아이보리', '버건디'],
+      colorHex: { '블랙': '#2f2b28', '아이보리': '#f3ece0', '버건디': '#7d2b3c' },
+      sizes: ['S', 'M', 'L', 'XL', 'XXL'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247994-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247994-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247994-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247994-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247994-3.webp'
+      ],
+      description: ['색상 · 블랙 / 아이보리 / 버건디', '사이즈 · S / M / L / XL / XXL', 'S~XXL까지 나오는 아동 라인이에요. 키 기준으로 고르고, 통통한 아이라면 한 치수 크게 보세요.']
+    },
+    {
+      id: 'oho-006',
+      brandId: 'oho',
+      brand: '오호',
+      name: '벨벳프릴가디건',
+      itId: 'OH1247993',
+      releaseDate: '2026-12-01',
+      price: 18000,
+      categories: ['girl'],
+      itemType: 'top',
+      colors: ['블랙', '아이보리', '버건디'],
+      colorHex: { '블랙': '#2f2b28', '아이보리': '#f3ece0', '버건디': '#7d2b3c' },
+      sizes: ['S', 'M', 'L', 'XL', 'XXL'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247993-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247993-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247993-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247993-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247993-3.webp'
+      ],
+      description: ['색상 · 블랙 / 아이보리 / 버건디', '사이즈 · S / M / L / XL / XXL', 'S~XXL까지 나오는 아동 라인이에요. 키 기준으로 고르고, 통통한 아이라면 한 치수 크게 보세요.']
+    },
+    {
+      id: 'oho-007',
+      brandId: 'oho',
+      brand: '오호',
+      name: '플러피프릴조끼',
+      itId: 'OH1247992',
+      releaseDate: '2026-12-01',
+      price: 17000,
+      categories: ['girl'],
+      itemType: 'top',
+      colors: ['아이보리', '베이지', '카멜', '네이비'],
+      colorHex: { '아이보리': '#f3ece0', '베이지': '#d8c3a5', '카멜': '#c8a06b', '네이비': '#2b3a5b' },
+      sizes: ['S', 'M', 'L', 'XL', 'XXL'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247992-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247992-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247992-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247992-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247992-3.webp'
+      ],
+      description: ['색상 · 아이보리 / 베이지 / 카멜 / 네이비', '사이즈 · S / M / L / XL / XXL', 'S~XXL까지 나오는 아동 라인이에요. 키 기준으로 고르고, 통통한 아이라면 한 치수 크게 보세요.']
+    },
+    {
+      id: 'oho-008',
+      brandId: 'oho',
+      brand: '오호',
+      name: '치즈줄반목티',
+      itId: 'OH1247991',
+      releaseDate: '2026-12-01',
+      price: 13000,
+      categories: ['girl'],
+      itemType: 'top',
+      colors: ['아이보리', '소라', '모카', '그레이'],
+      colorHex: { '아이보리': '#f3ece0', '소라': '#8fc4dd', '모카': '#a9836a', '그레이': '#9a9a9a' },
+      sizes: ['S', 'M', 'L', 'XL', 'XXL'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247991-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247991-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247991-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247991-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247991-3.webp'
+      ],
+      description: ['색상 · 아이보리 / 소라 / 모카 / 그레이', '사이즈 · S / M / L / XL / XXL', 'S~XXL까지 나오는 아동 라인이에요. 키 기준으로 고르고, 통통한 아이라면 한 치수 크게 보세요.']
+    },
+    {
+      id: 'oho-009',
+      brandId: 'oho',
+      brand: '오호',
+      name: '포근포근기모비죠팬츠',
+      itId: 'OH1247990',
+      releaseDate: '2026-12-01',
+      price: 22000,
+      categories: ['girl'],
+      itemType: 'bottom',
+      colors: ['크림베이지', '중청', '흑청'],
+      colorHex: { '크림베이지': '#e9dfcd', '중청': '#5b7fa6', '흑청': '#2b3444' },
+      sizes: ['S', 'M', 'L', 'XL', 'XXL'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247990-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247990-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247990-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247990-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247990-3.webp'
+      ],
+      description: ['색상 · 크림베이지 / 중청 / 흑청', '사이즈 · S / M / L / XL / XXL', 'S~XXL까지 나오는 아동 라인이에요. 키 기준으로 고르고, 통통한 아이라면 한 치수 크게 보세요.']
+    },
+    {
+      id: 'oho-010',
+      brandId: 'oho',
+      brand: '오호',
+      name: '스노우스트라이프블라우스',
+      itId: 'OH1247989',
+      releaseDate: '2026-12-01',
+      price: 21000,
+      categories: ['girl'],
+      itemType: 'top',
+      colors: ['아이보리', '베이지', '진블루'],
+      colorHex: { '아이보리': '#f3ece0', '베이지': '#d8c3a5', '진블루': '#2f4f7f' },
+      sizes: ['S', 'M', 'L', 'XL', 'XXL'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247989-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247989-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247989-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247989-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247989-3.webp'
+      ],
+      description: ['색상 · 아이보리 / 베이지 / 진블루', '사이즈 · S / M / L / XL / XXL', 'S~XXL까지 나오는 아동 라인이에요. 키 기준으로 고르고, 통통한 아이라면 한 치수 크게 보세요.']
+    },
+    {
+      id: 'oho-011',
+      brandId: 'oho',
+      brand: '오호',
+      name: '카라멜기모치마바지',
+      itId: 'OH1247988',
+      releaseDate: '2026-12-01',
+      price: 20000,
+      categories: ['girl'],
+      itemType: 'bottom',
+      colors: ['아이보리', '진네이비'],
+      colorHex: { '아이보리': '#f3ece0', '진네이비': '#23314d' },
+      sizes: ['S', 'M', 'L', 'XL', 'XXL'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247988-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247988-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247988-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247988-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247988-3.webp'
+      ],
+      description: ['색상 · 아이보리 / 진네이비', '사이즈 · S / M / L / XL / XXL', 'S~XXL까지 나오는 아동 라인이에요. 키 기준으로 고르고, 통통한 아이라면 한 치수 크게 보세요.']
+    },
+    {
+      id: 'oho-012',
+      brandId: 'oho',
+      brand: '오호',
+      name: '카라멜기모블라우스',
+      itId: 'OH1247987',
+      releaseDate: '2026-12-01',
+      price: 23000,
+      categories: ['girl'],
+      itemType: 'top',
+      colors: ['아이보리', '진네이비'],
+      colorHex: { '아이보리': '#f3ece0', '진네이비': '#23314d' },
+      sizes: ['S', 'M', 'L', 'XL', 'XXL'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247987-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247987-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247987-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247987-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247987-3.webp'
+      ],
+      description: ['색상 · 아이보리 / 진네이비', '사이즈 · S / M / L / XL / XXL', 'S~XXL까지 나오는 아동 라인이에요. 키 기준으로 고르고, 통통한 아이라면 한 치수 크게 보세요.']
+    },
+    {
+      id: 'oho-013',
+      brandId: 'oho',
+      brand: '오호',
+      name: '밀크골지반목티',
+      itId: 'OH1247986',
+      releaseDate: '2026-12-01',
+      price: 14000,
+      categories: ['girl'],
+      itemType: 'top',
+      colors: ['아이보리', '핑크', '모카', '청블루', '블랙'],
+      colorHex: { '아이보리': '#f3ece0', '핑크': '#e9a7b8', '모카': '#a9836a', '청블루': '#7fa8c9', '블랙': '#2f2b28' },
+      sizes: ['S', 'M', 'L', 'XL', 'XXL'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247986-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247986-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247986-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247986-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247986-3.webp'
+      ],
+      description: ['색상 · 아이보리 / 핑크 / 모카 / 청블루 / 블랙', '사이즈 · S / M / L / XL / XXL', 'S~XXL까지 나오는 아동 라인이에요. 키 기준으로 고르고, 통통한 아이라면 한 치수 크게 보세요.']
+    },
+    {
+      id: 'oho-014',
+      brandId: 'oho',
+      brand: '오호',
+      name: '세실윈터끈원피스',
+      itId: 'OH1247985',
+      releaseDate: '2026-12-01',
+      price: 20000,
+      categories: ['girl'],
+      itemType: 'dress',
+      colors: ['호피', '타탄체크'],
+      sizes: ['S', 'M', 'L', 'XL', 'XXL'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247985-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247985-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247985-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247985-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247985-3.webp'
+      ],
+      description: ['색상 · 호피 / 타탄체크', '사이즈 · S / M / L / XL / XXL', 'S~XXL까지 나오는 아동 라인이에요. 키 기준으로 고르고, 통통한 아이라면 한 치수 크게 보세요.']
+    },
+    {
+      id: 'oho-015',
+      brandId: 'oho',
+      brand: '오호',
+      name: '메리벨벳셔링스커트',
+      itId: 'OH1247984',
+      releaseDate: '2026-12-01',
+      price: 24000,
+      categories: ['girl'],
+      itemType: 'bottom',
+      colors: ['레드', '블랙'],
+      colorHex: { '레드': '#b23a48', '블랙': '#2f2b28' },
+      sizes: ['S', 'M', 'L', 'XL', 'XXL'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247984-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247984-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247984-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247984-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247984-3.webp'
+      ],
+      description: ['색상 · 레드 / 블랙', '사이즈 · S / M / L / XL / XXL', 'S~XXL까지 나오는 아동 라인이에요. 키 기준으로 고르고, 통통한 아이라면 한 치수 크게 보세요.']
+    },
+    {
+      id: 'oho-016',
+      brandId: 'oho',
+      brand: '오호',
+      name: '구름퍼자켓',
+      itId: 'OH1247983',
+      releaseDate: '2026-12-01',
+      price: 22000,
+      categories: ['girl'],
+      itemType: 'outer',
+      colors: ['아이보리', '베이지'],
+      colorHex: { '아이보리': '#f3ece0', '베이지': '#d8c3a5' },
+      sizes: ['S', 'M', 'L', 'XL', 'XXL'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247983-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247983-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247983-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247983-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247983-3.webp'
+      ],
+      description: ['색상 · 아이보리 / 베이지', '사이즈 · S / M / L / XL / XXL', 'S~XXL까지 나오는 아동 라인이에요. 키 기준으로 고르고, 통통한 아이라면 한 치수 크게 보세요.']
+    },
+    {
+      id: 'oho-017',
+      brandId: 'oho',
+      brand: '오호',
+      name: '루이스퀼팅스커트',
+      itId: 'OH1247982',
+      releaseDate: '2026-12-01',
+      price: 24000,
+      categories: ['girl'],
+      itemType: 'bottom',
+      colors: ['블루', '코랄'],
+      colorHex: { '블루': '#7fb2d9', '코랄': '#ef8a76' },
+      sizes: ['S', 'M', 'L', 'XL', 'XXL'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247982-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247982-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247982-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247982-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247982-3.webp'
+      ],
+      description: ['색상 · 블루 / 코랄', '사이즈 · S / M / L / XL / XXL', 'S~XXL까지 나오는 아동 라인이에요. 키 기준으로 고르고, 통통한 아이라면 한 치수 크게 보세요.']
+    },
+    {
+      id: 'oho-018',
+      brandId: 'oho',
+      brand: '오호',
+      name: '루이스퀼팅자켓',
+      itId: 'OH1247981',
+      releaseDate: '2026-12-01',
+      price: 27000,
+      categories: ['girl'],
+      itemType: 'outer',
+      colors: ['블루', '코랄'],
+      colorHex: { '블루': '#7fb2d9', '코랄': '#ef8a76' },
+      sizes: ['S', 'M', 'L', 'XL', 'XXL'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247981-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247981-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247981-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247981-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247981-3.webp'
+      ],
+      description: ['색상 · 블루 / 코랄', '사이즈 · S / M / L / XL / XXL', 'S~XXL까지 나오는 아동 라인이에요. 키 기준으로 고르고, 통통한 아이라면 한 치수 크게 보세요.']
+    },
+    {
+      id: 'oho-019',
+      brandId: 'oho',
+      brand: '오호',
+      name: '체크퀼팅랩치마바지',
+      itId: 'OH1247980',
+      releaseDate: '2026-12-01',
+      price: 26000,
+      categories: ['girl'],
+      itemType: 'bottom',
+      colors: ['베이지', '핑크'],
+      colorHex: { '베이지': '#d8c3a5', '핑크': '#e9a7b8' },
+      sizes: ['S', 'M', 'L', 'XL', 'XXL'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247980-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247980-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247980-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247980-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247980-3.webp'
+      ],
+      description: ['색상 · 베이지 / 핑크', '사이즈 · S / M / L / XL / XXL', 'S~XXL까지 나오는 아동 라인이에요. 키 기준으로 고르고, 통통한 아이라면 한 치수 크게 보세요.']
+    },
+    {
+      id: 'oho-020',
+      brandId: 'oho',
+      brand: '오호',
+      name: '브러쉬드레깅스팬츠',
+      itId: 'OH1247979',
+      releaseDate: '2026-12-01',
+      price: 13000,
+      categories: ['girl'],
+      itemType: 'bottom',
+      colors: ['아이보리', '연핑크', '소라', '먹색'],
+      colorHex: { '아이보리': '#f3ece0', '연핑크': '#f3bccb', '소라': '#8fc4dd', '먹색': '#33302d' },
+      sizes: ['S', 'M', 'L', 'XL', 'XXL'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247979-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247979-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247979-1.webp'
+      ],
+      description: ['색상 · 아이보리 / 연핑크 / 소라 / 먹색', '사이즈 · S / M / L / XL / XXL', 'S~XXL까지 나오는 아동 라인이에요. 키 기준으로 고르고, 통통한 아이라면 한 치수 크게 보세요.']
+    },
+    {
+      id: 'oho-021',
+      brandId: 'oho',
+      brand: '오호',
+      name: '브러쉬드투웨이폴라티',
+      itId: 'OH1247978',
+      releaseDate: '2026-12-01',
+      price: 16000,
+      categories: ['girl'],
+      itemType: 'top',
+      colors: ['아이보리', '연핑크', '소라', '먹색'],
+      colorHex: { '아이보리': '#f3ece0', '연핑크': '#f3bccb', '소라': '#8fc4dd', '먹색': '#33302d' },
+      sizes: ['S', 'M', 'L', 'XL', 'XXL'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247978-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247978-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247978-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247978-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247978-3.webp'
+      ],
+      description: ['색상 · 아이보리 / 연핑크 / 소라 / 먹색', '사이즈 · S / M / L / XL / XXL', 'S~XXL까지 나오는 아동 라인이에요. 키 기준으로 고르고, 통통한 아이라면 한 치수 크게 보세요.']
+    },
+    {
+      id: 'oho-022',
+      brandId: 'oho',
+      brand: '오호',
+      name: '캐롤퀼팅멜빵치마',
+      itId: 'OH1247977',
+      releaseDate: '2026-12-01',
+      price: 27000,
+      categories: ['girl'],
+      itemType: 'bottom',
+      colors: ['아이보리', '소라', '브릭'],
+      colorHex: { '아이보리': '#f3ece0', '소라': '#8fc4dd', '브릭': '#a4553f' },
+      sizes: ['S', 'M', 'L', 'XL', 'XXL'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247977-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247977-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247977-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247977-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/oho/1247977-3.webp'
+      ],
+      description: ['색상 · 아이보리 / 소라 / 브릭', '사이즈 · S / M / L / XL / XXL', 'S~XXL까지 나오는 아동 라인이에요. 키 기준으로 고르고, 통통한 아이라면 한 치수 크게 보세요.']
     },
   ]
 };
