@@ -126,6 +126,11 @@
     .cat-bar{gap:4px}
     .cat-pill{font-size:11.5px;padding:7px 2px;letter-spacing:-.4px}
   }
+  /* 아주 좀은 화면(320px): 여섯 개를 억지로 늘리지 않고 글자 폭에 맞춥니다 */
+  @media(max-width:340px){
+    .cat-bar{flex-wrap:wrap;gap:4px}
+    .cat-pill{flex:0 1 auto;font-size:11px;padding:7px 3px;letter-spacing:-.3px}
+  }
 
   /* ── 검색 / 필터 ───────────────────────────────────────── */
   .filters{display:grid;grid-template-columns:1fr;gap:8px;padding-bottom:8px}
@@ -787,7 +792,7 @@
 })();
 </script>
 
-<script src="products.js?v=202612012035"></script>
+<script src="products.js?v=202612012042"></script>
 <script>
 (function () {
   'use strict';
