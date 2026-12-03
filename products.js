@@ -205156,5 +205156,35 @@ window.HYEONMARKET_DATA = {
       ],
       description: ['색상 · 레드 / 백메란지', '사이즈 · 1 / 2 / 3 / 4 / 5']
     },
+
+    {
+      id: 'melmel-081',
+      brandId: 'melmel',
+      brand: '멜멜',
+      name: 'ST기모머플러',
+      itId: '4C1796267014',
+      releaseDate: '2026-12-03',
+      price: 11000,
+      categories: ['bebe', 'unisex'],
+      itemType: 'acc',
+      subcat: 'scarf',
+      colors: ['올리브', '라벤더', '브라운', '레드'],
+      colorHex: { '올리브': '#7d8455', '라벤더': '#b7a7cf', '브라운': '#7b5640', '레드': '#b23a48' },
+      sizes: ['FREE'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/melmel/081-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/melmel/081-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/melmel/081-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/melmel/081-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/melmel/081-3.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/melmel/081-4.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/melmel/081-5.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/melmel/081-6.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/melmel/081-7.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/melmel/081-8.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/melmel/081-9.webp'
+      ],
+      description: ['색상 · 올리브 / 라벤더 / 브라운 / 레드', '사이즈 · FREE']
+    },
   ]
 };
