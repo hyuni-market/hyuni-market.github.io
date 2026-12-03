@@ -205070,5 +205070,91 @@ window.HYEONMARKET_DATA = {
       ],
       description: ['색상 · 그린 / 브라운 / 블루 / 레드', '사이즈 · XS / S / M / L / XL']
     },
+
+    {
+      id: 'chip-088',
+      brandId: 'chip',
+      brand: '칩',
+      name: '반짝방울보넷',
+      itId: '2C1796244529',
+      releaseDate: '2026-12-03',
+      price: 13000,
+      categories: ['unisex'],
+      itemType: 'acc',
+      subcat: 'hat',
+      colors: ['블랙'],
+      colorHex: { '블랙': '#2f2b28' },
+      sizes: ['FREE'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/chip/088-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/chip/088-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/chip/088-1.webp'
+      ],
+      description: ['색상 · 블랙', '사이즈 · FREE']
+    },
+
+    {
+      id: 'chip-089',
+      brandId: 'chip',
+      brand: '칩',
+      name: '방울방울보넷',
+      itId: '3C1796244529',
+      releaseDate: '2026-12-03',
+      price: 13000,
+      categories: ['unisex'],
+      itemType: 'acc',
+      subcat: 'hat',
+      colors: ['레드', '브라운', '블랙'],
+      colorHex: { '레드': '#b23a48', '브라운': '#7b5640', '블랙': '#2f2b28' },
+      sizes: ['FREE'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/chip/089-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/chip/089-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/chip/089-1.webp'
+      ],
+      description: ['색상 · 레드 / 브라운 / 블랙', '사이즈 · FREE']
+    },
+
+    {
+      id: 'chip-090',
+      brandId: 'chip',
+      brand: '칩',
+      name: '은하수블루머',
+      itId: '4C1796244529',
+      releaseDate: '2026-12-03',
+      price: 15000,
+      categories: ['bebe', 'unisex'],
+      itemType: 'bottom',
+      colors: ['블랙'],
+      colorHex: { '블랙': '#2f2b28' },
+      sizes: ['1', '2', '3', '4', '5'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/chip/090-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/chip/090-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/chip/090-1.webp'
+      ],
+      description: ['색상 · 블랙', '사이즈 · 1 / 2 / 3 / 4 / 5']
+    },
+
+    {
+      id: 'chip-091',
+      brandId: 'chip',
+      brand: '칩',
+      name: '클쓰마스맨투맨',
+      itId: '5C1796244530',
+      releaseDate: '2026-12-03',
+      price: 20000,
+      categories: ['bebe', 'unisex'],
+      itemType: 'top',
+      colors: ['레드', '백메란지'],
+      colorHex: { '레드': '#b23a48', '백메란지': '#c9c7c2' },
+      sizes: ['1', '2', '3', '4', '5'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/chip/091-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/chip/091-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/chip/091-1.webp'
+      ],
+      description: ['색상 · 레드 / 백메란지', '사이즈 · 1 / 2 / 3 / 4 / 5']
+    },
   ]
 };
