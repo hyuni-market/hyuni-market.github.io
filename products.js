@@ -206886,5 +206886,30 @@ window.HYEONMARKET_DATA = {
       ],
       description: ['색상 · 연베이지', '사이즈 · XS / S / M / L / XL / JS']
     },
+    {
+      id: 'melmel-082',
+      brandId: 'melmel',
+      brand: '멜멜',
+      name: '기모골덴9부팬츠',
+      itId: '3C1796362896',
+      releaseDate: '2026-12-04',
+      price: 19000,
+      categories: ['bebe', 'unisex'],
+      itemType: 'bottom',
+      colors: ['밀크크림', '더스티퍼플', '차콜'],
+      colorHex: { '밀크크림': '#f2ede2', '더스티퍼플': '#8c7a9e', '차콜': '#40403f' },
+      sizes: ['XXS', 'XS', 'S', 'M', 'L', 'XL'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/melmel/082-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/melmel/082-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/melmel/082-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/melmel/082-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/melmel/082-3.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/melmel/082-4.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/melmel/082-5.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/melmel/082-6.webp'
+      ],
+      description: ['색상 · 밀크크림 / 더스티퍼플 / 차콜', '사이즈 · XXS / XS / S / M / L / XL']
+    },
   ]
 };
