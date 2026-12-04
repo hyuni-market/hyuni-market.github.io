@@ -792,7 +792,7 @@
 })();
 </script>
 
-<script src="products.js?v=202612050009"></script>
+<script src="products.js?v=202612050014"></script>
 <script>
 (function () {
   'use strict';
@@ -1111,7 +1111,7 @@
     if (t === 'shoes') return DATA.shoeTypes || [];
     return [];
   }
-  /* 상하세트는 '전체'에서 볼 때 베베룩 전용 상품을 빼고 보여 줍니다 (여아룩·남녀공용·주니어·공동구매) */
+  /* 상하세트는 '전체'에서 볼 때 베베룩 전용 상품을 빼고 보여 줍니다 (여아룩·남녀공용·주니어) */
   function setShownInAll(p) {
     var cats = p.categories || (p.category ? [p.category] : []);
     return cats.indexOf('girl') !== -1 || cats.indexOf('unisex') !== -1 || cats.indexOf('groupbuy') !== -1;
@@ -1321,16 +1321,6 @@
       });
     } else {
       cards.sort(function (a, b) { return a.brand.name.localeCompare(b.brand.name, 'ko'); });
-    }
-
-    /* 미니진(성인 공동구매)은 기간 한정이라 목록 맨 위에 고정합니다 */
-    if (initialFilter === 'all') {
-      for (var pi = 0; pi < cards.length; pi++) {
-        if (cards[pi].brand.id === 'minijin') {
-          if (pi > 0) cards.unshift(cards.splice(pi, 1)[0]);
-          break;
-        }
-      }
     }
 
     var totalProducts = cards.reduce(function (n, c) { return n + c.total; }, 0);
