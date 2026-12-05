@@ -1166,6 +1166,23 @@ window.HYEONMARKET_DATA = {
       categories: ['bebe', 'unisex'],
       sizeImage: 'assets/catalog/sizes/bananaj.jpg',
     },
+    {
+      id: 'saerobin',
+      name: '새로빈',
+      nameEn: 'SAEROBIN',
+      categories: ['bebe', 'unisex'],
+      sizeTable: {
+        columns: ['사이즈', '키', '몸무게', '개월·나이'],
+        rows: [
+          ['XS(3호)', '65~75cm', '8~10kg', '9~12개월'],
+          ['S(5호)', '75~85cm', '10~12kg', '12~24개월'],
+          ['M(7호)', '85~95cm', '12~14kg', '2~3세'],
+          ['L(9호)', '95~105cm', '14~17kg', '3~4세'],
+          ['XL(11호)', '105~115cm', '17~20kg', '4~5세']
+        ]
+      },
+      sizeNote: '베이비 라인은 S(6개월) · M(12개월) · L(18개월)로 나와요. XS~XL 기본 라인 표이고, 실내복·기본 상품은 상세 사진 맨 아래에 상품별 실제 치수표가 있어요.',
+    },
   ],
 
   products: [
@@ -205944,6 +205961,592 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/melmel/082-6.webp'
       ],
       description: ['색상 · 밀크크림 / 더스티퍼플 / 차콜', '사이즈 · XXS / XS / S / M / L / XL']
+    },
+    {
+      id: 'saerobin-001',
+      brandId: 'saerobin',
+      brand: '새로빈',
+      name: '김장누비오버롤(베이비)',
+      itId: 'SB1245977',
+      releaseDate: '2026-11-18',
+      price: 25000,
+      categories: ['bebe'],
+      itemType: 'bottom',
+      colors: ['블랙', '아이보리'],
+      colorHex: { '블랙': '#2f2b28', '아이보리': '#f3ece0' },
+      sizes: ['S(6개월)', 'M(12개월)'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245977-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245977-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245977-1.webp'
+      ],
+      description: ['색상 · 블랙 / 아이보리', '사이즈 · S(6개월) / M(12개월)']
+    },
+    {
+      id: 'saerobin-002',
+      brandId: 'saerobin',
+      brand: '새로빈',
+      name: '김장누비오버롤(키즈)',
+      itId: 'SB1245976',
+      releaseDate: '2026-11-18',
+      price: 25000,
+      categories: ['unisex'],
+      itemType: 'bottom',
+      colors: ['블랙', '아이보리'],
+      colorHex: { '블랙': '#2f2b28', '아이보리': '#f3ece0' },
+      sizes: ['S', 'M', 'L'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245976-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245976-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245976-1.webp'
+      ],
+      description: ['색상 · 블랙 / 아이보리', '사이즈 · S / M / L']
+    },
+    {
+      id: 'saerobin-003',
+      brandId: 'saerobin',
+      brand: '새로빈',
+      name: '달빛목도리',
+      itId: 'SB1245975',
+      releaseDate: '2026-11-18',
+      price: 11000,
+      categories: ['unisex'],
+      itemType: 'acc',
+      subcat: 'scarf',
+      colors: ['그레이', '블랙'],
+      colorHex: { '그레이': '#9a9a9a', '블랙': '#2f2b28' },
+      sizes: ['FREE'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245975-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245975-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245975-1.webp'
+      ],
+      description: ['색상 · 그레이 / 블랙', '사이즈 · FREE']
+    },
+    {
+      id: 'saerobin-004',
+      brandId: 'saerobin',
+      brand: '새로빈',
+      name: '주주기모실내복',
+      itId: 'SB1245974',
+      releaseDate: '2026-11-18',
+      price: 16000,
+      categories: ['bebe', 'unisex'],
+      itemType: 'homewear',
+      colors: ['크림', '블루'],
+      colorHex: { '크림': '#f2ede2', '블루': '#7fb2d9' },
+      sizes: ['XS', 'S', 'M', 'L', 'XL'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245974-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245974-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245974-1.webp'
+      ],
+      description: ['색상 · 크림 / 블루', '사이즈 · XS / S / M / L / XL']
+    },
+    {
+      id: 'saerobin-005',
+      brandId: 'saerobin',
+      brand: '새로빈',
+      name: '히텍골지실내복',
+      itId: 'SB1245973',
+      releaseDate: '2026-11-18',
+      price: 14000,
+      categories: ['bebe', 'unisex'],
+      itemType: 'homewear',
+      colors: ['크림', '베이지', '핑크', '민트', '차콜'],
+      colorHex: { '크림': '#f2ede2', '베이지': '#d8c3a5', '핑크': '#e9a7b8', '민트': '#8fbfae', '차콜': '#40403f' },
+      sizes: ['XS', 'S', 'M', 'L', 'XL'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245973-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245973-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245973-1.webp'
+      ],
+      description: ['색상 · 크림 / 베이지 / 핑크 / 민트 / 차콜', '사이즈 · XS / S / M / L / XL']
+    },
+    {
+      id: 'saerobin-006',
+      brandId: 'saerobin',
+      brand: '새로빈',
+      name: '히텍골지바디슈트상하',
+      itId: 'SB1245972',
+      releaseDate: '2026-11-18',
+      price: 15000,
+      categories: ['bebe'],
+      itemType: 'set',
+      colors: ['크림', '베이지', '핑크', '민트', '차콜'],
+      colorHex: { '크림': '#f2ede2', '베이지': '#d8c3a5', '핑크': '#e9a7b8', '민트': '#8fbfae', '차콜': '#40403f' },
+      sizes: ['S(6개월)', 'M(12개월)'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245972-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245972-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245972-1.webp'
+      ],
+      description: ['색상 · 크림 / 베이지 / 핑크 / 민트 / 차콜', '사이즈 · S(6개월) / M(12개월)']
+    },
+    {
+      id: 'saerobin-007',
+      brandId: 'saerobin',
+      brand: '새로빈',
+      name: '작은별골지실내복',
+      itId: 'SB1245971',
+      releaseDate: '2026-11-18',
+      price: 17000,
+      categories: ['bebe', 'unisex'],
+      itemType: 'homewear',
+      colors: ['크림', '모카', '그린'],
+      colorHex: { '크림': '#f2ede2', '모카': '#a9836a', '그린': '#7d9b6a' },
+      sizes: ['XS', 'S', 'M', 'L'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245971-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245971-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245971-1.webp'
+      ],
+      description: ['색상 · 크림 / 모카 / 그린', '사이즈 · XS / S / M / L']
+    },
+    {
+      id: 'saerobin-008',
+      brandId: 'saerobin',
+      brand: '새로빈',
+      name: '작은별골지바디슈트상하',
+      itId: 'SB1245970',
+      releaseDate: '2026-11-18',
+      price: 17000,
+      categories: ['bebe'],
+      itemType: 'set',
+      colors: ['크림', '모카', '그린'],
+      colorHex: { '크림': '#f2ede2', '모카': '#a9836a', '그린': '#7d9b6a' },
+      sizes: ['S(6개월)', 'M(12개월)'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245970-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245970-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245970-1.webp'
+      ],
+      description: ['색상 · 크림 / 모카 / 그린', '사이즈 · S(6개월) / M(12개월)']
+    },
+    {
+      id: 'saerobin-009',
+      brandId: 'saerobin',
+      brand: '새로빈',
+      name: '토스트스트라이프올인원',
+      itId: 'SB1245969',
+      releaseDate: '2026-11-18',
+      price: 21000,
+      categories: ['bebe'],
+      itemType: 'set',
+      colors: ['크림', '브라운'],
+      colorHex: { '크림': '#f2ede2', '브라운': '#7b5640' },
+      sizes: ['S(6개월)', 'M(12개월)', 'L(18개월)'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245969-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245969-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245969-1.webp'
+      ],
+      description: ['색상 · 크림 / 브라운', '사이즈 · S(6개월) / M(12개월) / L(18개월)']
+    },
+    {
+      id: 'saerobin-010',
+      brandId: 'saerobin',
+      brand: '새로빈',
+      name: '구름보아털조끼',
+      itId: 'SB1245968',
+      releaseDate: '2026-11-18',
+      price: 13000,
+      categories: ['bebe'],
+      itemType: 'outer',
+      colors: ['아이보리', '브라운'],
+      colorHex: { '아이보리': '#f3ece0', '브라운': '#7b5640' },
+      sizes: ['S(6개월)', 'M(12개월)', 'L(18개월)'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245968-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245968-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245968-1.webp'
+      ],
+      description: ['색상 · 아이보리 / 브라운', '사이즈 · S(6개월) / M(12개월) / L(18개월)']
+    },
+    {
+      id: 'saerobin-011',
+      brandId: 'saerobin',
+      brand: '새로빈',
+      name: '마시멜로벌룬롬퍼',
+      itId: 'SB1245967',
+      releaseDate: '2026-11-18',
+      price: 18000,
+      categories: ['bebe'],
+      itemType: 'etc',
+      colors: ['아이보리', '브라운'],
+      colorHex: { '아이보리': '#f3ece0', '브라운': '#7b5640' },
+      sizes: ['S(6개월)', 'M(12개월)', 'L(18개월)'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245967-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245967-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245967-1.webp'
+      ],
+      description: ['색상 · 아이보리 / 브라운', '사이즈 · S(6개월) / M(12개월) / L(18개월)', '발까지 덮는 올인원 롬퍼예요.']
+    },
+    {
+      id: 'saerobin-012',
+      brandId: 'saerobin',
+      brand: '새로빈',
+      name: '밀크티골지동글보넷',
+      itId: 'SB1245966',
+      releaseDate: '2026-11-18',
+      price: 8000,
+      categories: ['bebe'],
+      itemType: 'acc',
+      subcat: 'hat',
+      colors: ['크림', '베이지', '모카', '그레이', '블랙'],
+      colorHex: { '크림': '#f2ede2', '베이지': '#d8c3a5', '모카': '#a9836a', '그레이': '#9a9a9a', '블랙': '#2f2b28' },
+      sizes: ['FREE'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245966-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245966-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245966-1.webp'
+      ],
+      description: ['색상 · 크림 / 베이지 / 모카 / 그레이 / 블랙', '사이즈 · FREE']
+    },
+    {
+      id: 'saerobin-013',
+      brandId: 'saerobin',
+      brand: '새로빈',
+      name: '밀크티골지실내복',
+      itId: 'SB1245965',
+      releaseDate: '2026-11-18',
+      price: 16000,
+      categories: ['bebe', 'unisex'],
+      itemType: 'homewear',
+      colors: ['크림', '베이지', '모카', '그레이', '블랙'],
+      colorHex: { '크림': '#f2ede2', '베이지': '#d8c3a5', '모카': '#a9836a', '그레이': '#9a9a9a', '블랙': '#2f2b28' },
+      sizes: ['XS', 'S', 'M', 'L'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245965-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245965-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245965-1.webp'
+      ],
+      description: ['색상 · 크림 / 베이지 / 모카 / 그레이 / 블랙', '사이즈 · XS / S / M / L']
+    },
+    {
+      id: 'saerobin-014',
+      brandId: 'saerobin',
+      brand: '새로빈',
+      name: '밀크티골지바디슈트',
+      itId: 'SB1245964',
+      releaseDate: '2026-11-18',
+      price: 11000,
+      categories: ['bebe'],
+      itemType: 'etc',
+      colors: ['크림', '베이지', '모카', '그레이', '블랙'],
+      colorHex: { '크림': '#f2ede2', '베이지': '#d8c3a5', '모카': '#a9836a', '그레이': '#9a9a9a', '블랙': '#2f2b28' },
+      sizes: ['S(6개월)', 'M(12개월)'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245964-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245964-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245964-1.webp'
+      ],
+      description: ['색상 · 크림 / 베이지 / 모카 / 그레이 / 블랙', '사이즈 · S(6개월) / M(12개월)', '바디슈트 단품이에요. 하의는 따로 골라 주세요.']
+    },
+    {
+      id: 'saerobin-015',
+      brandId: 'saerobin',
+      brand: '새로빈',
+      name: '밀크티골지배앓이바지',
+      itId: 'SB1245963',
+      releaseDate: '2026-11-18',
+      price: 10000,
+      categories: ['bebe'],
+      itemType: 'bottom',
+      colors: ['크림', '베이지', '모카', '그레이', '블랙'],
+      colorHex: { '크림': '#f2ede2', '베이지': '#d8c3a5', '모카': '#a9836a', '그레이': '#9a9a9a', '블랙': '#2f2b28' },
+      sizes: ['S(6개월)', 'M(12개월)'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245963-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245963-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245963-1.webp'
+      ],
+      description: ['색상 · 크림 / 베이지 / 모카 / 그레이 / 블랙', '사이즈 · S(6개월) / M(12개월)']
+    },
+    {
+      id: 'saerobin-016',
+      brandId: 'saerobin',
+      brand: '새로빈',
+      name: '쿠키후리스실내복',
+      itId: 'SB1245962',
+      releaseDate: '2026-11-18',
+      price: 15000,
+      categories: ['bebe', 'unisex'],
+      itemType: 'homewear',
+      colors: ['레드', '베이지', '브라운'],
+      colorHex: { '레드': '#b23a48', '베이지': '#d8c3a5', '브라운': '#7b5640' },
+      sizes: ['XS', 'S', 'M', 'L', 'XL'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245962-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245962-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245962-1.webp'
+      ],
+      description: ['색상 · 레드 / 베이지 / 브라운', '사이즈 · XS / S / M / L / XL']
+    },
+    {
+      id: 'saerobin-017',
+      brandId: 'saerobin',
+      brand: '새로빈',
+      name: '쿠키후리스바디슈트상하',
+      itId: 'SB1245961',
+      releaseDate: '2026-11-18',
+      price: 16000,
+      categories: ['bebe'],
+      itemType: 'set',
+      colors: ['레드', '베이지', '브라운'],
+      colorHex: { '레드': '#b23a48', '베이지': '#d8c3a5', '브라운': '#7b5640' },
+      sizes: ['S(6개월)', 'M(12개월)'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245961-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245961-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245961-1.webp'
+      ],
+      description: ['색상 · 레드 / 베이지 / 브라운', '사이즈 · S(6개월) / M(12개월)']
+    },
+    {
+      id: 'saerobin-018',
+      brandId: 'saerobin',
+      brand: '새로빈',
+      name: '줄무늬후리스반폴라티',
+      itId: 'SB1245960',
+      releaseDate: '2026-11-18',
+      price: 12000,
+      categories: ['bebe', 'unisex'],
+      itemType: 'top',
+      colors: ['오렌지', '블루', '브라운'],
+      colorHex: { '오렌지': '#e08a4a', '블루': '#7fb2d9', '브라운': '#7b5640' },
+      sizes: ['XS', 'S', 'M', 'L', 'XL'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245960-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245960-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245960-1.webp'
+      ],
+      description: ['색상 · 오렌지 / 블루 / 브라운', '사이즈 · XS / S / M / L / XL']
+    },
+    {
+      id: 'saerobin-019',
+      brandId: 'saerobin',
+      brand: '새로빈',
+      name: '몽글몽글벌룬팬츠',
+      itId: 'SB1245959',
+      releaseDate: '2026-11-18',
+      price: 14000,
+      categories: ['bebe', 'unisex'],
+      itemType: 'bottom',
+      colors: ['크림', '베이지', '그린'],
+      colorHex: { '크림': '#f2ede2', '베이지': '#d8c3a5', '그린': '#7d9b6a' },
+      sizes: ['XS', 'S', 'M', 'L', 'XL'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245959-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245959-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245959-1.webp'
+      ],
+      description: ['색상 · 크림 / 베이지 / 그린', '사이즈 · XS / S / M / L / XL']
+    },
+    {
+      id: 'saerobin-020',
+      brandId: 'saerobin',
+      brand: '새로빈',
+      name: '히텍실내복',
+      itId: 'SB1245958',
+      releaseDate: '2026-11-18',
+      price: 13000,
+      categories: ['bebe', 'unisex'],
+      itemType: 'homewear',
+      colors: ['검정', '그레이', '베이지', '노랑', '민트', '블루', '보라'],
+      colorHex: { '검정': '#2f2b28', '그레이': '#9a9a9a', '베이지': '#d8c3a5', '노랑': '#e8c95a', '민트': '#8fbfae', '블루': '#7fb2d9', '보라': '#9b7fbf' },
+      sizes: ['XS', 'S', 'M', 'L', 'XL', 'JS', 'JM'],
+      sizeAdd: { 'JS': 2000, 'JM': 2000 },
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245958-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245958-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245958-1.webp'
+      ],
+      description: ['색상 · 검정 / 그레이 / 베이지 / 노랑 / 민트 / 블루 / 보라', '사이즈 · XS / S / M / L / XL / JS / JM', '사이즈 추가금 · JS +2,000원, JM +2,000원']
+    },
+    {
+      id: 'saerobin-021',
+      brandId: 'saerobin',
+      brand: '새로빈',
+      name: '골지실내복',
+      itId: 'SB1245957',
+      releaseDate: '2026-11-18',
+      price: 14000,
+      categories: ['bebe', 'unisex'],
+      itemType: 'homewear',
+      colors: ['오트밀', '아이보리', '베이지', '브라운', '그레이', '블랙', '민트', '노랑', '핑크', '보라'],
+      colorHex: { '오트밀': '#d6cbb8', '아이보리': '#f3ece0', '베이지': '#d8c3a5', '브라운': '#7b5640', '그레이': '#9a9a9a', '블랙': '#2f2b28', '민트': '#8fbfae', '노랑': '#e8c95a', '핑크': '#e9a7b8', '보라': '#9b7fbf' },
+      sizes: ['XS', 'S', 'M', 'L'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245957-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245957-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245957-1.webp'
+      ],
+      description: ['색상 · 오트밀 / 아이보리 / 베이지 / 브라운 / 그레이 / 블랙 / 민트 / 노랑 / 핑크 / 보라', '사이즈 · XS / S / M / L']
+    },
+    {
+      id: 'saerobin-022',
+      brandId: 'saerobin',
+      brand: '새로빈',
+      name: '골지바디슈트',
+      itId: 'SB1245956',
+      releaseDate: '2026-11-18',
+      price: 10000,
+      categories: ['bebe'],
+      itemType: 'etc',
+      colors: ['오트밀', '아이보리', '베이지', '브라운', '그레이', '블랙', '민트', '노랑', '핑크', '보라'],
+      colorHex: { '오트밀': '#d6cbb8', '아이보리': '#f3ece0', '베이지': '#d8c3a5', '브라운': '#7b5640', '그레이': '#9a9a9a', '블랙': '#2f2b28', '민트': '#8fbfae', '노랑': '#e8c95a', '핑크': '#e9a7b8', '보라': '#9b7fbf' },
+      sizes: ['S(6개월)', 'M(12개월)'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245956-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245956-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245956-1.webp'
+      ],
+      description: ['색상 · 오트밀 / 아이보리 / 베이지 / 브라운 / 그레이 / 블랙 / 민트 / 노랑 / 핑크 / 보라', '사이즈 · S(6개월) / M(12개월)', '바디슈트 단품이에요. 하의는 따로 골라 주세요.']
+    },
+    {
+      id: 'saerobin-023',
+      brandId: 'saerobin',
+      brand: '새로빈',
+      name: '골지배앓이레깅스',
+      itId: 'SB1245955',
+      releaseDate: '2026-11-18',
+      price: 9000,
+      categories: ['bebe'],
+      itemType: 'bottom',
+      colors: ['오트밀', '아이보리', '베이지', '브라운', '그레이', '블랙', '민트', '노랑', '핑크', '보라'],
+      colorHex: { '오트밀': '#d6cbb8', '아이보리': '#f3ece0', '베이지': '#d8c3a5', '브라운': '#7b5640', '그레이': '#9a9a9a', '블랙': '#2f2b28', '민트': '#8fbfae', '노랑': '#e8c95a', '핑크': '#e9a7b8', '보라': '#9b7fbf' },
+      sizes: ['S(6개월)', 'M(12개월)'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245955-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245955-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245955-1.webp'
+      ],
+      description: ['색상 · 오트밀 / 아이보리 / 베이지 / 브라운 / 그레이 / 블랙 / 민트 / 노랑 / 핑크 / 보라', '사이즈 · S(6개월) / M(12개월)']
+    },
+    {
+      id: 'saerobin-024',
+      brandId: 'saerobin',
+      brand: '새로빈',
+      name: '골지동글보넷',
+      itId: 'SB1245954',
+      releaseDate: '2026-11-18',
+      price: 8000,
+      categories: ['bebe'],
+      itemType: 'acc',
+      subcat: 'hat',
+      colors: ['오트밀', '아이보리', '베이지', '브라운', '그레이', '블랙', '민트', '노랑', '핑크', '보라'],
+      colorHex: { '오트밀': '#d6cbb8', '아이보리': '#f3ece0', '베이지': '#d8c3a5', '브라운': '#7b5640', '그레이': '#9a9a9a', '블랙': '#2f2b28', '민트': '#8fbfae', '노랑': '#e8c95a', '핑크': '#e9a7b8', '보라': '#9b7fbf' },
+      sizes: ['FREE'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245954-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245954-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245954-1.webp'
+      ],
+      description: ['색상 · 오트밀 / 아이보리 / 베이지 / 브라운 / 그레이 / 블랙 / 민트 / 노랑 / 핑크 / 보라', '사이즈 · FREE']
+    },
+    {
+      id: 'saerobin-025',
+      brandId: 'saerobin',
+      brand: '새로빈',
+      name: '페이크퍼머플러',
+      itId: 'SB1245953',
+      releaseDate: '2026-11-18',
+      price: 6400,
+      categories: ['unisex'],
+      itemType: 'acc',
+      subcat: 'scarf',
+      colors: ['아이보리', '베이지', '그레이', '핑크', '블랙'],
+      colorHex: { '아이보리': '#f3ece0', '베이지': '#d8c3a5', '그레이': '#9a9a9a', '핑크': '#e9a7b8', '블랙': '#2f2b28' },
+      sizes: ['FREE'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245953-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245953-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245953-1.webp'
+      ],
+      description: ['색상 · 아이보리 / 베이지 / 그레이 / 핑크 / 블랙', '사이즈 · FREE']
+    },
+    {
+      id: 'saerobin-026',
+      brandId: 'saerobin',
+      brand: '새로빈',
+      name: '퍼프기모블라우스상하',
+      itId: 'SB1245952',
+      releaseDate: '2026-11-18',
+      price: 19000,
+      categories: ['bebe', 'girl'],
+      itemType: 'set',
+      colors: ['화이트', '핑크'],
+      colorHex: { '화이트': '#ffffff', '핑크': '#e9a7b8' },
+      sizes: ['XS', 'S', 'M', 'L', 'XL'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245952-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245952-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245952-1.webp'
+      ],
+      description: ['색상 · 화이트 / 핑크', '사이즈 · XS / S / M / L / XL']
+    },
+    {
+      id: 'saerobin-027',
+      brandId: 'saerobin',
+      brand: '새로빈',
+      name: '후리스토끼자수수면조끼',
+      itId: 'SB1245951',
+      releaseDate: '2026-11-18',
+      price: 14000,
+      categories: ['bebe', 'girl'],
+      itemType: 'outer',
+      colors: ['핑크', '화이트'],
+      colorHex: { '핑크': '#e9a7b8', '화이트': '#ffffff' },
+      sizes: ['S(1y)', 'M(2y)', 'L(3y)'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245951-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245951-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245951-1.webp'
+      ],
+      description: ['색상 · 핑크 / 화이트', '사이즈 · S(1y) / M(2y) / L(3y)']
+    },
+    {
+      id: 'saerobin-028',
+      brandId: 'saerobin',
+      brand: '새로빈',
+      name: '후리스곰자수수면조끼',
+      itId: 'SB1245950',
+      releaseDate: '2026-11-18',
+      price: 14000,
+      categories: ['bebe', 'unisex'],
+      itemType: 'outer',
+      colors: ['브라운', '베이지'],
+      colorHex: { '브라운': '#7b5640', '베이지': '#d8c3a5' },
+      sizes: ['S(1y)', 'M(2y)', 'L(3y)'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245950-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245950-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245950-1.webp'
+      ],
+      description: ['색상 · 브라운 / 베이지', '사이즈 · S(1y) / M(2y) / L(3y)']
+    },
+    {
+      id: 'saerobin-029',
+      brandId: 'saerobin',
+      brand: '새로빈',
+      name: '곰돌이후드워머',
+      itId: 'SB1245949',
+      releaseDate: '2026-11-18',
+      price: 15000,
+      categories: ['bebe', 'unisex'],
+      itemType: 'acc',
+      subcat: 'hat',
+      colors: ['아이보리', '브라운'],
+      colorHex: { '아이보리': '#f3ece0', '브라운': '#7b5640' },
+      sizes: ['S(베이비)', 'M(키즈)'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245949-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245949-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/saerobin/1245949-1.webp'
+      ],
+      description: ['색상 · 아이보리 / 브라운', '사이즈 · S(베이비) / M(키즈)']
     },
   ]
 };
