@@ -82190,6 +82190,109 @@ window.HYEONMARKET_DATA = {
       description: ['색상 · 화이트', '사이즈 · 120 / 130 / 140 / 150 / 160 / 170 / 180']
     },
     {
+      id: 'cldmaman-027',
+      brandId: 'cldmaman',
+      brand: '씨엘드마망',
+      name: '블랙뭉치슈트(산타양말세트)',
+      itId: 'C1248518',
+      releaseDate: '2026-12-07',
+      price: 36000,
+      categories: ['bebe'],
+      itemType: 'etc',
+      colors: ['블랙'],
+      colorHex: { '블랙': '#2f2b28' },
+      sizes: ['XS', 'S', 'M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/cldmaman/027-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/cldmaman/027-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/cldmaman/027-1.webp'
+      ],
+      description: ['색상 · 블랙', '사이즈 · XS / S / M']
+    },
+    {
+      id: 'cldmaman-028',
+      brandId: 'cldmaman',
+      brand: '씨엘드마망',
+      name: '메리니삭스(2컬러세트)',
+      itId: 'C1248517',
+      releaseDate: '2026-12-07',
+      price: 15000,
+      categories: ['bebe'],
+      itemType: 'acc',
+      subcat: 'sock',
+      colors: ['2컬러세트'],
+      sizes: ['S(1-2Y)', 'M(3-4Y)'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/cldmaman/028-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/cldmaman/028-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/cldmaman/028-1.webp'
+      ],
+      description: ['색상 · 2컬러세트', '사이즈 · S(1-2Y) / M(3-4Y)']
+    },
+    {
+      id: 'cldmaman-029',
+      brandId: 'cldmaman',
+      brand: '씨엘드마망',
+      name: '메리도트바라클라바',
+      itId: 'C1248516',
+      releaseDate: '2026-12-07',
+      price: 13000,
+      categories: ['bebe'],
+      itemType: 'acc',
+      subcat: 'hat',
+      colors: ['요정', '곰돌이'],
+      sizes: ['FREE'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/cldmaman/029-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/cldmaman/029-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/cldmaman/029-1.webp'
+      ],
+      description: ['색상 · 요정 / 곰돌이', '사이즈 · FREE']
+    },
+    {
+      id: 'cldmaman-030',
+      brandId: 'cldmaman',
+      brand: '씨엘드마망',
+      name: '산타줄뭉치슈트',
+      itId: 'C1248515',
+      releaseDate: '2026-12-07',
+      price: 28000,
+      categories: ['bebe'],
+      itemType: 'etc',
+      colors: ['레드ST'],
+      sizes: ['XS', 'S', 'M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/cldmaman/030-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/cldmaman/030-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/cldmaman/030-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/cldmaman/030-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/cldmaman/030-3.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/cldmaman/030-4.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/cldmaman/030-5.webp'
+      ],
+      description: ['색상 · 레드ST', '사이즈 · XS / S / M']
+    },
+    {
+      id: 'cldmaman-031',
+      brandId: 'cldmaman',
+      brand: '씨엘드마망',
+      name: '레드뭉치슈트',
+      itId: 'C1248514',
+      releaseDate: '2026-12-07',
+      price: 28000,
+      categories: ['bebe'],
+      itemType: 'etc',
+      colors: ['레드'],
+      colorHex: { '레드': '#c0362c' },
+      sizes: ['XS', 'S', 'M'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/cldmaman/031-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/cldmaman/031-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/cldmaman/031-1.webp'
+      ],
+      description: ['색상 · 레드', '사이즈 · XS / S / M']
+    },
+    {
       id: 'anggo-bebe-001',
       brandId: 'anggo-bebe',
       brand: '앙꼬 베베',
