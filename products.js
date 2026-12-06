@@ -175127,6 +175127,78 @@ window.HYEONMARKET_DATA = {
       description: ['색상 · 산타', '사이즈 · FREE']
     },
     {
+      id: 'koenko-043',
+      brandId: 'koenko',
+      brand: '코엔코',
+      name: '피치골지티',
+      itId: '4C1796556338',
+      releaseDate: '2026-12-06',
+      price: 13000,
+      categories: ['unisex'],
+      itemType: 'top',
+      colors: ['오트밀', '민트', '멜란지'],
+      colorHex: { '오트밀': '#d6cbb8', '민트': '#8aa87e', '멜란지': '#9a9a9a' },
+      sizes: ['XXS', 'XS', 'S', 'M', 'L'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/koenko/043-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/koenko/043-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/koenko/043-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/koenko/043-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/koenko/043-3.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/koenko/043-4.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/koenko/043-5.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/koenko/043-6.webp'
+      ],
+      description: ['색상 · 오트밀 / 민트 / 멜란지', '사이즈 · XXS / XS / S / M / L']
+    },
+
+    {
+      id: 'koenko-044',
+      brandId: 'koenko',
+      brand: '코엔코',
+      name: '포근머플러',
+      itId: '3C1796556338',
+      releaseDate: '2026-12-06',
+      price: 13000,
+      categories: ['unisex'],
+      itemType: 'acc',
+      subcat: 'scarf',
+      colors: ['꽃', '하트'],
+      colorHex: { '꽃': '#e9a7b8', '하트': '#e2778c' },
+      sizes: ['FREE'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/koenko/044-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/koenko/044-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/koenko/044-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/koenko/044-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/koenko/044-3.webp'
+      ],
+      description: ['색상 · 꽃 / 하트', '사이즈 · FREE']
+    },
+
+    {
+      id: 'koenko-045',
+      brandId: 'koenko',
+      brand: '코엔코',
+      name: '동그리냐옹모자',
+      itId: '2C1796556338',
+      releaseDate: '2026-12-06',
+      price: 13000,
+      categories: ['unisex'],
+      itemType: 'acc',
+      subcat: 'hat',
+      colors: ['크림', '브라운'],
+      colorHex: { '크림': '#f2ede2', '브라운': '#7b5640' },
+      sizes: ['FREE'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/koenko/045-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/koenko/045-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/koenko/045-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/koenko/045-2.webp'
+      ],
+      description: ['색상 · 크림 / 브라운', '사이즈 · FREE']
+    },
+    {
       id: 'bello-001',
       brandId: 'bello',
       brand: '벨로',
