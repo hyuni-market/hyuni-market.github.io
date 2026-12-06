@@ -1133,7 +1133,7 @@ window.HYEONMARKET_DATA = {
       name: '아티클',
       nameEn: 'ARTICLE',
       categories: ['unisex'],
-      sizeNote: 'S~XL은 키즈, JS·JM은 주니어 사이즈예요. JS 이상은 사이즈 추가금이 붙어요. 맘FREE가 있는 상품은 엄마 사이즈예요.',
+      sizeImage: 'assets/catalog/sizes/article.jpg',
     },
     {
       id: 'aladin',
