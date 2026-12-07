@@ -43333,19 +43333,19 @@ window.HYEONMARKET_DATA = {
       colorHex: { '옐로우': '#e8c95a', '크림': '#f2ede2' },
       sizes: ['12m', '18m', 'S', 'M', 'L', 'XL', 'JS'],
       sizeAdd: { 'S': 3000, 'M': 3000, 'L': 3000, 'XL': 3000, 'JS': 5000 },
-      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/001-t.webp',
-      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/001-1.webp',
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/11c1796586616-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/11c1796586616-1.webp',
       detailImages: [
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/001-1.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/001-2.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/001-3.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/001-4.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/001-5.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/001-6.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/001-7.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/001-8.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/001-9.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/001-10.webp'
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/11c1796586616-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/11c1796586616-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/11c1796586616-3.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/11c1796586616-4.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/11c1796586616-5.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/11c1796586616-6.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/11c1796586616-7.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/11c1796586616-8.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/11c1796586616-9.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/11c1796586616-10.webp'
       ],
       description: ['색상 · 옐로우 / 크림', '사이즈 · 12m / 18m / S / M / L / XL / JS']
     },
@@ -44039,16 +44039,19 @@ window.HYEONMARKET_DATA = {
       colors: ['크림', '그레이', '올리브', '레드'],
       colorHex: { '크림': '#f2ede2', '그레이': '#9a9a9a', '올리브': '#7d8455', '레드': '#b23a48' },
       sizes: ['6m', '12m', '18m'],
-      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/033-t.webp',
-      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/033-1.webp',
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/8c1796586614-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/8c1796586614-1.webp',
       detailImages: [
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/033-1.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/033-2.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/033-3.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/033-4.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/033-5.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/033-6.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/033-7.webp'
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/8c1796586614-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/8c1796586614-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/8c1796586614-3.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/8c1796586614-4.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/8c1796586614-5.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/8c1796586614-6.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/8c1796586614-7.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/8c1796586614-8.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/8c1796586614-9.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/8c1796586614-10.webp'
       ],
       description: ['색상 · 크림 / 그레이 / 올리브 / 레드', '사이즈 · 6m / 12m / 18m']
     },
@@ -44122,18 +44125,19 @@ window.HYEONMARKET_DATA = {
       colors: ['퍼플', '레드'],
       colorHex: { '퍼플': '#9b7fbf', '레드': '#b23a48' },
       sizes: ['S(~12m)', 'M(12m~18m)', 'L(18~36m)'],
-      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/036-t.webp',
-      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/036-1.webp',
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/7c1796586613-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/7c1796586613-1.webp',
       detailImages: [
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/036-1.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/036-2.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/036-3.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/036-4.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/036-5.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/036-6.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/036-7.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/036-8.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/036-9.webp'
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/7c1796586613-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/7c1796586613-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/7c1796586613-3.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/7c1796586613-4.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/7c1796586613-5.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/7c1796586613-6.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/7c1796586613-7.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/7c1796586613-8.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/7c1796586613-9.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/7c1796586613-10.webp'
       ],
       description: ['색상 · 퍼플 / 레드', '사이즈 · S(~12m) / M(12m~18m) / L(18~36m)']
     },
@@ -44258,19 +44262,19 @@ window.HYEONMARKET_DATA = {
       colors: ['아이', '블랙'],
       colorHex: { '블랙': '#2f2b28' },
       sizes: ['S(~12m)', 'M(12m~18m)', 'L(18~36m)'],
-      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/041-t.webp',
-      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/041-1.webp',
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/4c1796586610-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/4c1796586610-1.webp',
       detailImages: [
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/041-1.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/041-2.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/041-3.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/041-4.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/041-5.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/041-6.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/041-7.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/041-8.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/041-9.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/041-10.webp'
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/4c1796586610-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/4c1796586610-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/4c1796586610-3.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/4c1796586610-4.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/4c1796586610-5.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/4c1796586610-6.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/4c1796586610-7.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/4c1796586610-8.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/4c1796586610-9.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/4c1796586610-10.webp'
       ],
       description: ['색상 · 아이 / 블랙', '사이즈 · S(~12m) / M(12m~18m) / L(18~36m)']
     },
@@ -44556,24 +44560,25 @@ window.HYEONMARKET_DATA = {
       price: 13000,
       categories: ['girl', 'bebe'],
       itemType: 'top',
-      colors: ['레드', '올리브', '크림'],
-      colorHex: { '레드': '#b23a48', '올리브': '#7d8455', '크림': '#f2ede2' },
+      colors: ['레드', '올리브', '크림', '퍼플'],
+      colorHex: { '레드': '#b23a48', '올리브': '#7d8455', '크림': '#f2ede2', '퍼플': '#9b7fbf' },
       sizes: ['12m', '18m', 'S', 'M', 'L', 'XL', 'JS'],
       sizeAdd: { 'S': 2000, 'M': 2000, 'L': 2000, 'XL': 2000, 'JS': 3000 },
-      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/066-t.webp',
-      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/066-1.webp',
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/2c1796586609-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/2c1796586609-1.webp',
       detailImages: [
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/066-1.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/066-2.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/066-3.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/066-4.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/066-5.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/066-6.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/066-7.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/066-8.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/066-9.webp'
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/2c1796586609-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/2c1796586609-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/2c1796586609-3.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/2c1796586609-4.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/2c1796586609-5.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/2c1796586609-6.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/2c1796586609-7.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/2c1796586609-8.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/2c1796586609-9.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/2c1796586609-10.webp'
       ],
-      description: ['색상 · 레드 / 올리브 / 크림', '사이즈 · 12m / 18m / S / M / L / XL / JS']
+      description: ['색상 · 레드 / 올리브 / 크림 / 퍼플', '사이즈 · 12m / 18m / S / M / L / XL / JS']
     },
     {
       id: 'azelia-067',
@@ -44612,19 +44617,17 @@ window.HYEONMARKET_DATA = {
       colors: ['레드', '블랙', '아이', '핑크'],
       colorHex: { '레드': '#b23a48', '블랙': '#2f2b28', '핑크': '#e9a7b8' },
       sizes: ['12m', '18m', 'S', 'M', 'L', 'XL'],
-      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/068-t.webp',
-      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/068-1.webp',
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/9c1796586614-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/9c1796586614-1.webp',
       detailImages: [
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/068-1.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/068-2.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/068-3.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/068-4.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/068-5.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/068-6.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/068-7.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/068-8.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/068-9.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/068-10.webp'
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/9c1796586614-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/9c1796586614-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/9c1796586614-3.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/9c1796586614-4.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/9c1796586614-5.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/9c1796586614-6.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/9c1796586614-7.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/9c1796586614-8.webp'
       ],
       description: ['색상 · 레드 / 블랙 / 아이 / 핑크', '사이즈 · 12m / 18m / S / M / L / XL']
     },
@@ -169401,10 +169404,19 @@ window.HYEONMARKET_DATA = {
       colors: ['아이', '블랙', '핑크', '연보라', '그레이'],
       colorHex: { '아이': '#f4f1e8', '블랙': '#2b2b2b', '핑크': '#efb3c0', '연보라': '#c6b6dc', '그레이': '#a7a7a7' },
       sizes: ['프리'],
-      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246712-t.webp',
-      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246712-1.webp',
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/18c1796586360-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/18c1796586360-1.webp',
       detailImages: [
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246712-1.webp'
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/18c1796586360-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/18c1796586360-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/18c1796586360-3.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/18c1796586360-4.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/18c1796586360-5.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/18c1796586360-6.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/18c1796586360-7.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/18c1796586360-8.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/18c1796586360-9.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/18c1796586360-10.webp'
       ],
       description: ['색상 · 아이 / 블랙 / 핑크 / 연보라 / 그레이', '사이즈 · 프리']
     },
@@ -169422,10 +169434,19 @@ window.HYEONMARKET_DATA = {
       colors: ['핑크', '소라', '브라운', '그레이'],
       colorHex: { '핑크': '#efb3c0', '소라': '#8fc4dd', '브라운': '#8b6a4f', '그레이': '#a7a7a7' },
       sizes: ['프리'],
-      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246711-t.webp',
-      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246711-1.webp',
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/5c1796586285-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/5c1796586285-1.webp',
       detailImages: [
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246711-1.webp'
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/5c1796586285-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/5c1796586285-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/5c1796586285-3.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/5c1796586285-4.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/5c1796586285-5.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/5c1796586285-6.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/5c1796586285-7.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/5c1796586285-8.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/5c1796586285-9.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/5c1796586285-10.webp'
       ],
       description: ['색상 · 핑크 / 소라 / 브라운 / 그레이', '사이즈 · 프리']
     },
@@ -169443,10 +169464,19 @@ window.HYEONMARKET_DATA = {
       colors: ['핑크', '소라', '브라운', '그레이'],
       colorHex: { '핑크': '#efb3c0', '소라': '#8fc4dd', '브라운': '#8b6a4f', '그레이': '#a7a7a7' },
       sizes: ['프리'],
-      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246710-t.webp',
-      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246710-1.webp',
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/6c1796586286-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/6c1796586286-1.webp',
       detailImages: [
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246710-1.webp'
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/6c1796586286-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/6c1796586286-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/6c1796586286-3.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/6c1796586286-4.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/6c1796586286-5.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/6c1796586286-6.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/6c1796586286-7.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/6c1796586286-8.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/6c1796586286-9.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/6c1796586286-10.webp'
       ],
       description: ['색상 · 핑크 / 소라 / 브라운 / 그레이', '사이즈 · 프리']
     },
@@ -169463,10 +169493,19 @@ window.HYEONMARKET_DATA = {
       colors: ['핑크', '라임옐로우'],
       colorHex: { '핑크': '#efb3c0', '라임옐로우': '#d9e069' },
       sizes: ['S', 'M', 'L'],
-      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246709-t.webp',
-      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246709-1.webp',
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/7c1796586289-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/7c1796586289-1.webp',
       detailImages: [
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246709-1.webp'
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/7c1796586289-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/7c1796586289-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/7c1796586289-3.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/7c1796586289-4.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/7c1796586289-5.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/7c1796586289-6.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/7c1796586289-7.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/7c1796586289-8.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/7c1796586289-9.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/7c1796586289-10.webp'
       ],
       description: ['색상 · 핑크 / 라임옐로우', '사이즈 · S / M / L']
     },
@@ -169483,10 +169522,19 @@ window.HYEONMARKET_DATA = {
       colors: ['아이', '베이지'],
       colorHex: { '아이': '#f4f1e8', '베이지': '#ddcdb4' },
       sizes: ['S', 'M', 'L'],
-      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246708-t.webp',
-      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246708-1.webp',
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/8c1796586295-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/8c1796586295-1.webp',
       detailImages: [
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246708-1.webp'
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/8c1796586295-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/8c1796586295-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/8c1796586295-3.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/8c1796586295-4.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/8c1796586295-5.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/8c1796586295-6.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/8c1796586295-7.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/8c1796586295-8.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/8c1796586295-9.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/8c1796586295-10.webp'
       ],
       description: ['색상 · 아이 / 베이지', '사이즈 · S / M / L']
     },
@@ -169503,10 +169551,19 @@ window.HYEONMARKET_DATA = {
       colors: ['아이', '브라운', '민트'],
       colorHex: { '아이': '#f4f1e8', '브라운': '#8b6a4f', '민트': '#a8cfbf' },
       sizes: ['S', 'M', 'L'],
-      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246707-t.webp',
-      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246707-1.webp',
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/10c1796586304-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/10c1796586304-1.webp',
       detailImages: [
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246707-1.webp'
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/10c1796586304-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/10c1796586304-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/10c1796586304-3.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/10c1796586304-4.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/10c1796586304-5.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/10c1796586304-6.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/10c1796586304-7.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/10c1796586304-8.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/10c1796586304-9.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/10c1796586304-10.webp'
       ],
       description: ['색상 · 아이 / 브라운 / 민트', '사이즈 · S / M / L']
     },
@@ -169523,10 +169580,19 @@ window.HYEONMARKET_DATA = {
       colors: ['아이', '블랙', '레드', '옐로우', '브라운', '그레이'],
       colorHex: { '아이': '#f4f1e8', '블랙': '#2b2b2b', '레드': '#c8382f', '옐로우': '#f2d05a', '브라운': '#8b6a4f', '그레이': '#a7a7a7' },
       sizes: ['S', 'M', 'L'],
-      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246706-t.webp',
-      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246706-1.webp',
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/11c1796586309-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/11c1796586309-1.webp',
       detailImages: [
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246706-1.webp'
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/11c1796586309-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/11c1796586309-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/11c1796586309-3.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/11c1796586309-4.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/11c1796586309-5.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/11c1796586309-6.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/11c1796586309-7.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/11c1796586309-8.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/11c1796586309-9.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/11c1796586309-10.webp'
       ],
       description: ['색상 · 아이 / 블랙 / 레드 / 옐로우 / 브라운 / 그레이', '사이즈 · S / M / L']
     },
@@ -169543,10 +169609,19 @@ window.HYEONMARKET_DATA = {
       colors: ['레드', '블랙'],
       colorHex: { '레드': '#c8382f', '블랙': '#2b2b2b' },
       sizes: ['S', 'M', 'L'],
-      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246705-t.webp',
-      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246705-1.webp',
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/4c1796586283-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/4c1796586283-1.webp',
       detailImages: [
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246705-1.webp'
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/4c1796586283-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/4c1796586283-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/4c1796586283-3.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/4c1796586283-4.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/4c1796586283-5.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/4c1796586283-6.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/4c1796586283-7.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/4c1796586283-8.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/4c1796586283-9.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/4c1796586283-10.webp'
       ],
       description: ['색상 · 레드 / 블랙', '사이즈 · S / M / L']
     },
@@ -169563,10 +169638,19 @@ window.HYEONMARKET_DATA = {
       colors: ['크림', '옐로우', '그린'],
       colorHex: { '크림': '#f6efe0', '옐로우': '#f2d05a', '그린': '#5d8a54' },
       sizes: ['S', 'M', 'L'],
-      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246704-t.webp',
-      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246704-1.webp',
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/20c1796586368-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/20c1796586368-1.webp',
       detailImages: [
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246704-1.webp'
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/20c1796586368-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/20c1796586368-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/20c1796586368-3.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/20c1796586368-4.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/20c1796586368-5.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/20c1796586368-6.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/20c1796586368-7.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/20c1796586368-8.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/20c1796586368-9.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/20c1796586368-10.webp'
       ],
       description: ['색상 · 크림 / 옐로우 / 그린', '사이즈 · S / M / L']
     },
@@ -169583,10 +169667,19 @@ window.HYEONMARKET_DATA = {
       colors: ['핑크', '그레이', '카멜브라운', '카키'],
       colorHex: { '핑크': '#efb3c0', '그레이': '#a7a7a7', '카멜브라운': '#b08356', '카키': '#7d7a55' },
       sizes: ['S', 'M', 'L'],
-      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246703-t.webp',
-      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246703-1.webp',
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/16c1796586347-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/16c1796586347-1.webp',
       detailImages: [
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246703-1.webp'
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/16c1796586347-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/16c1796586347-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/16c1796586347-3.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/16c1796586347-4.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/16c1796586347-5.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/16c1796586347-6.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/16c1796586347-7.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/16c1796586347-8.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/16c1796586347-9.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/16c1796586347-10.webp'
       ],
       description: ['색상 · 핑크 / 그레이 / 카멜브라운 / 카키', '사이즈 · S / M / L']
     },
@@ -169603,10 +169696,19 @@ window.HYEONMARKET_DATA = {
       colors: ['핑크토끼', '농장', '풍선오리', '플라워'],
       colorHex: { '핑크토끼': '#ddd', '농장': '#ddd', '풍선오리': '#ddd', '플라워': '#ddd' },
       sizes: ['S', 'M', 'L'],
-      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246702-t.webp',
-      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246702-1.webp',
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/13c1796586330-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/13c1796586330-1.webp',
       detailImages: [
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246702-1.webp'
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/13c1796586330-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/13c1796586330-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/13c1796586330-3.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/13c1796586330-4.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/13c1796586330-5.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/13c1796586330-6.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/13c1796586330-7.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/13c1796586330-8.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/13c1796586330-9.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/13c1796586330-10.webp'
       ],
       description: ['색상 · 핑크토끼 / 농장 / 풍선오리 / 플라워', '사이즈 · S / M / L']
     },
@@ -169623,10 +169725,19 @@ window.HYEONMARKET_DATA = {
       colors: ['크림', '옐로우', '소라', '레드'],
       colorHex: { '크림': '#f6efe0', '옐로우': '#f2d05a', '소라': '#8fc4dd', '레드': '#c8382f' },
       sizes: ['S', 'M', 'L'],
-      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246701-t.webp',
-      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246701-1.webp',
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/17c1796586356-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/17c1796586356-1.webp',
       detailImages: [
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246701-1.webp'
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/17c1796586356-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/17c1796586356-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/17c1796586356-3.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/17c1796586356-4.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/17c1796586356-5.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/17c1796586356-6.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/17c1796586356-7.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/17c1796586356-8.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/17c1796586356-9.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/17c1796586356-10.webp'
       ],
       description: ['색상 · 크림 / 옐로우 / 소라 / 레드', '사이즈 · S / M / L']
     },
@@ -169643,10 +169754,19 @@ window.HYEONMARKET_DATA = {
       colors: ['레드', '브라운', '보라', '블랙'],
       colorHex: { '레드': '#c8382f', '브라운': '#8b6a4f', '보라': '#8b6fa8', '블랙': '#2b2b2b' },
       sizes: ['S', 'M', 'L'],
-      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246700-t.webp',
-      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246700-1.webp',
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/3c1796586281-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/3c1796586281-1.webp',
       detailImages: [
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246700-1.webp'
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/3c1796586281-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/3c1796586281-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/3c1796586281-3.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/3c1796586281-4.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/3c1796586281-5.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/3c1796586281-6.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/3c1796586281-7.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/3c1796586281-8.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/3c1796586281-9.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/3c1796586281-10.webp'
       ],
       description: ['색상 · 레드 / 브라운 / 보라 / 블랙', '사이즈 · S / M / L']
     },
@@ -169663,10 +169783,19 @@ window.HYEONMARKET_DATA = {
       colors: ['체크', '도트', '스트라이프'],
       colorHex: { '체크': '#ddd', '도트': '#ddd', '스트라이프': '#ddd' },
       sizes: ['S', 'M', 'L'],
-      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246699-t.webp',
-      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246699-1.webp',
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/19c1796586363-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/19c1796586363-1.webp',
       detailImages: [
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246699-1.webp'
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/19c1796586363-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/19c1796586363-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/19c1796586363-3.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/19c1796586363-4.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/19c1796586363-5.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/19c1796586363-6.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/19c1796586363-7.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/19c1796586363-8.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/19c1796586363-9.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/19c1796586363-10.webp'
       ],
       description: ['색상 · 체크 / 도트 / 스트라이프', '사이즈 · S / M / L']
     },
@@ -169683,10 +169812,19 @@ window.HYEONMARKET_DATA = {
       colors: ['브라운', '옐로우'],
       colorHex: { '브라운': '#8b6a4f', '옐로우': '#f2d05a' },
       sizes: ['S', 'M', 'L'],
-      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246698-t.webp',
-      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246698-1.webp',
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/15c1796586342-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/15c1796586342-1.webp',
       detailImages: [
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246698-1.webp'
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/15c1796586342-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/15c1796586342-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/15c1796586342-3.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/15c1796586342-4.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/15c1796586342-5.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/15c1796586342-6.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/15c1796586342-7.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/15c1796586342-8.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/15c1796586342-9.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/15c1796586342-10.webp'
       ],
       description: ['색상 · 브라운 / 옐로우', '사이즈 · S / M / L']
     },
@@ -169703,10 +169841,19 @@ window.HYEONMARKET_DATA = {
       colors: ['카키', '블랙', '버건디', '소라'],
       colorHex: { '카키': '#7d7a55', '블랙': '#2b2b2b', '버건디': '#7d2b34', '소라': '#8fc4dd' },
       sizes: ['S', 'M', 'L'],
-      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246697-t.webp',
-      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246697-1.webp',
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/2c1796586278-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/2c1796586278-1.webp',
       detailImages: [
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246697-1.webp'
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/2c1796586278-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/2c1796586278-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/2c1796586278-3.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/2c1796586278-4.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/2c1796586278-5.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/2c1796586278-6.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/2c1796586278-7.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/2c1796586278-8.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/2c1796586278-9.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/2c1796586278-10.webp'
       ],
       description: ['색상 · 카키 / 블랙 / 버건디 / 소라', '사이즈 · S / M / L']
     },
@@ -169723,10 +169870,19 @@ window.HYEONMARKET_DATA = {
       colors: ['무지아이', '무지블랙', '무지레드', 'ST아이', 'ST블랙'],
       colorHex: { '무지아이': '#ddd', '무지블랙': '#ddd', '무지레드': '#ddd', 'ST아이': '#ddd', 'ST블랙': '#ddd' },
       sizes: ['S', 'M', 'L'],
-      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246696-t.webp',
-      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246696-1.webp',
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/14c1796586337-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/14c1796586337-1.webp',
       detailImages: [
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246696-1.webp'
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/14c1796586337-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/14c1796586337-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/14c1796586337-3.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/14c1796586337-4.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/14c1796586337-5.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/14c1796586337-6.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/14c1796586337-7.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/14c1796586337-8.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/14c1796586337-9.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/14c1796586337-10.webp'
       ],
       description: ['색상 · 무지아이 / 무지블랙 / 무지레드 / ST아이 / ST블랙', '사이즈 · S / M / L']
     },
@@ -169743,10 +169899,19 @@ window.HYEONMARKET_DATA = {
       colors: ['크림', '보라', '브라운'],
       colorHex: { '크림': '#f6efe0', '보라': '#8b6fa8', '브라운': '#8b6a4f' },
       sizes: ['S', 'M', 'L'],
-      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246695-t.webp',
-      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246695-1.webp',
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/21c1796586372-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/21c1796586372-1.webp',
       detailImages: [
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246695-1.webp'
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/21c1796586372-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/21c1796586372-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/21c1796586372-3.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/21c1796586372-4.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/21c1796586372-5.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/21c1796586372-6.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/21c1796586372-7.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/21c1796586372-8.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/21c1796586372-9.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/21c1796586372-10.webp'
       ],
       description: ['색상 · 크림 / 보라 / 브라운', '사이즈 · S / M / L']
     },
@@ -169763,10 +169928,19 @@ window.HYEONMARKET_DATA = {
       colors: ['아이', '블랙'],
       colorHex: { '아이': '#f4f1e8', '블랙': '#2b2b2b' },
       sizes: ['S', 'M', 'L'],
-      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246694-t.webp',
-      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246694-1.webp',
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/9c1796586301-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/9c1796586301-1.webp',
       detailImages: [
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246694-1.webp'
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/9c1796586301-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/9c1796586301-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/9c1796586301-3.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/9c1796586301-4.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/9c1796586301-5.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/9c1796586301-6.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/9c1796586301-7.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/9c1796586301-8.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/9c1796586301-9.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/9c1796586301-10.webp'
       ],
       description: ['색상 · 아이 / 블랙', '사이즈 · S / M / L']
     },
@@ -169783,10 +169957,19 @@ window.HYEONMARKET_DATA = {
       colors: ['아이', '블랙', '소라', '노랑', '보라'],
       colorHex: { '아이': '#f4f1e8', '블랙': '#2b2b2b', '소라': '#8fc4dd', '노랑': '#f2d05a', '보라': '#8b6fa8' },
       sizes: ['S', 'M', 'L'],
-      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246693-t.webp',
-      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246693-1.webp',
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/12c1796586318-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/12c1796586318-1.webp',
       detailImages: [
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/choucream/1246693-1.webp'
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/12c1796586318-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/12c1796586318-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/12c1796586318-3.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/12c1796586318-4.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/12c1796586318-5.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/12c1796586318-6.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/12c1796586318-7.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/12c1796586318-8.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/12c1796586318-9.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/choucream/12c1796586318-10.webp'
       ],
       description: ['색상 · 아이 / 블랙 / 소라 / 노랑 / 보라', '사이즈 · S / M / L']
     },
