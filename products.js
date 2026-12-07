@@ -44513,6 +44513,7 @@ window.HYEONMARKET_DATA = {
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/2c1796586609-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/2c1796586609-1.webp',
       detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/045-1.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/2c1796586609-1.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/2c1796586609-2.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/2c1796586609-3.webp',
@@ -44522,7 +44523,8 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/2c1796586609-7.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/2c1796586609-8.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/2c1796586609-9.webp',
-        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/2c1796586609-10.webp'
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/azelia/2c1796586609-10.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/azelia/045-4.webp'
       ],
       description: ['색상 · 레드 / 올리브 / 크림 / 퍼플', '사이즈 · 12m / 18m / S / M / L / XL / JS']
     },
