@@ -836,37 +836,12 @@
   }
   /* 출시일 라벨 -----------------------------------------------------------
      · 오늘(한국 시간) 또는 그 이후 출시 상품 → 'M/D 신상'  (미리 올려 둔 내일 신상도 오늘부터 보여요)
-     · 아래 브랜드의 지난 출시 상품 → 'M/D'  (날짜가 지나면 신상만 빠지고 날짜가 남아요)
+     · 출시일이 지난 모든 상품 → 'M/D'  (브랜드 가리지 않고 날짜가 남아요)
      products.js에 박아 둔 글자 대신 releaseDate로 그때그때 계산해서, 내일이 되어도
      코드를 고치지 않아도 자동으로 바뀝니다. */
   /* 세일 중인 브랜드 — 브랜드 카드 위에 '세일' 표시 */
   var SALE_BRANDS = {
     'thegoguma': 1     // 더고구마 (2026-12-08 시즌세일 30%)
-  };
-  var RELEASE_DATE_BRANDS = {
-    'thegoguma': 1,    // 더고구마
-    'elliemolly': 1,   // 엘리몰리
-    'ooo': 1,          // 오오오
-    'ador': 1,         // 아도르
-    'awesome': 1,      // 어썸베베
-    'moran': 1,        // 모란
-    'anggo': 1,        // 앙꼬
-    'anggo-bebe': 1,   // 앙꼬 베베
-    'koenko': 1,       // 코엔코
-    'nounou': 1,       // 누누
-    'aoyu': 1,         // 아오유
-    'dajoa': 1,        // 다조아
-    'soye': 1,         // 소예 키즈
-    'soye-bebe': 1,    // 소예 베베
-    'eji': 1,          // 이지아이
-    'limeandblue': 1,  // 라임앤블루
-    'chip': 1,         // 칩
-    'lindo': 1,        // 린도
-    'kichikichi': 1,   // 키치키치
-    'oho': 1,          // 오호
-    'bananaj': 1,      // 바나나제이
-    'melmel': 1,       // 멜멜
-    'bamba': 1         // 밤바
   };
   /* 기기 시간대와 상관없이 한국(Asia/Seoul) 기준 오늘 날짜 */
   function todayKST() {
@@ -881,7 +856,7 @@
     if (!/^\d{4}-\d{2}-\d{2}$/.test(rd)) return null;
     var t = todayKST();
     if (rd >= t) return { text: monthDay(rd) + ' 신상', cls: 'badge badge-new' };
-    if (rd < t && RELEASE_DATE_BRANDS[p.brandId]) return { text: monthDay(rd), cls: 'badge badge-date' };
+    if (rd < t) return { text: monthDay(rd), cls: 'badge badge-date' };
     return null;
   }
   function productById(id) {
