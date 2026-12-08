@@ -113736,7 +113736,7 @@ window.HYEONMARKET_DATA = {
       itId: '7C1791990428',
       releaseDate: '2026-12-08',
       sale: true,
-      price: 7840,
+      price: 7900,
       categories: ['unisex'],
       itemType: 'top',
       colors: ['메란지', '버건디'],
