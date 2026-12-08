@@ -2247,19 +2247,14 @@
   document.getElementById('backToBrands').addEventListener('click', backToBrands);
   document.getElementById('backFab').addEventListener('click', backToBrands);
 
-  /* 왼쪽 위 로고를 누르면 홈(브랜드 폴더)으로 */
+  /* 왼쪽 위 로고를 누르면 페이지를 새로고침(새 상품·정보 다시 받기) */
   document.getElementById('homeLogo').addEventListener('click', function (e) {
     e.preventDefault();
-    var open = document.querySelector('.modal.open');
-    if (open) { closeModal(modalNameOf(open.id)); return; }
-    if (view === 'brand') { backToBrands(); return; }
-    filter.itemType = 'all';
-    filter.q = '';
-    var si = document.getElementById('searchInput');
-    if (si) si.value = '';
-    resetPaging();
-    renderAll();
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    /* 주소에 남은 #해시는 지우고, 지금 주소(경로·쿼리) 그대로 새로 받는다 */
+    if (location.hash) {
+      try { history.replaceState(history.state, '', location.pathname + location.search); } catch (err) {}
+    }
+    location.reload();
   });
 
   /* 왼쪽→오른쪽 스와이프로도 뒤로 (모달 → 브랜드 → 홈) */
