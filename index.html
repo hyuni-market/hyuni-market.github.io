@@ -186,6 +186,14 @@
   }
   .badge-new{background:#f7efe4;color:#8c5a32;font-weight:800}
   .badge-date{background:#f4efe8;color:#8a7a69;font-weight:700}
+  .badge-sale{background:#fbe9e7;color:#c0392b;font-weight:800}
+  /* 사진 위 왼쪽 위에 붙는 세일 표시 */
+  .sale-tag{
+    position:absolute;top:8px;left:8px;z-index:3;
+    background:#c0392b;color:#fff;font-size:11px;font-weight:800;letter-spacing:.02em;
+    padding:3px 8px;border-radius:6px;line-height:1.35;
+    box-shadow:0 1px 5px rgba(0,0,0,.18)
+  }
   .card-body{padding:11px 11px 13px;display:flex;flex-direction:column;gap:4px}
   .card-brand{display:flex;justify-content:space-between;align-items:center;gap:6px;
     font-size:10.5px;letter-spacing:.1em;color:#7a6b5c;font-weight:800}
@@ -204,7 +212,8 @@
   }
   .brand-card:hover{box-shadow:var(--shadow);transform:translateY(-2px);border-color:#e6d5bd}
   .brand-card:active{transform:scale(.995)}
-  .brand-collage{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:1fr;gap:2px;background:var(--soft);aspect-ratio:1/1}
+  .brand-media{position:relative}
+  .brand-collage{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:1fr;gap:2px;background:var(--soft);aspect-ratio:1/1;position:relative}
   .brand-collage img{width:100%;height:100%;object-fit:cover;display:block;background:var(--soft)}
   .brand-collage .ph{background:linear-gradient(160deg,#fdf7ec,#f4ecdf)}
   .brand-collage.one{grid-template-columns:1fr}
@@ -792,7 +801,7 @@
 })();
 </script>
 
-<script src="products.js?v=202612080011"></script>
+<script src="products.js?v=202612081607"></script>
 <script>
 (function () {
   'use strict';
@@ -830,7 +839,12 @@
      · 아래 브랜드의 지난 출시 상품 → 'M/D'  (날짜가 지나면 신상만 빠지고 날짜가 남아요)
      products.js에 박아 둔 글자 대신 releaseDate로 그때그때 계산해서, 내일이 되어도
      코드를 고치지 않아도 자동으로 바뀝니다. */
+  /* 세일 중인 브랜드 — 브랜드 카드 위에 '세일' 표시 */
+  var SALE_BRANDS = {
+    'thegoguma': 1     // 더고구마 (2026-12-08 시즌세일 30%)
+  };
   var RELEASE_DATE_BRANDS = {
+    'thegoguma': 1,    // 더고구마
     'elliemolly': 1,   // 엘리몰리
     'ooo': 1,          // 오오오
     'ador': 1,         // 아도르
@@ -1336,7 +1350,9 @@
     grid.innerHTML = cards.map(function (c) {
       return '' +
         '<div class="brand-card" role="button" tabindex="0" data-brand-open="' + esc(c.brand.id) + '" aria-label="' + esc(c.brand.name) + ' ' + c.total + '개 상품 보기">' +
-          brandCollage(sortProducts(c.items)) +
+          '<div class="brand-media">' + brandCollage(sortProducts(c.items)) +
+            (SALE_BRANDS[c.brand.id] ? '<span class="sale-tag">세일</span>' : '') +
+          '</div>' +
           '<div class="brand-body">' +
             '<span class="brand-name">' + esc(c.brand.name) + '</span>' +
             '<span class="brand-count">' + c.total + '개</span>' +
@@ -1427,6 +1443,7 @@
         '<div class="card" role="button" tabindex="0" data-open-detail="' + esc(p.id) + '" aria-label="' + esc(p.brand + ' ' + p.name) + ' 상세 보기">' +
           '<div class="card-media">' +
             media +
+            (p.sale ? '<span class="sale-tag">세일</span>' : '') +
           '</div>' +
           '<div class="card-body">' +
             '<span class="card-brand"><span>' + esc(p.brand) + '</span>' +
@@ -1656,6 +1673,7 @@
         '<div class="detail-media">' + mainMedia + '</div>' +
         '<div class="detail-info' + (inlineSizeChartHtml(brand) ? ' has-size-chart' : '') + '">' +
           '<span class="d-brand"><span>' + esc(brand.name) + '</span>' +
+            (p.sale ? '<span class="badge badge-sale">세일</span>' : '') +
             (dBadge ? '<span class="' + dBadge.cls + '">' + esc(dBadge.text) + '</span>' : '') +
           '</span>' +
           '<h3 class="d-name">' + esc(p.name) + '</h3>' +
