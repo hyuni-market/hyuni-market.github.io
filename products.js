@@ -113736,7 +113736,7 @@ window.HYEONMARKET_DATA = {
       itId: '7C1791990428',
       releaseDate: '2026-12-08',
       sale: true,
-      price: 7900,
+      price: 7840,
       categories: ['unisex'],
       itemType: 'top',
       colors: ['메란지', '버건디'],
@@ -114381,6 +114381,29 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/thegoguma/029-6.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/thegoguma/029-7.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/thegoguma/029-8.webp'
+      ],
+      description: ['색상 · 진청 / 흑청', '사이즈 · XS / S / M / L / XL / JS / JM / JL']
+    },
+    {
+      id: 'thegoguma-030',
+      brandId: 'thegoguma',
+      brand: '더고구마',
+      name: '베이직스판기모청PT',
+      itId: 'V000AD1796712062',
+      releaseDate: '2026-12-08',
+      sale: true,
+      price: 16300,
+      categories: ['unisex'],
+      itemType: 'bottom',
+      colors: ['진청', '흑청'],
+      sizes: ['XS', 'S', 'M', 'L', 'XL', 'JS', 'JM', 'JL'],
+      sizeAdd: { 'JS': 1400, 'JM': 1400, 'JL': 1400 },
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/thegoguma/030-t.webp',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/thegoguma/030-1.webp',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/thegoguma/030-1.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/thegoguma/030-2.webp',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/thegoguma/030-3.webp'
       ],
       description: ['색상 · 진청 / 흑청', '사이즈 · XS / S / M / L / XL / JS / JM / JL']
     },
