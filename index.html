@@ -487,17 +487,24 @@
   .cart-foot.is-empty{display:none}
   .delivery-block{padding:12px 16px 0;margin-bottom:10px}
   .delivery-title{font-size:12px;font-weight:800;color:#4f4237;margin:0 0 6px}
-  .radio{
+  .ship-base{
     display:flex;align-items:center;gap:9px;
-    border:1px solid var(--line);border-radius:12px;padding:8px 11px;margin-bottom:6px;
-    cursor:pointer;font-size:12.5px;background:#fff;transition:border-color .16s,background .16s;
+    border:1px solid var(--line);border-radius:12px;padding:9px 11px;margin-bottom:7px;
+    font-size:12.5px;background:#fff;transition:border-color .16s,background .16s;
   }
-  .radio:last-of-type{margin-bottom:0}
-  .radio input{appearance:none;-webkit-appearance:none;margin:0;width:17px;height:17px;border:1.5px solid #d8cbb8;border-radius:50%;flex:0 0 auto;position:relative;cursor:pointer}
-  .radio input:checked{border-color:var(--accent);border-width:5px}
-  .radio span{font-weight:700}
-  .radio .price{margin-left:auto;font-weight:800;color:var(--accent-deep);font-size:13px}
-  .radio:has(input:checked){border-color:var(--accent);background:#fdf6e5}
+  .ship-base span{font-weight:700}
+  .ship-base .price{margin-left:auto;font-weight:800;color:var(--accent-deep);font-size:13px}
+  .ship-base.is-on{border-color:var(--accent);background:#fdf6e5}
+  .ship-combine{
+    display:flex;align-items:flex-start;gap:9px;
+    border:1px solid var(--line);border-radius:12px;padding:9px 11px;
+    cursor:pointer;font-size:12px;background:#fff;transition:border-color .16s,background .16s;
+  }
+  .ship-combine input{appearance:none;-webkit-appearance:none;margin:0;width:18px;height:18px;border:1.5px solid #d8cbb8;border-radius:5px;flex:0 0 auto;position:relative;cursor:pointer;background:#fff;transition:border-color .16s,background .16s}
+  .ship-combine input:checked{border-color:var(--accent);background:var(--accent)}
+  .ship-combine input:checked::after{content:"";position:absolute;left:5px;top:2px;width:5px;height:9px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}
+  .ship-combine span{font-weight:700;color:#57493d;line-height:1.45}
+  .ship-combine:has(input:checked){border-color:var(--accent);background:#fdf6e5}
   .delivery-hint{margin:6px 0 0;font-size:11.5px;color:#6b5d4e;line-height:1.5}
   .copy-hint{margin:8px 16px 14px;padding:8px 11px;border-radius:11px;background:var(--accent-soft);color:var(--accent-deep);font-size:11px;font-weight:700;line-height:1.5;text-align:center;letter-spacing:-.1px}
   .summary{border-top:1px dashed #efe4d2;padding-top:10px;margin:0 16px 8px;display:flex;flex-direction:column;gap:4px}
@@ -715,7 +722,7 @@
   <img class="foot-logo" src="assets/logo.png?v=2" alt="혀니마켓 로고" loading="lazy" width="720" height="338" />
   <div><strong>혀니마켓</strong></div>
   <div>남대문아동복도매 · 공동구매</div>
-  <div class="foot-links">배송비 3,500원 · 합배송 0원 선택 가능</div>
+  <div class="foot-links">배송비 3,500원 · 추가 합배송은 0원</div>
 </footer>
 
 <!-- ── 상품 상세 ───────────────────────────────────────────── -->
@@ -814,7 +821,7 @@
 })();
 </script>
 
-<script src="products.js?v=202612140918"></script>
+<script src="products.js?v=202612142316"></script>
 <script>
 (function () {
   'use strict';
@@ -957,7 +964,7 @@
     return delivery === 'combined' ? SHOP.combinedShippingFee : SHOP.shippingFee;
   }
   function shippingLabel() {
-    return delivery === 'combined' ? '합배송(추가주문)' : '일반 배송';
+    return delivery === 'combined' ? '추가 합배송' : '기본 배송';
   }
   function grandTotal() { return subtotal() + shippingFee(); }
 
@@ -1686,7 +1693,7 @@
 
           '<button class="btn btn-primary add-btn" type="button" id="addToCartBtn">' +
             (totalNow ? '총 ' + won(totalNow) + ' · 장바구니 담기' : '장바구니 담기') + '</button>' +
-          '<p class="add-note">배송비 3,500원 · 합배송 선택 시 0원</p>' +
+          '<p class="add-note">배송비 3,500원 · 이미 입금하신 분은 추가 합배송 0원</p>' +
 
           /* 브랜드 사이즈표를 여기서 바로 보여줘요 (버튼을 또 누를 필요 없이) */
           inlineSizeChartHtml(brand) +
@@ -1864,15 +1871,15 @@
     }).join('') +
       '<div class="delivery-block">' +
         '<p class="delivery-title">배송 방법</p>' +
-        '<label class="radio">' +
-          '<input type="radio" name="delivery" value="normal"' + (delivery === 'normal' ? ' checked' : '') + ' />' +
-          '<span>일반 배송</span><span class="price">' + won(SHOP.shippingFee) + '</span>' +
+        '<div class="ship-base' + (delivery === 'normal' ? ' is-on' : '') + '">' +
+          '<span>' + (delivery === 'combined' ? '추가 합배송' : '기본 배송비') + '</span>' +
+          '<span class="price">' + won(shippingFee()) + '</span>' +
+        '</div>' +
+        '<label class="ship-combine">' +
+          '<input type="checkbox" data-ship-combine="1"' + (delivery === 'combined' ? ' checked' : '') + ' />' +
+          '<span>이미 주문·입금한 내역이 있어요 (추가 합배송 0원)</span>' +
         '</label>' +
-        '<label class="radio">' +
-          '<input type="radio" name="delivery" value="combined"' + (delivery === 'combined' ? ' checked' : '') + ' />' +
-          '<span>합배송(추가주문)</span><span class="price">' + won(SHOP.combinedShippingFee) + '</span>' +
-        '</label>' +
-        '<p class="delivery-hint">합배송(추가주문)은 다른 주문과 함께 받으실 때 선택해 주세요. 배송비가 0원이에요.</p>' +
+        '<p class="delivery-hint">※ 첫 주문이시면 체크하지 마세요! 이미 이번 회차에 배송비 ' + won(SHOP.shippingFee) + '을 입금하신 분만 체크해 주세요.</p>' +
       '</div>' +
       '<div class="summary">' +
         '<div class="sum-row"><span>상품 합계</span><span>' + won(subtotal()) + '</span></div>' +
@@ -1931,8 +1938,8 @@
   }
 
   document.getElementById('cartBody').addEventListener('change', function (e) {
-    if (!e.target || e.target.name !== 'delivery') return;
-    delivery = e.target.value === 'combined' ? 'combined' : 'normal';
+    if (!e.target || !e.target.hasAttribute('data-ship-combine')) return;
+    delivery = e.target.checked ? 'combined' : 'normal';
     save();
     renderCart();
   });
@@ -1954,7 +1961,7 @@
     });
     lines.push('');
     lines.push('상품 합계 ' + won(subtotal()));
-    lines.push('배송 ' + shippingLabel() + ' (' + won(shippingFee()) + ')');
+    lines.push('배송비 ' + won(shippingFee()) + (delivery === 'combined' ? ' (추가 합배송)' : ''));
     lines.push('총 결제금액 ' + won(grandTotal()));
     lines.push('');
     lines.push('성함: ');
