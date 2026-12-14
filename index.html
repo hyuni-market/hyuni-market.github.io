@@ -19,6 +19,19 @@
 <meta property="og:url" content="https://hyuni-market.github.io/" />
 <link rel="icon" type="image/png" sizes="512x512" href="assets/logo-icon.png" />
 <link rel="apple-touch-icon" sizes="512x512" href="assets/logo-icon.png" />
+<!-- 로고를 눌러 새로고침할 때 붙는 캐시 버스팅 파라미터(_r): 새 화면을 받아온 뒤 주소창에서는 바로 지워 깔끔하게 둬요. -->
+<script>
+(function () {
+  try {
+    if (!/[?&]_r=/.test(location.search)) return;
+    window.__HYUNI_FRESH__ = true;
+    var keep = location.search.replace(/^\?/, '').split('&').filter(function (kv) {
+      return kv && kv.indexOf('_r=') !== 0;
+    });
+    history.replaceState(history.state, '', location.pathname + (keep.length ? '?' + keep.join('&') : '') + location.hash);
+  } catch (e) {}
+})();
+</script>
 <style>
   :root{
     --ink:#2f2620;
@@ -2228,14 +2241,29 @@
   document.getElementById('backToBrands').addEventListener('click', backToBrands);
   document.getElementById('backFab').addEventListener('click', backToBrands);
 
-  /* 왼쪽 위 로고를 누르면 페이지를 새로고침(새 상품·정보 다시 받기) */
+  /* 왼쪽 위 로고를 누르면 페이지를 새로고침(새 상품·정보 다시 받기)
+     아이폰 사파리·카카오톡 인앱 브라우저는 location.reload()로는 index.html을
+     캐시에서 그대로 다시 쓰는 경우가 있어요. 그래서 주소에 매번 새 값(_r)을 붙여
+     '처음 보는 주소'로 이동시켜 최신 index.html·products.js를 새로 받아옵니다.
+     · #해시는 지우고, location.replace로 이동해 뒤로가기 기록은 쌓지 않아요
+     · 페이지에 들어오면 위쪽 head 스크립트가 _r을 주소에서 조용히 지웁니다 */
   document.getElementById('homeLogo').addEventListener('click', function (e) {
     e.preventDefault();
-    /* 주소에 남은 #해시는 지우고, 지금 주소(경로·쿼리) 그대로 새로 받는다 */
-    if (location.hash) {
-      try { history.replaceState(history.state, '', location.pathname + location.search); } catch (err) {}
-    }
-    location.reload();
+    var params = [];
+    try {
+      (location.search || '').replace(/^\?/, '').split('&').forEach(function (kv) {
+        if (!kv) return;
+        if (kv.indexOf('_r=') === 0) return;
+        if (kv.indexOf('hyuni_admin=') === 0) return;
+        params.push(kv);
+      });
+    } catch (err) {}
+    params.push('_r=' + Date.now());
+    var url = (location.pathname || '/') + '?' + params.join('&');
+    /* 이동 전에 맨 위로 (스크롤 위치 때문에 그대로인 것처럼 보이지 않게) */
+    try { window.scrollTo(0, 0); } catch (err) {}
+    try { location.replace(url); }
+    catch (err) { location.href = url; }
   });
 
   /* 왼쪽→오른쪽 스와이프로도 뒤로 (모달 → 브랜드 → 홈) */
@@ -2266,6 +2294,8 @@
 
   /* ── 시작 ─────────────────────────────────────────────── */
   load();
+  /* 로고로 새로 받아온 화면은 항상 맨 위부터 보여 줘요 */
+  if (window.__HYUNI_FRESH__) { try { window.scrollTo(0, 0); } catch (e) {} }
   try { history.replaceState({ ui: 'home' }, ''); } catch (e) {}
   renderCategories();
   renderAll();
