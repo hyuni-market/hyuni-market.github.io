@@ -875,6 +875,15 @@
     'bobojei': 1,      // 보보제이 (2026-12-14 세일)
     'duai': 1          // 두아이 (2026-12-14 세일)
   };
+  /* 홈 '최신순'에서 같은 날짜 안에서도 맨 위로 올릴 브랜드
+     · 2026-12-14: 기린에서 세일로 올린 8개 브랜드 (마이베베 등 그날 다른 브랜드보다 먼저)
+     · 다음 날 신상이 올라오면 날짜가 더 최근인 브랜드가 먼저 오므로 그대로 맨 위가 됩니다 */
+  var PIN_FIRST_BY_DATE = {
+    '2026-12-14': {
+      'bobojei': 1, 'bienabien': 1, 'mkids': 1, 'flo': 1,
+      'oren': 1, 'growb': 1, 'milkpowder': 1, 'gogopicnic': 1
+    }
+  };
   /* 기기 시간대와 상관없이 한국(Asia/Seoul) 기준 오늘 날짜 */
   function todayKST() {
     var now = new Date();
@@ -1336,7 +1345,13 @@
       cards.sort(function (a, b) {
         var da = a.newest || '', db = b.newest || '';
         if (da !== db) return db.localeCompare(da);
-        /* 같은 날이면 그날 올라온 도매처 등록번호가 큰 브랜드가 먼저 */
+        /* 같은 날이면 PIN_FIRST_BY_DATE에 적힌 브랜드가 먼저 */
+        var pin = PIN_FIRST_BY_DATE[da];
+        if (pin) {
+          var pa = pin[a.brand.id] ? 1 : 0, pb = pin[b.brand.id] ? 1 : 0;
+          if (pa !== pb) return pb - pa;
+        }
+        /* 그다음은 그날 올라온 도매처 등록번호가 큰 브랜드가 먼저 */
         var ia = a.newestItNum || 0, ib = b.newestItNum || 0;
         if (ia !== ib) return ib - ia;
         return a.brand.name.localeCompare(b.brand.name, 'ko');
