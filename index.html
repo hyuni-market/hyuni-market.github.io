@@ -821,7 +821,7 @@
 })();
 </script>
 
-<script src="products.js?v=202612150953"></script>
+<script src="products.js?v=202612151212"></script>
 <script>
 (function () {
   'use strict';
@@ -859,7 +859,10 @@
      · 출시일이 지난 모든 상품 → 'M/D'  (브랜드 가리지 않고 날짜가 남아요)
      products.js에 박아 둔 글자 대신 releaseDate로 그때그때 계산해서, 내일이 되어도
      코드를 고치지 않아도 자동으로 바뀝니다. */
-  /* 세일 중인 브랜드 — 브랜드 카드 위에 '세일' 표시 */
+  /* 세일 중인 브랜드 — 브랜드 카드 위에 '세일' 표시
+     · 여기에 적어 둔 브랜드는 상품의 sale 값과 상관없이 항상 '세일'로 보입니다.
+     · 적지 않은 브랜드라도 그 브랜드 상품 중 sale:true가 하나라도 있으면 자동으로 '세일'이 붙습니다.
+       (새 세일 상품을 올릴 때 이 목록을 고치지 않아도 빠지지 않게) */
   var SALE_BRANDS = {
     'thegoguma': 1,    // 더고구마 (2026-12-08 시즌세일 30%)
     'awor': 1,         // 아워 (2026-12-11 시즌세일)
@@ -873,8 +876,20 @@
     'oren': 1,         // 오렌 (2026-12-14 세일)
     'flo': 1,          // 플로 (2026-12-14 세일)
     'bobojei': 1,      // 보보제이 (2026-12-14 세일)
-    'duai': 1          // 두아이 (2026-12-14 세일)
+    'duai': 1,         // 두아이 (2026-12-14 세일)
+    'desaint': 1,      // 디세인트 (2026-12-14 세일)
+    'awesome': 1       // 어썸베베 (세일 상품 2종)
   };
+  /* 브랜드 상품 중 세일 상품이 하나라도 있는지 (한 번만 훑어서 기억해 둡니다) */
+  var saleBrandIds = null;
+  function brandHasSale(id) {
+    if (SALE_BRANDS[id]) return true;
+    if (!saleBrandIds) {
+      saleBrandIds = {};
+      DATA.products.forEach(function (p) { if (p.sale) saleBrandIds[p.brandId] = 1; });
+    }
+    return !!saleBrandIds[id];
+  }
   /* 홈 '최신순'에서 같은 날짜 안에서도 맨 위로 올릴 브랜드
      · 2026-12-14: 기린에서 세일로 올린 8개 브랜드 (마이베베 등 그날 다른 브랜드보다 먼저)
      · 다음 날 신상이 올라오면 날짜가 더 최근인 브랜드가 먼저 오므로 그대로 맨 위가 됩니다 */
@@ -1374,7 +1389,7 @@
       return '' +
         '<div class="brand-card" role="button" tabindex="0" data-brand-open="' + esc(c.brand.id) + '" aria-label="' + esc(c.brand.name) + ' ' + c.total + '개 상품 보기">' +
           '<div class="brand-media">' + brandCollage(sortProducts(c.items)) +
-            (SALE_BRANDS[c.brand.id] ? '<span class="sale-tag">세일</span>' : '') +
+            (brandHasSale(c.brand.id) ? '<span class="sale-tag">세일</span>' : '') +
           '</div>' +
           '<div class="brand-body">' +
             '<span class="brand-name">' + esc(c.brand.name) + '</span>' +
