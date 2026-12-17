@@ -207,6 +207,16 @@
     padding:3px 8px;border-radius:6px;line-height:1.35;
     box-shadow:0 1px 5px rgba(0,0,0,.18)
   }
+  /* 품절 표시 (2026-12-17) — 사진 위 오른쪽 위, 세일 배지와 겹치지 않게 */
+  .sold-tag{
+    position:absolute;top:8px;right:8px;z-index:3;
+    background:rgba(43,36,30,.82);color:#fff;font-size:11px;font-weight:800;letter-spacing:.02em;
+    padding:3px 8px;border-radius:6px;line-height:1.35;
+    box-shadow:0 1px 5px rgba(0,0,0,.18)
+  }
+  .card.is-sold .card-media img{opacity:.45;filter:grayscale(.3)}
+  .card.is-sold .card-price{color:#9a8d7e}
+  .badge-sold{background:#ede8e1;color:#5b5249;font-weight:800}
   .card-body{padding:11px 11px 13px;display:flex;flex-direction:column;gap:4px}
   .card-brand{display:flex;justify-content:space-between;align-items:center;gap:6px;
     font-size:10.5px;letter-spacing:.1em;color:#7a6b5c;font-weight:800}
@@ -821,7 +831,7 @@
 })();
 </script>
 
-<script src="products.js?v=202612171009"></script>
+<script src="products.js?v=202612171011"></script>
 <script>
 (function () {
   'use strict';
@@ -1499,10 +1509,11 @@
       if (p.colors.length) meta.push(esc(p.colors.join(' · ')));
       if (p.sizes.length) meta.push(esc(p.sizes.join(' · ')));
       return '' +
-        '<div class="card" role="button" tabindex="0" data-open-detail="' + esc(p.id) + '" aria-label="' + esc(p.brand + ' ' + p.name) + ' 상세 보기">' +
+        '<div class="card' + (p.soldOut ? ' is-sold' : '') + '" role="button" tabindex="0" data-open-detail="' + esc(p.id) + '" aria-label="' + esc(p.brand + ' ' + p.name) + (p.soldOut ? ' 품절' : '') + ' 상세 보기">' +
           '<div class="card-media">' +
             media +
             (p.sale ? '<span class="sale-tag">세일</span>' : '') +
+            (p.soldOut ? '<span class="sold-tag">품절</span>' : '') +
           '</div>' +
           '<div class="card-body">' +
             '<span class="card-brand"><span>' + esc(p.brand) + '</span>' +
@@ -1745,6 +1756,7 @@
         '<div class="detail-info' + (inlineSizeChartHtml(brand) ? ' has-size-chart' : '') + '">' +
           '<span class="d-brand"><span>' + esc(brand.name) + '</span>' +
             (p.sale ? '<span class="badge badge-sale">세일</span>' : '') +
+            (p.soldOut ? '<span class="badge badge-sold">품절</span>' : '') +
             (dBadge ? '<span class="' + dBadge.cls + '">' + esc(dBadge.text) + '</span>' : '') +
           '</span>' +
           '<h3 class="d-name">' + esc(p.name) + '</h3>' +
@@ -1761,8 +1773,8 @@
             '<span class="line-total" id="detailTotal">' + won(totalNow) + '</span>' +
           '</div>' +
 
-          '<button class="btn btn-primary add-btn" type="button" id="addToCartBtn">' +
-            (totalNow ? '총 ' + won(totalNow) + ' · 장바구니 담기' : '장바구니 담기') + '</button>' +
+          '<button class="btn btn-primary add-btn" type="button" id="addToCartBtn"' + (p.soldOut ? ' disabled' : '') + '>' +
+            (p.soldOut ? '품절된 상품이에요' : (totalNow ? '총 ' + won(totalNow) + ' · 장바구니 담기' : '장바구니 담기')) + '</button>' +
           '<p class="add-note">배송비 3,500원 · 이미 입금하신 분은 추가 합배송 0원</p>' +
 
           /* 브랜드 사이즈표를 여기서 바로 보여줘요 (버튼을 또 누를 필요 없이) */
@@ -1836,6 +1848,7 @@
       return;
     }
     if (addBtn) {
+      if (p.soldOut) { toast('품절된 상품이에요'); return; }
       var picks = (detailState.picks || []).slice();
       if (!picks.length) {
         if (p.sizes.length && !detailState.size) {
