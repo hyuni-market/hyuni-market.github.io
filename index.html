@@ -821,7 +821,7 @@
 })();
 </script>
 
-<script src="products.js?v=202612170930"></script>
+<script src="products.js?v=202612170955"></script>
 <script>
 (function () {
   'use strict';
@@ -839,6 +839,7 @@
   var sortMode = 'latest';       // 'latest' | 'name' | 'count'
   var initialFilter = 'all';
   var homeScroll = 0;
+  var homeShown = 0;             // 브랜드에 들어가기 전 홈에서 보던 카드 수(더 보기 상태)
   var detailState = null;        // {productId, color, size, qty}
   var PAGE_SIZE = 60;            // 한 번에 보여줄 카드 수(더 보기로 이어서)
   var shown = PAGE_SIZE;
@@ -846,6 +847,12 @@
   var activeBrand = chartedBrands[0] ? chartedBrands[0].id : (DATA.brands[0] ? DATA.brands[0].id : null);
   var lastFocus = null;
   var uiSuppress = false;        // popstate 처리 중에는 history를 다시 쌓지 않아요
+
+  /* 아이폰 사파리는 뒤로가기 때 스크롤을 스스로 0으로 되돌립니다(history.scrollRestoration='auto').
+     우리가 보던 위치로 되돌리려면 브라우저의 자동 복원을 끄고 직접 맞춰야 해요. */
+  if ('scrollRestoration' in history) {
+    try { history.scrollRestoration = 'manual'; } catch (e) {}
+  }
 
   /* ── 유틸 ─────────────────────────────────────────────── */
   function won(n) { return Number(n).toLocaleString('ko-KR') + '원'; }
@@ -1148,8 +1155,9 @@
   /* 사이즈 이름이 'JS~JM(4번)', 'L(~JS)'처럼 주니어 코드를 품고 있는 경우 */
   var JUNIOR_TOKEN = /(^|[^A-Za-z])(JS|JM|JL|JXL|JXXL|J1|J2|J3)(?=[^A-Za-z]|$)/i;
   function isJunior(p) {
-    /* 액세서리·잡화는 사이즈에 '주니어'가 들어가도 주니어룩에 넣지 않습니다 (12-17) */
-    if (p.itemType === 'acc' || p.itemType === 'goods') return false;
+    /* 액세서리·잡화·신발은 사이즈에 '주니어'가 들어가도 주니어룩에 넣지 않습니다 (12-17)
+       신발은 140~165mm 같은 신발 mm 숫자가 주니어 신장(140~165cm)과 겹쳐 잘못 들어가요. */
+    if (p.itemType === 'acc' || p.itemType === 'goods' || p.itemType === 'shoes') return false;
     /* 리우리우처럼 1X~6X(주니어) 라인은 상품에 junior 표시를 달아 둡니다 */
     if (p.junior) return true;
     var sizes = p.sizes || [];
@@ -1560,9 +1568,20 @@
   function applyHomeView() {
     view = 'home';
     brandViewId = null;
-    resetPaging();
+    /* 브랜드에 들어가기 전 보던 '더 보기' 상태를 그대로 되살립니다 */
+    shown = homeShown || PAGE_SIZE;
     renderAll();
-    window.scrollTo(0, homeScroll || 0);
+    /* 사파리는 popstate 뒤에 스크롤을 0으로 덮어쓰기도 해서 몇 번 더 맞춰 줍니다 */
+    var targetY = homeScroll || 0;
+    window.scrollTo(0, targetY);
+    if (window.requestAnimationFrame) {
+      window.requestAnimationFrame(function () {
+        window.scrollTo(0, targetY);
+        setTimeout(function () { window.scrollTo(0, targetY); }, 60);
+      });
+    } else {
+      setTimeout(function () { window.scrollTo(0, targetY); }, 60);
+    }
   }
 
   /* ── 방문자 통계 (GoatCounter) ─────────────────────────
@@ -1587,6 +1606,7 @@
     if (view === 'brand' && brandViewId === brandId) return;
     trackEvent('/브랜드/' + brand.name, brand.name);
     homeScroll = window.pageYOffset || document.documentElement.scrollTop || 0;
+    homeShown = shown;
     applyBrandView(brandId);
     pushUI();
   }
@@ -2220,6 +2240,8 @@
     clearTimeout(searchTimer);
     searchTimer = setTimeout(function () {
       filter.q = searchInput.value;
+      homeScroll = 0;
+      homeShown = PAGE_SIZE;
       resetPaging();
       renderAll();
     }, 120);
@@ -2231,6 +2253,8 @@
     filter.category = btn.getAttribute('data-cat');
     filter.itemType = 'all';
     filter.subcat = 'all';
+    homeScroll = 0;
+    homeShown = PAGE_SIZE;
     resetPaging();
     renderCategories();
     renderAll();
@@ -2243,6 +2267,8 @@
     var next = btn.getAttribute('data-type');
     filter.itemType = (filter.itemType === next) ? 'all' : next;
     filter.subcat = 'all';
+    homeScroll = 0;
+    homeShown = PAGE_SIZE;
     resetPaging();
     renderAll();
   });
@@ -2252,6 +2278,8 @@
     if (!btn) return;
     var next = btn.getAttribute('data-sub');
     filter.subcat = (filter.subcat === next) ? 'all' : next;
+    homeScroll = 0;
+    homeShown = PAGE_SIZE;
     resetPaging();
     renderAll();
   });
@@ -2279,6 +2307,8 @@
     if (!chip) return;
     if (chip.hasAttribute('data-sort')) sortMode = chip.getAttribute('data-sort');
     else initialFilter = chip.getAttribute('data-initial');
+    homeScroll = 0;
+    homeShown = PAGE_SIZE;
     resetPaging();
     renderAll();
   });
