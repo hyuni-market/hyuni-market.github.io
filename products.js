@@ -228090,7 +228090,8 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['unisex'],
       itemType: 'top',
-      colors: [],
+      colors: ['크림', '핑크'],
+      colorHex: { '크림': '#f2ede2', '핑크': '#e9a7b8' },
       sizes: ['5', '7', '9', '11', '13'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250251-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250251-1.webp',
@@ -228099,7 +228100,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250251-2.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250251-3.webp'
       ],
-      description: ['사이즈 · 5 / 7 / 9 / 11 / 13']
+      description: ['색상 · 크림 / 핑크', '사이즈 · 5 / 7 / 9 / 11 / 13']
     },
     {
       id: 'momoann-002',
@@ -228112,7 +228113,8 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['unisex'],
       itemType: 'top',
-      colors: [],
+      colors: ['진보라', '먹색'],
+      colorHex: { '진보라': '#4f3b68', '먹색': '#33302d' },
       sizes: ['5', '7', '9', '11', '13'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250250-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250250-1.webp',
@@ -228121,7 +228123,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250250-2.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250250-3.webp'
       ],
-      description: ['사이즈 · 5 / 7 / 9 / 11 / 13']
+      description: ['색상 · 진보라 / 먹색', '사이즈 · 5 / 7 / 9 / 11 / 13']
     },
     {
       id: 'momoann-003',
@@ -228135,6 +228137,7 @@ window.HYEONMARKET_DATA = {
       categories: ['unisex'],
       itemType: 'top',
       colors: ['블랙스트', '피그먼트차콜'],
+      colorHex: { '블랙스트': '#2f2b28', '피그먼트차콜': '#40403f' },
       sizes: ['5', '7', '9', '11', '13', '15', 'FREE'],
       sizeAdd: { '15': 2000, 'FREE': 8000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250249-t.webp',
@@ -228158,7 +228161,8 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['unisex'],
       itemType: 'outer',
-      colors: [],
+      colors: ['노랑', '차콜'],
+      colorHex: { '노랑': '#e8c95a', '차콜': '#40403f' },
       sizes: ['5', '7', '9', '11', '13'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250248-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250248-1.webp',
@@ -228167,7 +228171,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250248-2.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250248-3.webp'
       ],
-      description: ['사이즈 · 5 / 7 / 9 / 11 / 13']
+      description: ['색상 · 노랑 / 차콜', '사이즈 · 5 / 7 / 9 / 11 / 13']
     },
     {
       id: 'momoann-005',
@@ -228180,7 +228184,8 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['unisex'],
       itemType: 'top',
-      colors: [],
+      colors: ['크림', '빨강'],
+      colorHex: { '크림': '#f2ede2', '빨강': '#b23a48' },
       sizes: ['5', '7', '9', '11', '13'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250247-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250247-1.webp',
@@ -228188,7 +228193,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250247-1.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250247-2.webp'
       ],
-      description: ['사이즈 · 5 / 7 / 9 / 11 / 13']
+      description: ['색상 · 크림 / 빨강', '사이즈 · 5 / 7 / 9 / 11 / 13']
     },
     {
       id: 'momoann-006',
@@ -228201,7 +228206,8 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['unisex'],
       itemType: 'set',
-      colors: [],
+      colors: ['크림', '핑크'],
+      colorHex: { '크림': '#f2ede2', '핑크': '#e9a7b8' },
       sizes: ['5', '7', '9', '11', '13'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250246-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250246-1.webp',
@@ -228210,7 +228216,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250246-2.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250246-3.webp'
       ],
-      description: ['사이즈 · 5 / 7 / 9 / 11 / 13']
+      description: ['색상 · 크림 / 핑크', '사이즈 · 5 / 7 / 9 / 11 / 13']
     },
     {
       id: 'momoann-007',
@@ -228272,7 +228278,8 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['unisex'],
       itemType: 'bottom',
-      colors: [],
+      colors: ['핑크', '모카밤'],
+      colorHex: { '핑크': '#e9a7b8', '모카밤': '#8a6a55' },
       sizes: ['5', '7', '9', '11', '13'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250243-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250243-1.webp',
@@ -228281,7 +228288,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250243-2.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250243-3.webp'
       ],
-      description: ['사이즈 · 5 / 7 / 9 / 11 / 13']
+      description: ['색상 · 핑크 / 모카밤', '사이즈 · 5 / 7 / 9 / 11 / 13']
     },
     {
       id: 'momoann-010',
@@ -228294,7 +228301,8 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['unisex'],
       itemType: 'top',
-      colors: [],
+      colors: ['핑크스트', '소라스트'],
+      colorHex: { '핑크스트': '#e9a7b8', '소라스트': '#8fc4dd' },
       sizes: ['5', '7', '9', '11', '13', '15'],
       sizeAdd: { '15': 2000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250242-t.webp',
@@ -228304,7 +228312,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250242-2.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250242-3.webp'
       ],
-      description: ['사이즈 · 5 / 7 / 9 / 11 / 13 / 15']
+      description: ['색상 · 핑크스트 / 소라스트', '사이즈 · 5 / 7 / 9 / 11 / 13 / 15']
     },
     {
       id: 'momoann-011',
@@ -228317,7 +228325,8 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['unisex'],
       itemType: 'bottom',
-      colors: [],
+      colors: ['메란', '핑크'],
+      colorHex: { '메란': '#b5563f', '핑크': '#e9a7b8' },
       sizes: ['FREE'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250241-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250241-1.webp',
@@ -228326,7 +228335,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250241-2.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250241-3.webp'
       ],
-      description: ['사이즈 · FREE']
+      description: ['색상 · 메란 / 핑크', '사이즈 · FREE']
     },
     {
       id: 'momoann-012',
@@ -228339,7 +228348,8 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['unisex'],
       itemType: 'bottom',
-      colors: [],
+      colors: ['메란', '핑크'],
+      colorHex: { '메란': '#b5563f', '핑크': '#e9a7b8' },
       sizes: ['5', '7', '9', '11', '13'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250240-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250240-1.webp',
@@ -228348,7 +228358,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250240-2.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250240-3.webp'
       ],
-      description: ['사이즈 · 5 / 7 / 9 / 11 / 13']
+      description: ['색상 · 메란 / 핑크', '사이즈 · 5 / 7 / 9 / 11 / 13']
     },
     {
       id: 'momoann-013',
@@ -228361,7 +228371,8 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['unisex'],
       itemType: 'top',
-      colors: [],
+      colors: ['핑크', '메란'],
+      colorHex: { '핑크': '#e9a7b8', '메란': '#b5563f' },
       sizes: ['5', '7', '9', '11', '13'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250239-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250239-1.webp',
@@ -228370,7 +228381,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250239-2.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250239-3.webp'
       ],
-      description: ['사이즈 · 5 / 7 / 9 / 11 / 13']
+      description: ['색상 · 핑크 / 메란', '사이즈 · 5 / 7 / 9 / 11 / 13']
     },
     {
       id: 'momoann-014',
@@ -228383,7 +228394,8 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['unisex'],
       itemType: 'outer',
-      colors: [],
+      colors: ['크림'],
+      colorHex: { '크림': '#f2ede2' },
       sizes: ['5', '7', '9', '11', '13'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250238-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250238-1.webp',
@@ -228392,7 +228404,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250238-2.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250238-3.webp'
       ],
-      description: ['사이즈 · 5 / 7 / 9 / 11 / 13']
+      description: ['색상 · 크림', '사이즈 · 5 / 7 / 9 / 11 / 13']
     },
     {
       id: 'momoann-015',
@@ -228406,14 +228418,15 @@ window.HYEONMARKET_DATA = {
       categories: ['unisex'],
       itemType: 'acc',
       subcat: 'gloves',
-      colors: [],
+      colors: ['아이', '베이지', '핑크', '소라'],
+      colorHex: { '아이': '#f3ece0', '베이지': '#d8c3a5', '핑크': '#e9a7b8', '소라': '#8fc4dd' },
       sizes: ['FREE'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250237-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250237-1.webp',
       detailImages: [
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250237-1.webp'
       ],
-      description: ['사이즈 · FREE']
+      description: ['색상 · 아이 / 베이지 / 핑크 / 소라', '사이즈 · FREE']
     },
     {
       id: 'momoann-016',
@@ -228426,7 +228439,8 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['unisex'],
       itemType: 'top',
-      colors: [],
+      colors: ['레드', '블랙'],
+      colorHex: { '레드': '#b23a48', '블랙': '#2f2b28' },
       sizes: ['5', '7', '9', '11', '13'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250236-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250236-1.webp',
@@ -228435,7 +228449,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250236-2.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250236-3.webp'
       ],
-      description: ['사이즈 · 5 / 7 / 9 / 11 / 13']
+      description: ['색상 · 레드 / 블랙', '사이즈 · 5 / 7 / 9 / 11 / 13']
     },
     {
       id: 'momoann-017',
@@ -228448,7 +228462,8 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['unisex'],
       itemType: 'bottom',
-      colors: [],
+      colors: ['핑크', '소라'],
+      colorHex: { '핑크': '#e9a7b8', '소라': '#8fc4dd' },
       sizes: ['5', '7', '9', '11', '13'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250235-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250235-1.webp',
@@ -228457,7 +228472,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250235-2.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250235-3.webp'
       ],
-      description: ['사이즈 · 5 / 7 / 9 / 11 / 13']
+      description: ['색상 · 핑크 / 소라', '사이즈 · 5 / 7 / 9 / 11 / 13']
     },
     {
       id: 'momoann-018',
@@ -228470,7 +228485,8 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['unisex'],
       itemType: 'bottom',
-      colors: [],
+      colors: ['보라'],
+      colorHex: { '보라': '#9b7fbf' },
       sizes: ['5', '7', '9', '11', '13'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250234-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250234-1.webp',
@@ -228480,7 +228496,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250234-3.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250234-4.webp'
       ],
-      description: ['사이즈 · 5 / 7 / 9 / 11 / 13']
+      description: ['색상 · 보라', '사이즈 · 5 / 7 / 9 / 11 / 13']
     },
     {
       id: 'momoann-019',
@@ -228493,14 +228509,15 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['unisex'],
       itemType: 'top',
-      colors: [],
+      colors: ['크림'],
+      colorHex: { '크림': '#f2ede2' },
       sizes: ['5', '7', '9', '11', '13'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250233-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250233-1.webp',
       detailImages: [
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250233-1.webp'
       ],
-      description: ['사이즈 · 5 / 7 / 9 / 11 / 13']
+      description: ['색상 · 크림', '사이즈 · 5 / 7 / 9 / 11 / 13']
     },
     {
       id: 'momoann-020',
@@ -228538,7 +228555,8 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['unisex'],
       itemType: 'set',
-      colors: [],
+      colors: ['보라', '핑크'],
+      colorHex: { '보라': '#9b7fbf', '핑크': '#e9a7b8' },
       sizes: ['5', '7', '9', '11', '13'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250231-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250231-1.webp',
@@ -228547,7 +228565,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250231-2.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250231-3.webp'
       ],
-      description: ['사이즈 · 5 / 7 / 9 / 11 / 13']
+      description: ['색상 · 보라 / 핑크', '사이즈 · 5 / 7 / 9 / 11 / 13']
     },
     {
       id: 'momoann-022',
@@ -228560,14 +228578,15 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['unisex'],
       itemType: 'top',
-      colors: [],
+      colors: ['크림'],
+      colorHex: { '크림': '#f2ede2' },
       sizes: ['5', '7', '9', '11', '13'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250230-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250230-1.webp',
       detailImages: [
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250230-1.webp'
       ],
-      description: ['사이즈 · 5 / 7 / 9 / 11 / 13']
+      description: ['색상 · 크림', '사이즈 · 5 / 7 / 9 / 11 / 13']
     },
     {
       id: 'momoann-023',
@@ -228580,14 +228599,15 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['unisex'],
       itemType: 'bottom',
-      colors: [],
+      colors: ['블랙'],
+      colorHex: { '블랙': '#2f2b28' },
       sizes: ['5', '7', '9', '11', '13'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250229-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250229-1.webp',
       detailImages: [
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/momoann/1250229-1.webp'
       ],
-      description: ['사이즈 · 5 / 7 / 9 / 11 / 13']
+      description: ['색상 · 블랙', '사이즈 · 5 / 7 / 9 / 11 / 13']
     },
   ]
 };
