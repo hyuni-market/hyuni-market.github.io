@@ -821,7 +821,7 @@
 })();
 </script>
 
-<script src="products.js?v=202612170955"></script>
+<script src="products.js?v=202612170945"></script>
 <script>
 (function () {
   'use strict';
@@ -1157,7 +1157,8 @@
   function isJunior(p) {
     /* 액세서리·잡화·신발은 사이즈에 '주니어'가 들어가도 주니어룩에 넣지 않습니다 (12-17)
        신발은 140~165mm 같은 신발 mm 숫자가 주니어 신장(140~165cm)과 겹쳐 잘못 들어가요. */
-    if (p.itemType === 'acc' || p.itemType === 'goods' || p.itemType === 'shoes') return false;
+    /* 다조아는 호피실내복 사이즈 15·17이 주니어 신장과 겹쳐 잘못 들어가서 브랜드째로 뺍니다 (12-17) */
+    if (p.itemType === 'acc' || p.itemType === 'goods' || p.itemType === 'shoes' || p.brandId === 'dajoa') return false;
     /* 리우리우처럼 1X~6X(주니어) 라인은 상품에 junior 표시를 달아 둡니다 */
     if (p.junior) return true;
     var sizes = p.sizes || [];
