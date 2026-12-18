@@ -831,7 +831,7 @@
 })();
 </script>
 
-<script src="products.js?v=202612181733"></script>
+<script src="products.js?v=202612181836"></script>
 <script>
 (function () {
   'use strict';
@@ -2352,8 +2352,7 @@
      '처음 보는 주소'로 이동시켜 최신 index.html·products.js를 새로 받아옵니다.
      · #해시는 지우고, location.replace로 이동해 뒤로가기 기록은 쌓지 않아요
      · 페이지에 들어오면 위쪽 head 스크립트가 _r을 주소에서 조용히 지웁니다 */
-  document.getElementById('homeLogo').addEventListener('click', function (e) {
-    e.preventDefault();
+  function reloadFresh() {
     var params = [];
     try {
       (location.search || '').replace(/^\?/, '').split('&').forEach(function (kv) {
@@ -2369,6 +2368,77 @@
     try { window.scrollTo(0, 0); } catch (err) {}
     try { location.replace(url); }
     catch (err) { location.href = url; }
+  }
+  document.getElementById('homeLogo').addEventListener('click', function (e) {
+    e.preventDefault();
+    reloadFresh();
+  });
+
+  /* 최신 버전 자동 전환: 새로고침 없이도 들어올 때·다시 열 때마다 최신판으로 바뀌어 있게
+     - 지금 화면 버전은 products.js?v=... 의 v 값이고, version.json의 v 와 다르면
+       로고를 누를 때와 같은 방법(_r= 새 주소로 location.replace)으로 최신 화면을 다시 받아요
+     - 보고 있는 도중에 갑자기 바뀌지 않도록 최초 진입·bfcache 재진입(pageshow)·
+       탭으로 다시 돌아올 때(visibilitychange, 10초 간격, 모달 닫힘 상태)에만 확인해요
+     - 무한 새로고침 방지: 같은 세션에서 이미 옮겨 간 버전(sessionStorage hyuni_reloaded_v)과
+       방금 _r=로 새로 받아온 직후(__HYUNI_FRESH__)에는 다시 옮기지 않아요 */
+  var CURRENT_VERSION = (function () {
+    try {
+      var s = document.querySelector('script[src*="products.js"]');
+      var m = s && /[?&]v=([^&#]+)/.exec(s.getAttribute('src') || '');
+      return m ? decodeURIComponent(m[1]) : '';
+    } catch (err) { return ''; }
+  })();
+  var VERSION_SESSION_KEY = 'hyuni_reloaded_v';
+  var versionPageStartedAt = Date.now();
+  var lastVersionCheckAt = 0;
+  var versionFetching = false;
+
+  function checkLatestVersion(force) {
+    if (!CURRENT_VERSION || versionFetching) return;
+    if (typeof fetch !== 'function') return;
+    var now = Date.now();
+    /* _r=로 방금 새로 받아온 직후에는 곧바로 또 옮기지 않아요 */
+    if (window.__HYUNI_FRESH__ && now - versionPageStartedAt < 10000) return;
+    if (!force && now - lastVersionCheckAt < 10000) return;
+    lastVersionCheckAt = now;
+    versionFetching = true;
+    fetch('version.json?_=' + now, { cache: 'no-store' })
+      .then(function (res) {
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        versionFetching = false;
+        var latest = data && data.v ? String(data.v) : '';
+        if (!latest || latest === CURRENT_VERSION) return;
+        /* 보고 있는 중(모달이 열려 있음)이면 건드리지 않고 다음 기회에 다시 확인해요 */
+        if (document.querySelector('.modal.open')) return;
+        var tried = false;
+        try { tried = sessionStorage.getItem(VERSION_SESSION_KEY) === latest; } catch (err) {}
+        if (tried) return;
+        if (window.__HYUNI_FRESH__) {
+          /* 저장소를 못 쓰는 브라우저에서는 방금 새로 받아온 화면이면 다시 옮기지 않아요 */
+          var canStore = true;
+          try { sessionStorage.setItem(VERSION_SESSION_KEY, latest); } catch (err) { canStore = false; }
+          if (!canStore) return;
+        } else {
+          try { sessionStorage.setItem(VERSION_SESSION_KEY, latest); } catch (err) {}
+        }
+        reloadFresh();
+      })
+      .catch(function () { versionFetching = false; /* 실패·오프라인은 조용히 무시 */ });
+  }
+
+  /* 최초 진입 1회 + 아이폰 사파리·카톡 인앱 bfcache 재진입(pageshow) + 탭 다시 열기(visibilitychange) */
+  checkLatestVersion(true);
+  window.addEventListener('pageshow', function (e) {
+    if (e.persisted) checkLatestVersion(true);
+  });
+  document.addEventListener('visibilitychange', function () {
+    if (document.visibilityState !== 'visible') return;
+    if (Date.now() - lastVersionCheckAt < 10000) return;
+    if (document.querySelector('.modal.open')) return;
+    checkLatestVersion(false);
   });
 
   /* 왼쪽→오른쪽 스와이프로도 뒤로 (모달 → 브랜드 → 홈) */
@@ -2432,7 +2502,9 @@
     historyState: function () { return history.state; },
     goBack: function () { backToBrands(); },
     isJunior: isJunior,
-    openCart: function () { renderCart(); openModal('cart'); }
+    openCart: function () { renderCart(); openModal('cart'); },
+    currentVersion: function () { return CURRENT_VERSION; },
+    checkLatestVersion: checkLatestVersion
   };
 })();
 </script>
