@@ -59861,6 +59861,30 @@ window.HYEONMARKET_DATA = {
       description: ['색상 · 빨강', '사이즈 · S(3~6m) / M(6~12m) / L(12~18m)']
     },
     {
+      id: 'melmel-083',
+      brandId: 'melmel',
+      brand: '멜멜',
+      name: '크리스마스스타킹',
+      itId: '2C1797564784',
+      releaseDate: '2026-12-18',
+      price: 10000,
+      categories: ['unisex'],
+      itemType: 'acc',
+      subcat: 'sock',
+      colors: ['크림'],
+      colorHex: { '크림': '#f2ede2' },
+      sizes: ['프리(가로27cm세로31cm)'],
+      thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/melmel/083-t.jpg',
+      image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/melmel/083-1.jpg',
+      detailImages: [
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/melmel/083-1.jpg',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/melmel/083-2.jpg',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/melmel/083-3.jpg',
+        'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/melmel/083-4.jpg'
+      ],
+      description: ['색상 · 크림', '사이즈 · 프리(가로27cm세로31cm)']
+    },
+    {
       id: 'vividi-001',
       brandId: 'vividi',
       brand: '비비드아이',
