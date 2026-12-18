@@ -291,11 +291,11 @@
   .card-ph{width:100%;height:100%;display:grid;place-items:center;background:linear-gradient(160deg,#fdf7ec,#f4ecdf);color:#b9a894;font-size:12.5px;font-weight:800;letter-spacing:.06em}
   .load-more-wrap{display:flex;justify-content:center;padding:26px 0 8px}
   .load-more{
-    border:1px solid #e7d9c5;background:#fff;color:#5c4b3b;
-    border-radius:999px;padding:12px 22px;font-size:13.5px;font-weight:800;cursor:pointer;
-    box-shadow:0 6px 18px rgba(120,86,52,.06);
+    border:none;background:#8f5c34;color:#fff;border-radius:999px;
+    width:min(100%, 340px);padding:15px 24px;font-size:15px;font-weight:800;cursor:pointer;
+    box-shadow:0 8px 20px rgba(143,92,52,.25);
   }
-  .load-more:hover{background:var(--soft)}
+  .load-more:hover{background:#7b4d2a}
   .empty-grid .emoji{font-size:30px;display:block;margin-bottom:10px}
 
   /* ── 모달 공통 ─────────────────────────────────────────── */
@@ -831,7 +831,7 @@
 })();
 </script>
 
-<script src="products.js?v=202612181836"></script>
+<script src="products.js?v=202612181947"></script>
 <script>
 (function () {
   'use strict';
@@ -910,7 +910,8 @@
     'momoann': 1,      // 모모앤 (2026-12-17 세일)
     'sera': 1,         // 세라 (2026-12-17 세일)
     'pokchips': 1,     // 포크칩스 (2026-12-18 시즌세일 30%)
-    'soibin': 1        // 소이빈 (2026-12-18 시즌세일 30%)
+    'soibin': 1,       // 소이빈 (2026-12-18 시즌세일 30%)
+    'bellubebe': 1     // 벨루베베 (2026-12-18 시즌세일 30%)
   };
   /* 브랜드 상품 중 세일 상품이 하나라도 있는지 (한 번만 훑어서 기억해 둡니다) */
   var saleBrandIds = null;
