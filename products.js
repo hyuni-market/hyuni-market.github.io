@@ -161670,7 +161670,7 @@ window.HYEONMARKET_DATA = {
       colors: ['네이비', '브라운'],
       colorHex: { '네이비': '#2b3a5b', '브라운': '#7b5640' },
       sizes: ['M', 'L', 'XL', 'JS', 'JM', 'JL', 'JXL'],
-      sizeAdd: { 'JS': 2000, 'JM': 2000, 'JL': 2000, 'JXL': 2000 },
+      sizeAdd: { 'JS': 1000, 'JM': 1000, 'JL': 1000, 'JXL': 1000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/027-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/027-1.webp',
       detailImages: [
@@ -161701,7 +161701,7 @@ window.HYEONMARKET_DATA = {
       colors: ['아이보리'],
       colorHex: { '아이보리': '#f5efe3' },
       sizes: ['M', 'L', 'XL', 'JS', 'JM', 'JL', 'JXL'],
-      sizeAdd: { 'JS': 3000, 'JM': 3000, 'JL': 3000, 'JXL': 3000 },
+      sizeAdd: { 'JS': 2000, 'JM': 2000, 'JL': 2000, 'JXL': 2000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/028-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/028-1.webp',
       detailImages: [
@@ -161763,7 +161763,7 @@ window.HYEONMARKET_DATA = {
       colors: ['네이비', '메란지'],
       colorHex: { '네이비': '#2b3a5b', '메란지': '#9a9a9a' },
       sizes: ['M', 'L', 'XL', 'JS', 'JM', 'JL', 'JXL'],
-      sizeAdd: { 'JS': 4000, 'JM': 4000, 'JL': 4000, 'JXL': 4000 },
+      sizeAdd: { 'JS': 2000, 'JM': 2000, 'JL': 2000, 'JXL': 2000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/030-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/030-1.webp',
       detailImages: [
@@ -161819,7 +161819,7 @@ window.HYEONMARKET_DATA = {
       colors: ['그레이', '핑크'],
       colorHex: { '그레이': '#9a9a9a', '핑크': '#e9a7b8' },
       sizes: ['M', 'L', 'XL', 'JS', 'JM', 'JL', 'JXL'],
-      sizeAdd: { 'JS': 2000, 'JM': 2000, 'JL': 2000, 'JXL': 2000 },
+      sizeAdd: { 'JS': 1000, 'JM': 1000, 'JL': 1000, 'JXL': 1000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/032-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/032-1.webp',
       detailImages: [
@@ -161850,7 +161850,7 @@ window.HYEONMARKET_DATA = {
       colors: ['브라운', '아이보리'],
       colorHex: { '브라운': '#7b5640', '아이보리': '#f5efe3' },
       sizes: ['M', 'L', 'XL', 'JS', 'JM', 'JL', 'JXL'],
-      sizeAdd: { 'JS': 2000, 'JM': 2000, 'JL': 2000, 'JXL': 2000 },
+      sizeAdd: { 'JS': 1000, 'JM': 1000, 'JL': 1000, 'JXL': 1000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/033-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/033-1.webp',
       detailImages: [
@@ -161881,7 +161881,7 @@ window.HYEONMARKET_DATA = {
       colors: ['올리브', '크림'],
       colorHex: { '올리브': '#7d8455', '크림': '#f2ede2' },
       sizes: ['M', 'L', 'XL', 'JS', 'JM', 'JL', 'JXL'],
-      sizeAdd: { 'JS': 3000, 'JM': 3000, 'JL': 3000, 'JXL': 3000 },
+      sizeAdd: { 'JS': 2000, 'JM': 2000, 'JL': 2000, 'JXL': 2000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/034-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/034-1.webp',
       detailImages: [
@@ -161965,7 +161965,7 @@ window.HYEONMARKET_DATA = {
       colors: ['네이비', '메란지'],
       colorHex: { '네이비': '#2b3a5b', '메란지': '#9a9a9a' },
       sizes: ['M', 'L', 'XL', 'JS', 'JM', 'JL', 'JXL'],
-      sizeAdd: { 'JS': 2000, 'JM': 2000, 'JL': 2000, 'JXL': 2000 },
+      sizeAdd: { 'JS': 1000, 'JM': 1000, 'JL': 1000, 'JXL': 1000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/037-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/037-1.webp',
       detailImages: [
@@ -162018,7 +162018,7 @@ window.HYEONMARKET_DATA = {
       colors: ['카키', '데님'],
       colorHex: { '카키': '#8a8a63', '데님': '#6f8ba6' },
       sizes: ['M', 'L', 'XL', 'JS', 'JM', 'JL', 'JXL'],
-      sizeAdd: { 'JS': 2000, 'JM': 2000, 'JL': 2000, 'JXL': 2000 },
+      sizeAdd: { 'JS': 1000, 'JM': 1000, 'JL': 1000, 'JXL': 1000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/039-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/039-1.webp',
       detailImages: [
@@ -162049,7 +162049,7 @@ window.HYEONMARKET_DATA = {
       colors: ['머스타드', '브라운'],
       colorHex: { '머스타드': '#d5a93f', '브라운': '#7b5640' },
       sizes: ['M', 'L', 'XL', 'JS', 'JM', 'JL', 'JXL'],
-      sizeAdd: { 'JS': 2000, 'JM': 2000, 'JL': 2000, 'JXL': 2000 },
+      sizeAdd: { 'JS': 1000, 'JM': 1000, 'JL': 1000, 'JXL': 1000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/040-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/040-1.webp',
       detailImages: [
@@ -162080,7 +162080,7 @@ window.HYEONMARKET_DATA = {
       colors: ['브라운'],
       colorHex: { '브라운': '#7b5640' },
       sizes: ['M', 'L', 'XL', 'JS', 'JM', 'JL', 'JXL'],
-      sizeAdd: { 'JS': 6000, 'JM': 6000, 'JL': 6000, 'JXL': 6000 },
+      sizeAdd: { 'JS': 4000, 'JM': 4000, 'JL': 4000, 'JXL': 4000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/041-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/041-1.webp',
       detailImages: [
@@ -162136,7 +162136,7 @@ window.HYEONMARKET_DATA = {
       colors: ['네이비', '메란지'],
       colorHex: { '네이비': '#2b3a5b', '메란지': '#9a9a9a' },
       sizes: ['M', 'L', 'XL', 'JS', 'JM', 'JL', 'JXL'],
-      sizeAdd: { 'JS': 3000, 'JM': 3000, 'JL': 3000, 'JXL': 3000 },
+      sizeAdd: { 'JS': 2000, 'JM': 2000, 'JL': 2000, 'JXL': 2000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/043-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/043-1.webp',
       detailImages: [
@@ -162167,7 +162167,7 @@ window.HYEONMARKET_DATA = {
       colors: ['핑크', '네이비'],
       colorHex: { '핑크': '#e9a7b8', '네이비': '#2b3a5b' },
       sizes: ['M', 'L', 'XL', 'JS', 'JM', 'JL', 'JXL'],
-      sizeAdd: { 'JS': 3000, 'JM': 3000, 'JL': 3000, 'JXL': 3000 },
+      sizeAdd: { 'JS': 2000, 'JM': 2000, 'JL': 2000, 'JXL': 2000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/044-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/044-1.webp',
       detailImages: [
@@ -162198,7 +162198,7 @@ window.HYEONMARKET_DATA = {
       colors: ['메란지', '브라운'],
       colorHex: { '메란지': '#9a9a9a', '브라운': '#7b5640' },
       sizes: ['M', 'L', 'XL', 'JS', 'JM', 'JL', 'JXL'],
-      sizeAdd: { 'JS': 2000, 'JM': 2000, 'JL': 2000, 'JXL': 2000 },
+      sizeAdd: { 'JS': 1000, 'JM': 1000, 'JL': 1000, 'JXL': 1000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/045-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/045-1.webp',
       detailImages: [
@@ -162229,7 +162229,7 @@ window.HYEONMARKET_DATA = {
       colors: ['브라운', '청록'],
       colorHex: { '브라운': '#7b5640', '청록': '#4f7c74' },
       sizes: ['M', 'L', 'XL', 'JS', 'JM', 'JL', 'JXL'],
-      sizeAdd: { 'JS': 3000, 'JM': 3000, 'JL': 3000, 'JXL': 3000 },
+      sizeAdd: { 'JS': 2000, 'JM': 2000, 'JL': 2000, 'JXL': 2000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/046-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/046-1.webp',
       detailImages: [
@@ -162260,7 +162260,7 @@ window.HYEONMARKET_DATA = {
       colors: ['브라운', '청록'],
       colorHex: { '브라운': '#7b5640', '청록': '#4f7c74' },
       sizes: ['M', 'L', 'XL', 'JS', 'JM', 'JL', 'JXL'],
-      sizeAdd: { 'JS': 3000, 'JM': 3000, 'JL': 3000, 'JXL': 3000 },
+      sizeAdd: { 'JS': 2000, 'JM': 2000, 'JL': 2000, 'JXL': 2000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/047-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/047-1.webp',
       detailImages: [
@@ -162291,7 +162291,7 @@ window.HYEONMARKET_DATA = {
       colors: ['아이보리', '차콜'],
       colorHex: { '아이보리': '#f5efe3', '차콜': '#40403f' },
       sizes: ['M', 'L', 'XL', 'JS', 'JM', 'JL', 'JXL'],
-      sizeAdd: { 'JS': 3000, 'JM': 3000, 'JL': 3000, 'JXL': 3000 },
+      sizeAdd: { 'JS': 2000, 'JM': 2000, 'JL': 2000, 'JXL': 2000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/048-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/048-1.webp',
       detailImages: [
@@ -162352,7 +162352,7 @@ window.HYEONMARKET_DATA = {
       colors: ['브라운', '올리브'],
       colorHex: { '브라운': '#7b5640', '올리브': '#7d8455' },
       sizes: ['M', 'L', 'XL', 'JS', 'JM', 'JL', 'JXL'],
-      sizeAdd: { 'JS': 3000, 'JM': 3000, 'JL': 3000, 'JXL': 3000 },
+      sizeAdd: { 'JS': 2000, 'JM': 2000, 'JL': 2000, 'JXL': 2000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/050-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/050-1.webp',
       detailImages: [
@@ -162383,7 +162383,7 @@ window.HYEONMARKET_DATA = {
       colors: ['브라운', '버건디'],
       colorHex: { '브라운': '#7b5640', '버건디': '#7d2b3c' },
       sizes: ['M', 'L', 'XL', 'JS', 'JM', 'JL', 'JXL'],
-      sizeAdd: { 'JS': 3000, 'JM': 3000, 'JL': 3000, 'JXL': 3000 },
+      sizeAdd: { 'JS': 2000, 'JM': 2000, 'JL': 2000, 'JXL': 2000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/051-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/051-1.webp',
       detailImages: [
@@ -162414,7 +162414,7 @@ window.HYEONMARKET_DATA = {
       colors: ['브라운', '백메란지'],
       colorHex: { '브라운': '#7b5640', '백메란지': '#c9c7c2' },
       sizes: ['M', 'L', 'XL', 'JS', 'JM', 'JL', 'JXL'],
-      sizeAdd: { 'JS': 3000, 'JM': 3000, 'JL': 3000, 'JXL': 3000 },
+      sizeAdd: { 'JS': 2000, 'JM': 2000, 'JL': 2000, 'JXL': 2000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/052-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/052-1.webp',
       detailImages: [
@@ -162506,7 +162506,7 @@ window.HYEONMARKET_DATA = {
       colors: ['브라운', '퍼플'],
       colorHex: { '브라운': '#7b5640', '퍼플': '#9b7fbf' },
       sizes: ['M', 'L', 'XL', 'JS', 'JM', 'JL', 'JXL'],
-      sizeAdd: { 'JS': 2000, 'JM': 2000, 'JL': 2000, 'JXL': 2000 },
+      sizeAdd: { 'JS': 1000, 'JM': 1000, 'JL': 1000, 'JXL': 1000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/055-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/055-1.webp',
       detailImages: [
@@ -162568,7 +162568,7 @@ window.HYEONMARKET_DATA = {
       colors: ['베이지', '브라운'],
       colorHex: { '베이지': '#d8c3a5', '브라운': '#7b5640' },
       sizes: ['M', 'L', 'XL', 'JS', 'JM', 'JL', 'JXL'],
-      sizeAdd: { 'JS': 3000, 'JM': 3000, 'JL': 3000, 'JXL': 3000 },
+      sizeAdd: { 'JS': 2000, 'JM': 2000, 'JL': 2000, 'JXL': 2000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/057-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/057-1.webp',
       detailImages: [
@@ -162599,7 +162599,7 @@ window.HYEONMARKET_DATA = {
       colors: ['브라운', '퍼플'],
       colorHex: { '브라운': '#7b5640', '퍼플': '#9b7fbf' },
       sizes: ['M', 'L', 'XL', 'JS', 'JM', 'JL', 'JXL'],
-      sizeAdd: { 'JS': 2000, 'JM': 2000, 'JL': 2000, 'JXL': 2000 },
+      sizeAdd: { 'JS': 1000, 'JM': 1000, 'JL': 1000, 'JXL': 1000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/058-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/058-1.webp',
       detailImages: [
@@ -162660,7 +162660,7 @@ window.HYEONMARKET_DATA = {
       colors: ['버건디', '올리브'],
       colorHex: { '버건디': '#7d2b3c', '올리브': '#7d8455' },
       sizes: ['M', 'L', 'XL', 'JS', 'JM', 'JL', 'JXL'],
-      sizeAdd: { 'JS': 3000, 'JM': 3000, 'JL': 3000, 'JXL': 3000 },
+      sizeAdd: { 'JS': 2000, 'JM': 2000, 'JL': 2000, 'JXL': 2000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/060-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/060-1.webp',
       detailImages: [
@@ -162691,7 +162691,7 @@ window.HYEONMARKET_DATA = {
       colors: ['브라운', '퍼플'],
       colorHex: { '브라운': '#7b5640', '퍼플': '#9b7fbf' },
       sizes: ['M', 'L', 'XL', 'JS', 'JM', 'JL', 'JXL'],
-      sizeAdd: { 'JS': 2000, 'JM': 2000, 'JL': 2000, 'JXL': 2000 },
+      sizeAdd: { 'JS': 1000, 'JM': 1000, 'JL': 1000, 'JXL': 1000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/061-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/061-1.webp',
       detailImages: [
@@ -162722,7 +162722,7 @@ window.HYEONMARKET_DATA = {
       colors: ['베이지', '차콜'],
       colorHex: { '베이지': '#d8c3a5', '차콜': '#40403f' },
       sizes: ['M', 'L', 'XL', 'JS', 'JM', 'JL', 'JXL'],
-      sizeAdd: { 'JS': 2000, 'JM': 2000, 'JL': 2000, 'JXL': 2000 },
+      sizeAdd: { 'JS': 1000, 'JM': 1000, 'JL': 1000, 'JXL': 1000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/062-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/062-1.webp',
       detailImages: [
@@ -162753,7 +162753,7 @@ window.HYEONMARKET_DATA = {
       colors: ['메란지브라운', '아이베이지'],
       colorHex: { '메란지브라운': '#9b8a7d', '아이베이지': '#efe4cf' },
       sizes: ['M', 'L', 'XL', 'JS', 'JM', 'JL', 'JXL'],
-      sizeAdd: { 'JS': 2000, 'JM': 2000, 'JL': 2000, 'JXL': 2000 },
+      sizeAdd: { 'JS': 1000, 'JM': 1000, 'JL': 1000, 'JXL': 1000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/063-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/063-1.webp',
       detailImages: [
@@ -162784,7 +162784,7 @@ window.HYEONMARKET_DATA = {
       colors: ['메란지', '브라운'],
       colorHex: { '메란지': '#9a9a9a', '브라운': '#7b5640' },
       sizes: ['M', 'L', 'XL', 'JS', 'JM', 'JL', 'JXL'],
-      sizeAdd: { 'JS': 3000, 'JM': 3000, 'JL': 3000, 'JXL': 3000 },
+      sizeAdd: { 'JS': 2000, 'JM': 2000, 'JL': 2000, 'JXL': 2000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/064-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/064-1.webp',
       detailImages: [
@@ -162844,7 +162844,7 @@ window.HYEONMARKET_DATA = {
       colors: ['크림', '퍼플'],
       colorHex: { '크림': '#f2ede2', '퍼플': '#9b7fbf' },
       sizes: ['M', 'L', 'XL', 'JS', 'JM', 'JL', 'JXL'],
-      sizeAdd: { 'JS': 2000, 'JM': 2000, 'JL': 2000, 'JXL': 2000 },
+      sizeAdd: { 'JS': 1000, 'JM': 1000, 'JL': 1000, 'JXL': 1000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/066-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/066-1.webp',
       detailImages: [
@@ -162898,7 +162898,7 @@ window.HYEONMARKET_DATA = {
       colors: ['블랙', '브라운'],
       colorHex: { '블랙': '#2f2b28', '브라운': '#7b5640' },
       sizes: ['M', 'L', 'XL', 'JS', 'JM', 'JL', 'JXL'],
-      sizeAdd: { 'JS': 5000, 'JM': 5000, 'JL': 5000, 'JXL': 5000 },
+      sizeAdd: { 'JS': 3000, 'JM': 3000, 'JL': 3000, 'JXL': 3000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/068-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/068-1.webp',
       detailImages: [
@@ -162959,7 +162959,7 @@ window.HYEONMARKET_DATA = {
       colors: ['브라운', '퍼플'],
       colorHex: { '브라운': '#7b5640', '퍼플': '#9b7fbf' },
       sizes: ['M', 'L', 'XL', 'JS', 'JM', 'JL', 'JXL'],
-      sizeAdd: { 'JS': 2000, 'JM': 2000, 'JL': 2000, 'JXL': 2000 },
+      sizeAdd: { 'JS': 1000, 'JM': 1000, 'JL': 1000, 'JXL': 1000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/070-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/pokchips/070-1.webp',
       detailImages: [
