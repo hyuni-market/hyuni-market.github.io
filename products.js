@@ -899,7 +899,7 @@ window.HYEONMARKET_DATA = {
       name: '포크칩스',
       nameEn: 'PORKCHIPS',
       categories: ['girl', 'bebe'],
-      sizeNote: 'S·M·L·XL은 키즈, JS·JM·JL·JXL은 주니어 사이즈예요. 주니어 사이즈는 추가금이 붙어요.',
+      sizeImage: 'assets/catalog/sizes/pokchips.jpg',
     },
     {
       id: 'peachpeach',
