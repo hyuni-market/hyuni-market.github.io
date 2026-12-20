@@ -831,7 +831,7 @@
 })();
 </script>
 
-<script src="products.js?v=202612202042"></script>
+<script src="products.js?v=202612202043"></script>
 <script>
 (function () {
   'use strict';
@@ -873,6 +873,7 @@
   }
   /* 출시일 라벨 -----------------------------------------------------------
      · 오늘(한국 시간) 또는 그 이후 출시 상품 → 'M/D 신상'  (미리 올려 둔 내일 신상도 오늘부터 보여요)
+     · 세일 상품(sale: true 또는 이름에 '(세일)')은 오늘 날짜여도 '신상'을 붙이지 않고 'M/D'만 표시 (2026-12-20)
      · 출시일이 지난 모든 상품 → 'M/D'  (브랜드 가리지 않고 날짜가 남아요)
      products.js에 박아 둔 글자 대신 releaseDate로 그때그때 계산해서, 내일이 되어도
      코드를 고치지 않아도 자동으로 바뀝니다. */
@@ -959,11 +960,16 @@
     return k.getFullYear() + '-' + pad2(k.getMonth() + 1) + '-' + pad2(k.getDate());
   }
   function monthDay(ymd) { return (+ymd.slice(5, 7)) + '/' + (+ymd.slice(8, 10)); }
+  /* 세일 상품인지 — sale: true 또는 이름에 '(세일)'이 들어간 경우 (세일 상품은 '신상'을 붙이지 않음) */
+  function isSaleProduct(p) {
+    return !!(p.sale || (p.name && String(p.name).indexOf('(세일)') !== -1));
+  }
   /* { text, cls } 또는 null */
   function releaseBadge(p) {
     var rd = p.releaseDate || '';
     if (!/^\d{4}-\d{2}-\d{2}$/.test(rd)) return null;
     var t = todayKST();
+    if (rd >= t && isSaleProduct(p)) return { text: monthDay(rd), cls: 'badge badge-date' };
     if (rd >= t) return { text: monthDay(rd) + ' 신상', cls: 'badge badge-new' };
     if (rd < t) return { text: monthDay(rd), cls: 'badge badge-date' };
     return null;
