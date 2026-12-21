@@ -232047,7 +232047,6 @@ window.HYEONMARKET_DATA = {
       releaseDate: '2026-12-14',
       sale: true,
       price: 39000,
-      soldOut: true,
       categories: ['unisex'],
       itemType: 'outer',
       colors: ['먹색', '베이지'],
