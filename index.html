@@ -831,7 +831,7 @@
 })();
 </script>
 
-<script src="products.js?v=202612211217"></script>
+<script src="products.js?v=202612211354"></script>
 <script>
 (function () {
   'use strict';
@@ -926,7 +926,8 @@
     'littlehigh': 1,   // 리틀하이 (2026-12-21 시즌세일 30%)
     'hans': 1,         // 한스 (2026-12-21 시즌세일 30%)
     'lovin': 1,        // 러빈 (2026-12-21 시즌세일 30%)
-    'nunubiel': 1      // 누누비엘 (2026-12-21 시즌세일 30%)
+    'nunubiel': 1,     // 누누비엘 (2026-12-21 시즌세일 30%)
+    'amber': 1         // 엠버 (2026-12-21 시즌세일 30%)
   };
   /* 브랜드 상품 중 세일 상품이 하나라도 있는지 (한 번만 훑어서 기억해 둡니다) */
   var saleBrandIds = null;
@@ -953,7 +954,7 @@
     '2026-12-18': ['melmel', 'bellubebe', 'jaeya', 'soibin', 'pokchips'],
     '2026-12-19': ['pongdu', 'onu'],
     '2026-12-20': ['lepetitmot', 'page', 'bailey', 'awor'],
-    '2026-12-21': ['nunubiel', 'littlehigh', 'hans', 'lovin', 'aosta', 'jejeunocity', 'bamba', 'jaeya', 'nubello', 'godis', 'ccomabee']
+    '2026-12-21': ['amber', 'nunubiel', 'littlehigh', 'hans', 'lovin', 'aosta', 'jejeunocity', 'bamba', 'jaeya', 'nubello', 'godis', 'ccomabee']
   };
   /* 배열이면 앞쪽일수록 작은 순번, 객체면 적힌 브랜드가 0 — 못 찾으면 맨 뒤 */
   function pinFirstRank(pin, id) {
@@ -2412,7 +2413,7 @@
   });
 
   /* 최신 버전 자동 전환: 새로고침 없이도 들어올 때·다시 열 때마다 최신판으로 바뀌어 있게
-     - 지금 화면 버전은 products.js?v=202612211200... 의 v 값이고, version.json의 v 와 다르면
+     - 지금 화면 버전은 products.js?v=202612211354... 의 v 값이고, version.json의 v 와 다르면
        로고를 누를 때와 같은 방법(_r= 새 주소로 location.replace)으로 최신 화면을 다시 받아요
      - 보고 있는 도중에 갑자기 바뀌지 않도록 최초 진입·bfcache 재진입(pageshow)·
        탭으로 다시 돌아올 때(visibilitychange, 10초 간격, 모달 닫힘 상태)에만 확인해요
