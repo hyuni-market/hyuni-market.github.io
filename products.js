@@ -154507,8 +154507,8 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['unisex'],
       itemType: 'top',
-      colors: ['아이보리', '핑크'],
-      colorHex: { '아이보리': '#f5efe3', '핑크': '#e9a7b8' },
+      colors: ['핑크'],
+      colorHex: { '핑크': '#e9a7b8' },
       sizes: ['S', 'M', 'L', 'XL', 'XXL'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-6/main/catalog/aosta/007-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-6/main/catalog/aosta/007-1.webp',
@@ -154524,7 +154524,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-6/main/catalog/aosta/007-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-6/main/catalog/aosta/007-10.webp'
       ],
-      description: ['색상 · 아이보리 / 핑크', '사이즈 · S / M / L / XL / XXL']
+      description: ['색상 · 핑크', '사이즈 · S / M / L / XL / XXL']
     },
     {
       id: 'aosta-008',
@@ -155139,8 +155139,8 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['unisex'],
       itemType: 'bottom',
-      colors: ['레드', '레드체크'],
-      colorHex: { '레드': '#b23a48', '레드체크': '#b23a48' },
+      colors: ['레드체크'],
+      colorHex: { '레드체크': '#b23a48' },
       sizes: ['S', 'M', 'L'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-6/main/catalog/aosta/028-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-6/main/catalog/aosta/028-1.webp',
@@ -155156,7 +155156,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-6/main/catalog/aosta/028-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-6/main/catalog/aosta/028-10.webp'
       ],
-      description: ['색상 · 레드 / 레드체크', '사이즈 · S / M / L']
+      description: ['색상 · 레드체크', '사이즈 · S / M / L']
     },
     {
       id: 'aosta-029',
@@ -155260,8 +155260,8 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['unisex'],
       itemType: 'outer',
-      colors: ['레드체크', '레드'],
-      colorHex: { '레드체크': '#b23a48', '레드': '#b23a48' },
+      colors: ['레드체크'],
+      colorHex: { '레드체크': '#b23a48' },
       sizes: ['S', 'M'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-6/main/catalog/aosta/032-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-6/main/catalog/aosta/032-1.webp',
@@ -155277,7 +155277,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-6/main/catalog/aosta/032-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-6/main/catalog/aosta/032-10.webp'
       ],
-      description: ['색상 · 레드체크 / 레드', '사이즈 · S / M']
+      description: ['색상 · 레드체크', '사이즈 · S / M']
     },
     {
       id: 'aosta-033',
@@ -155410,8 +155410,8 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['unisex'],
       itemType: 'top',
-      colors: ['블랙', '그레이', '블루', '브라운', '핑크', '베이지', '아이보리'],
-      colorHex: { '블랙': '#2f2b28', '그레이': '#9a9a9a', '블루': '#7fb2d9', '브라운': '#7b5640', '핑크': '#e9a7b8', '베이지': '#d8c3a5', '아이보리': '#f5efe3' },
+      colors: ['그레이', '블루', '브라운', '핑크', '베이지'],
+      colorHex: { '그레이': '#9a9a9a', '블루': '#7fb2d9', '브라운': '#7b5640', '핑크': '#e9a7b8', '베이지': '#d8c3a5' },
       sizes: ['S', 'M', 'L', 'XL', 'XXL'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-6/main/catalog/aosta/037-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-6/main/catalog/aosta/037-1.webp',
@@ -155427,7 +155427,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-6/main/catalog/aosta/037-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-6/main/catalog/aosta/037-10.webp'
       ],
-      description: ['색상 · 블랙 / 그레이 / 블루 / 브라운 / 핑크 / 베이지 / 아이보리', '사이즈 · S / M / L / XL / XXL']
+      description: ['색상 · 그레이 / 블루 / 브라운 / 핑크 / 베이지', '사이즈 · S / M / L / XL / XXL']
     },
     {
       id: 'aosta-038',
@@ -155440,8 +155440,8 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['unisex'],
       itemType: 'bottom',
-      colors: ['그레이', '베이지', '핑크', '아이보리', '옐로우', '블랙', '브라운', '퍼플', '블루', '레드'],
-      colorHex: { '그레이': '#9a9a9a', '베이지': '#d8c3a5', '핑크': '#e9a7b8', '아이보리': '#f5efe3', '옐로우': '#e8c95a', '블랙': '#2f2b28', '브라운': '#7b5640', '퍼플': '#9b7fbf', '블루': '#7fb2d9', '레드': '#b23a48' },
+      colors: ['아이보리', '옐로우', '블랙', '브라운', '퍼플', '블루'],
+      colorHex: { '아이보리': '#f5efe3', '옐로우': '#e8c95a', '블랙': '#2f2b28', '브라운': '#7b5640', '퍼플': '#9b7fbf', '블루': '#7fb2d9' },
       sizes: ['S', 'M', 'L', 'XL', 'XXL'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-6/main/catalog/aosta/038-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-6/main/catalog/aosta/038-1.webp',
@@ -155457,7 +155457,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-6/main/catalog/aosta/038-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-6/main/catalog/aosta/038-10.webp'
       ],
-      description: ['색상 · 그레이 / 베이지 / 핑크 / 아이보리 / 옐로우 / 블랙 / 브라운 / 퍼플 / 블루 / 레드', '사이즈 · S / M / L / XL / XXL']
+      description: ['색상 · 아이보리 / 옐로우 / 블랙 / 브라운 / 퍼플 / 블루', '사이즈 · S / M / L / XL / XXL']
     },
     {
       id: 'aosta-039',
@@ -155677,8 +155677,8 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['unisex'],
       itemType: 'top',
-      colors: ['그레이', '아이보리', '핑크', '베이지'],
-      colorHex: { '그레이': '#9a9a9a', '아이보리': '#f5efe3', '핑크': '#e9a7b8', '베이지': '#d8c3a5' },
+      colors: ['그레이', '핑크', '베이지'],
+      colorHex: { '그레이': '#9a9a9a', '핑크': '#e9a7b8', '베이지': '#d8c3a5' },
       sizes: ['S', 'M', 'L', 'XL', 'XXL'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-6/main/catalog/aosta/046-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-6/main/catalog/aosta/046-1.webp',
@@ -155694,7 +155694,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-6/main/catalog/aosta/046-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-6/main/catalog/aosta/046-10.webp'
       ],
-      description: ['색상 · 그레이 / 아이보리 / 핑크 / 베이지', '사이즈 · S / M / L / XL / XXL']
+      description: ['색상 · 그레이 / 핑크 / 베이지', '사이즈 · S / M / L / XL / XXL']
     },
     {
       id: 'aosta-047',
@@ -155707,8 +155707,8 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['unisex'],
       itemType: 'bottom',
-      colors: ['블랙', '아이보리', '그레이'],
-      colorHex: { '블랙': '#2f2b28', '아이보리': '#f5efe3', '그레이': '#9a9a9a' },
+      colors: ['블랙', '그레이'],
+      colorHex: { '블랙': '#2f2b28', '그레이': '#9a9a9a' },
       sizes: ['S', 'M', 'L', 'XL', 'XXL'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-6/main/catalog/aosta/047-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-6/main/catalog/aosta/047-1.webp',
@@ -155724,7 +155724,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-6/main/catalog/aosta/047-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-6/main/catalog/aosta/047-10.webp'
       ],
-      description: ['색상 · 블랙 / 아이보리 / 그레이', '사이즈 · S / M / L / XL / XXL']
+      description: ['색상 · 블랙 / 그레이', '사이즈 · S / M / L / XL / XXL']
     },
     {
       id: 'aosta-048',
@@ -155919,7 +155919,7 @@ window.HYEONMARKET_DATA = {
       categories: ['unisex'],
       itemType: 'acc',
       subcat: 'hat',
-      colors: ['올리브브라운', '아이보리퍼플'],
+      colors: ['올리브브라운'],
       sizes: ['Free'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-6/main/catalog/aosta/054-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-6/main/catalog/aosta/054-1.webp',
@@ -155935,7 +155935,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-6/main/catalog/aosta/054-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-6/main/catalog/aosta/054-10.webp'
       ],
-      description: ['색상 · 올리브브라운 / 아이보리퍼플', '사이즈 · Free']
+      description: ['색상 · 올리브브라운', '사이즈 · Free']
     },
     {
       id: 'aosta-055',
@@ -155948,8 +155948,8 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['unisex'],
       itemType: 'top',
-      colors: ['그레이', '브라운', '핑크', '아이보리', '퍼플', '올리브', '블루', '옐로우'],
-      colorHex: { '그레이': '#9a9a9a', '브라운': '#7b5640', '핑크': '#e9a7b8', '아이보리': '#f5efe3', '퍼플': '#9b7fbf', '올리브': '#7d8455', '블루': '#7fb2d9', '옐로우': '#e8c95a' },
+      colors: ['그레이', '브라운', '퍼플', '올리브', '블루', '옐로우'],
+      colorHex: { '그레이': '#9a9a9a', '브라운': '#7b5640', '퍼플': '#9b7fbf', '올리브': '#7d8455', '블루': '#7fb2d9', '옐로우': '#e8c95a' },
       sizes: ['S', 'M', 'L', 'XL', 'XXL'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-6/main/catalog/aosta/055-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-6/main/catalog/aosta/055-1.webp',
@@ -155965,7 +155965,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-6/main/catalog/aosta/055-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-6/main/catalog/aosta/055-10.webp'
       ],
-      description: ['색상 · 그레이 / 브라운 / 핑크 / 아이보리 / 퍼플 / 올리브 / 블루 / 옐로우', '사이즈 · S / M / L / XL / XXL']
+      description: ['색상 · 그레이 / 브라운 / 퍼플 / 올리브 / 블루 / 옐로우', '사이즈 · S / M / L / XL / XXL']
     },
     {
       id: 'aosta-056',
@@ -156309,8 +156309,8 @@ window.HYEONMARKET_DATA = {
       categories: ['unisex'],
       itemType: 'acc',
       subcat: 'hairband',
-      colors: ['아이보리', '레드'],
-      colorHex: { '아이보리': '#f5efe3', '레드': '#b23a48' },
+      colors: ['레드'],
+      colorHex: { '레드': '#b23a48' },
       sizes: ['Free'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-6/main/catalog/aosta/067-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-6/main/catalog/aosta/067-1.webp',
@@ -156320,7 +156320,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-6/main/catalog/aosta/067-3.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-6/main/catalog/aosta/067-4.webp'
       ],
-      description: ['색상 · 아이보리 / 레드', '사이즈 · Free']
+      description: ['색상 · 레드', '사이즈 · Free']
     },
     {
       id: 'aosta-068',
