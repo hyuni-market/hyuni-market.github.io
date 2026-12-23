@@ -55777,8 +55777,8 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['bebe', 'unisex'],
       itemType: 'top',
-      colors: ['오트밀', '멜란지'],
-      colorHex: { '오트밀': '#d6cbb8', '멜란지': '#9a9a9a' },
+      colors: ['오트밀'],
+      colorHex: { '오트밀': '#d6cbb8' },
       sizes: ['BABY', 'XS', 'S', 'M', 'L', 'XL'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-3/main/catalog/onu/037-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-3/main/catalog/onu/037-1.webp',
@@ -55794,7 +55794,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-3/main/catalog/onu/037-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-3/main/catalog/onu/037-10.webp'
       ],
-      description: ['색상 · 오트밀 / 멜란지', '사이즈 · BABY / XS / S / M / L / XL']
+      description: ['색상 · 오트밀', '사이즈 · BABY / XS / S / M / L / XL']
     },
     {
       id: 'onu-038',
@@ -62041,8 +62041,8 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['bebe', 'unisex'],
       itemType: 'bottom',
-      colors: ['올리브', '소라', '진밤'],
-      colorHex: { '올리브': '#7d8455', '소라': '#8fc4dd', '진밤': '#5b4433' },
+      colors: ['소라', '진밤'],
+      colorHex: { '소라': '#8fc4dd', '진밤': '#5b4433' },
       sizes: ['XS', 'S', 'M', 'L', 'XL', 'JS', 'JM'],
       sizeAdd: { 'JS': 1400, 'JM': 1400 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/page/019-t.jpg',
@@ -62069,7 +62069,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/page/019-19.jpg',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/page/019-20.jpg'
       ],
-      description: ['색상 · 올리브 / 소라 / 진밤', '사이즈 · XS / S / M / L / XL / JS / JM']
+      description: ['색상 · 소라 / 진밤', '사이즈 · XS / S / M / L / XL / JS / JM']
     },
     {
       id: 'page-020',
@@ -66452,8 +66452,8 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['bebe', 'unisex'],
       itemType: 'outer',
-      colors: ['크림', '올리브'],
-      colorHex: { '크림': '#f2ede2', '올리브': '#7d8455' },
+      colors: ['올리브'],
+      colorHex: { '올리브': '#7d8455' },
       sizes: ['S', 'M', 'L'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/nunubiel/034-t.jpg',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/nunubiel/034-1.jpg',
@@ -66474,7 +66474,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/nunubiel/034-14.jpg',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/nunubiel/034-15.jpg'
       ],
-      description: ['색상 · 크림 / 올리브', '사이즈 · S / M / L']
+      description: ['색상 · 올리브', '사이즈 · S / M / L']
     },
     {
       id: 'nunubiel-035',
@@ -130809,8 +130809,8 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['unisex'],
       itemType: 'top',
-      colors: ['핑크', '아이보리', '멜란지'],
-      colorHex: { '핑크': '#e9a7b8', '아이보리': '#f5efe3', '멜란지': '#9a9a9a' },
+      colors: ['핑크', '멜란지'],
+      colorHex: { '핑크': '#e9a7b8', '멜란지': '#9a9a9a' },
       sizes: ['XS', 'S', 'M', 'L', 'XL'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/littlehigh/006-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/littlehigh/006-1.webp',
@@ -130824,7 +130824,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/littlehigh/006-7.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/littlehigh/006-8.webp'
       ],
-      description: ['색상 · 핑크 / 아이보리 / 멜란지', '사이즈 · XS / S / M / L / XL']
+      description: ['색상 · 핑크 / 멜란지', '사이즈 · XS / S / M / L / XL']
     },
     {
       id: 'littlehigh-007',
@@ -239329,6 +239329,7 @@ window.HYEONMARKET_DATA = {
       releaseDate: '2026-12-14',
       sale: true,
       price: 15600,
+      soldOut: true,
       categories: ['girl'],
       itemType: 'bottom',
       colors: ['검정'],
