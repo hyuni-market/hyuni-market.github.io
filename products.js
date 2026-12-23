@@ -124006,6 +124006,7 @@ window.HYEONMARKET_DATA = {
       itId: '17C1793830969',
       releaseDate: '2026-11-05',
       price: 49750,
+      soldOut: true,
       categories: ['unisex'],
       itemType: 'bottom',
       colors: ['Purple', 'Olive'],
