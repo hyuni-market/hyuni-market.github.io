@@ -124118,7 +124118,7 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['unisex'],
       itemType: 'top',
-      colors: ['Cream', 'Pink'],
+      colors: ['Blue', 'Cream', 'Pink'],
       sizes: ['XS', 'S', 'M', 'L', 'XL', 'JS', 'JM'],
       sizeAdd: { 'JS': 5600, 'JM': 5600 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/jejeunocity/024-t.webp',
@@ -124133,7 +124133,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/jejeunocity/024-7.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/jejeunocity/024-8.webp'
       ],
-      description: ['색상 · Cream / Pink', '사이즈 · XS / S / M / L / XL / JS / JM']
+      description: ['색상 · Blue / Cream / Pink', '사이즈 · XS / S / M / L / XL / JS / JM']
     },
     {
       id: 'jejeunocity-025',
