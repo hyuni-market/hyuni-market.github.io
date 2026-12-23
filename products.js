@@ -179224,7 +179224,7 @@ window.HYEONMARKET_DATA = {
       itemType: 'acc',
       subcat: 'hairpin',
       colors: [],
-      sizes: ['free'],
+      sizes: ['free(3개1세트)'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/009-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/009-1.webp',
       detailImages: [
@@ -179233,7 +179233,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/009-3.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/009-4.webp'
       ],
-      description: ['사이즈 · free']
+      description: ['사이즈 · free(3개1세트)']
     },
     {
       id: 'mamaspapa-010',
@@ -179247,14 +179247,14 @@ window.HYEONMARKET_DATA = {
       itemType: 'acc',
       subcat: 'hairpin',
       colors: [],
-      sizes: ['free'],
+      sizes: ['free(16개1세트)'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/010-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/010-1.webp',
       detailImages: [
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/010-1.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/010-2.webp'
       ],
-      description: ['사이즈 · free']
+      description: ['사이즈 · free(16개1세트)']
     },
     {
       id: 'mamaspapa-011',
@@ -179268,7 +179268,7 @@ window.HYEONMARKET_DATA = {
       itemType: 'acc',
       subcat: 'hairpin',
       colors: [],
-      sizes: ['free'],
+      sizes: ['free(3개1세트)'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/011-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/011-1.webp',
       detailImages: [
@@ -179280,7 +179280,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/011-6.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/011-7.webp'
       ],
-      description: ['사이즈 · free']
+      description: ['사이즈 · free(3개1세트)']
     },
     {
       id: 'mamaspapa-012',
@@ -180149,7 +180149,7 @@ window.HYEONMARKET_DATA = {
       itemType: 'acc',
       subcat: 'hairpin',
       colors: [],
-      sizes: ['free'],
+      sizes: ['free(4개1세트)'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/043-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/043-1.webp',
       detailImages: [
@@ -180157,7 +180157,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/043-2.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/043-3.webp'
       ],
-      description: ['사이즈 · free']
+      description: ['사이즈 · free(4개1세트)']
     },
     {
       id: 'mamaspapa-044',
@@ -180238,7 +180238,7 @@ window.HYEONMARKET_DATA = {
       itemType: 'acc',
       subcat: 'hairpin',
       colors: [],
-      sizes: ['free'],
+      sizes: ['free(2개1세트)'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/047-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/047-1.webp',
       detailImages: [
@@ -180247,7 +180247,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/047-3.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/047-4.webp'
       ],
-      description: ['사이즈 · free']
+      description: ['사이즈 · free(2개1세트)']
     },
     {
       id: 'mamaspapa-048',
@@ -180261,14 +180261,14 @@ window.HYEONMARKET_DATA = {
       itemType: 'acc',
       subcat: 'hairpin',
       colors: [],
-      sizes: ['free'],
+      sizes: ['free(2개1세트)'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/048-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/048-1.webp',
       detailImages: [
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/048-1.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/048-2.webp'
       ],
-      description: ['사이즈 · free']
+      description: ['사이즈 · free(2개1세트)']
     },
     {
       id: 'mamaspapa-049',
@@ -180463,14 +180463,14 @@ window.HYEONMARKET_DATA = {
       itemType: 'acc',
       subcat: 'hairpin',
       colors: [],
-      sizes: ['free'],
+      sizes: ['free(2개1세트)'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/056-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/056-1.webp',
       detailImages: [
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/056-1.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/056-2.webp'
       ],
-      description: ['사이즈 · free']
+      description: ['사이즈 · free(2개1세트)']
     },
     {
       id: 'mamaspapa-057',
@@ -180513,7 +180513,7 @@ window.HYEONMARKET_DATA = {
       itemType: 'acc',
       subcat: 'hairpin',
       colors: [],
-      sizes: ['free'],
+      sizes: ['free(24개1세트)'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/058-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/058-1.webp',
       detailImages: [
@@ -180523,7 +180523,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/058-4.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/058-5.webp'
       ],
-      description: ['사이즈 · free']
+      description: ['사이즈 · free(24개1세트)']
     },
     {
       id: 'mamaspapa-059',
@@ -180564,7 +180564,7 @@ window.HYEONMARKET_DATA = {
       itemType: 'acc',
       subcat: 'hairpin',
       colors: [],
-      sizes: ['free'],
+      sizes: ['free(4개1세트)'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/060-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/060-1.webp',
       detailImages: [
@@ -180573,7 +180573,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/060-3.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/060-4.webp'
       ],
-      description: ['사이즈 · free']
+      description: ['사이즈 · free(4개1세트)']
     },
     {
       id: 'mamaspapa-061',
@@ -180607,7 +180607,7 @@ window.HYEONMARKET_DATA = {
       itemType: 'acc',
       subcat: 'hairpin',
       colors: [],
-      sizes: ['free'],
+      sizes: ['free(6개1세트)'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/062-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/062-1.webp',
       detailImages: [
@@ -180615,7 +180615,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/062-2.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/062-3.webp'
       ],
-      description: ['사이즈 · free']
+      description: ['사이즈 · free(6개1세트)']
     },
     {
       id: 'mamaspapa-063',
@@ -180761,7 +180761,7 @@ window.HYEONMARKET_DATA = {
       itemType: 'acc',
       subcat: 'hairpin',
       colors: [],
-      sizes: ['free'],
+      sizes: ['free(4개1세트)'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/068-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/068-1.webp',
       detailImages: [
@@ -180769,7 +180769,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/068-2.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/068-3.webp'
       ],
-      description: ['사이즈 · free']
+      description: ['사이즈 · free(4개1세트)']
     },
     {
       id: 'mamaspapa-069',
@@ -180920,14 +180920,14 @@ window.HYEONMARKET_DATA = {
       itemType: 'acc',
       subcat: 'hairpin',
       colors: [],
-      sizes: ['free'],
+      sizes: ['free(16개1세트)'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/074-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/074-1.webp',
       detailImages: [
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/074-1.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/074-2.webp'
       ],
-      description: ['사이즈 · free']
+      description: ['사이즈 · free(16개1세트)']
     },
     {
       id: 'mamaspapa-075',
@@ -181021,14 +181021,14 @@ window.HYEONMARKET_DATA = {
       itemType: 'acc',
       subcat: 'hairpin',
       colors: [],
-      sizes: ['free'],
+      sizes: ['free(8개1세트)'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/078-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/078-1.webp',
       detailImages: [
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/078-1.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/078-2.webp'
       ],
-      description: ['사이즈 · free']
+      description: ['사이즈 · free(8개1세트)']
     },
     {
       id: 'mamaspapa-079',
@@ -181071,7 +181071,7 @@ window.HYEONMARKET_DATA = {
       itemType: 'acc',
       subcat: 'hairpin',
       colors: [],
-      sizes: ['free'],
+      sizes: ['free(3개1세트)'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/080-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/080-1.webp',
       detailImages: [
@@ -181081,7 +181081,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/080-4.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/080-5.webp'
       ],
-      description: ['사이즈 · free']
+      description: ['사이즈 · free(3개1세트)']
     },
     {
       id: 'mamaspapa-081',
@@ -181124,14 +181124,14 @@ window.HYEONMARKET_DATA = {
       itemType: 'acc',
       subcat: 'hairpin',
       colors: [],
-      sizes: ['free'],
+      sizes: ['free(4개1세트)'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/082-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/082-1.webp',
       detailImages: [
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/082-1.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/082-2.webp'
       ],
-      description: ['사이즈 · free']
+      description: ['사이즈 · free(4개1세트)']
     },
     {
       id: 'mamaspapa-083',
@@ -181174,7 +181174,7 @@ window.HYEONMARKET_DATA = {
       itemType: 'acc',
       subcat: 'hairpin',
       colors: [],
-      sizes: ['free'],
+      sizes: ['free(4개1세트)'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/084-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/084-1.webp',
       detailImages: [
@@ -181182,7 +181182,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/084-2.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/084-3.webp'
       ],
-      description: ['사이즈 · free']
+      description: ['사이즈 · free(4개1세트)']
     },
     {
       id: 'mamaspapa-085',
@@ -181292,14 +181292,14 @@ window.HYEONMARKET_DATA = {
       itemType: 'acc',
       subcat: 'hairpin',
       colors: [],
-      sizes: ['free'],
+      sizes: ['free(8개1세트)'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/089-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/089-1.webp',
       detailImages: [
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/089-1.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/089-2.webp'
       ],
-      description: ['사이즈 · free']
+      description: ['사이즈 · free(8개1세트)']
     },
     {
       id: 'mamaspapa-090',
@@ -181373,14 +181373,14 @@ window.HYEONMARKET_DATA = {
       itemType: 'acc',
       subcat: 'hairpin',
       colors: [],
-      sizes: ['free'],
+      sizes: ['free(16개1세트)'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/092-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/092-1.webp',
       detailImages: [
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/092-1.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/092-2.webp'
       ],
-      description: ['사이즈 · free']
+      description: ['사이즈 · free(16개1세트)']
     },
     {
       id: 'mamaspapa-093',
@@ -181424,13 +181424,13 @@ window.HYEONMARKET_DATA = {
       itemType: 'acc',
       subcat: 'hairpin',
       colors: [],
-      sizes: ['free'],
+      sizes: ['free(24개1세트)'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/094-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/094-1.webp',
       detailImages: [
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/094-1.webp'
       ],
-      description: ['사이즈 · free']
+      description: ['사이즈 · free(24개1세트)']
     },
     {
       id: 'mamaspapa-095',
@@ -181444,14 +181444,14 @@ window.HYEONMARKET_DATA = {
       itemType: 'acc',
       subcat: 'hairpin',
       colors: [],
-      sizes: ['free'],
+      sizes: ['free(4개1세트)'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/095-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/095-1.webp',
       detailImages: [
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/095-1.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/095-2.webp'
       ],
-      description: ['사이즈 · free']
+      description: ['사이즈 · free(4개1세트)']
     },
     {
       id: 'mamaspapa-096',
@@ -181509,14 +181509,14 @@ window.HYEONMARKET_DATA = {
       itemType: 'acc',
       subcat: 'hairpin',
       colors: [],
-      sizes: ['free'],
+      sizes: ['free(4개1세트)'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/098-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/098-1.webp',
       detailImages: [
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/098-1.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/098-2.webp'
       ],
-      description: ['사이즈 · free']
+      description: ['사이즈 · free(4개1세트)']
     },
     {
       id: 'mamaspapa-099',
@@ -181530,14 +181530,14 @@ window.HYEONMARKET_DATA = {
       itemType: 'acc',
       subcat: 'hairpin',
       colors: [],
-      sizes: ['free'],
+      sizes: ['free(4개1세트)'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/099-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/099-1.webp',
       detailImages: [
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/099-1.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/099-2.webp'
       ],
-      description: ['사이즈 · free']
+      description: ['사이즈 · free(4개1세트)']
     },
     {
       id: 'mamaspapa-100',
@@ -181574,14 +181574,14 @@ window.HYEONMARKET_DATA = {
       itemType: 'acc',
       subcat: 'hairpin',
       colors: [],
-      sizes: ['free'],
+      sizes: ['free(2개1세트)'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/101-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/101-1.webp',
       detailImages: [
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/101-1.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/101-2.webp'
       ],
-      description: ['사이즈 · free']
+      description: ['사이즈 · free(2개1세트)']
     },
     {
       id: 'mamaspapa-102',
@@ -181615,14 +181615,14 @@ window.HYEONMARKET_DATA = {
       itemType: 'acc',
       subcat: 'hairpin',
       colors: [],
-      sizes: ['free'],
+      sizes: ['free(2개1세트)'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/103-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/103-1.webp',
       detailImages: [
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/103-1.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/103-2.webp'
       ],
-      description: ['사이즈 · free']
+      description: ['사이즈 · free(2개1세트)']
     },
     {
       id: 'mamaspapa-104',
@@ -181658,13 +181658,13 @@ window.HYEONMARKET_DATA = {
       itemType: 'acc',
       subcat: 'hairpin',
       colors: [],
-      sizes: ['free'],
+      sizes: ['free(4개1세트)'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/105-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/105-1.webp',
       detailImages: [
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/105-1.webp'
       ],
-      description: ['사이즈 · free']
+      description: ['사이즈 · free(4개1세트)']
     },
     {
       id: 'mamaspapa-106',
@@ -181728,14 +181728,14 @@ window.HYEONMARKET_DATA = {
       itemType: 'acc',
       subcat: 'hairpin',
       colors: [],
-      sizes: ['free'],
+      sizes: ['free(25개1세트)'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/108-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/108-1.webp',
       detailImages: [
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/108-1.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/108-2.webp'
       ],
-      description: ['사이즈 · free']
+      description: ['사이즈 · free(25개1세트)']
     },
     {
       id: 'mamaspapa-109',
@@ -181749,14 +181749,14 @@ window.HYEONMARKET_DATA = {
       itemType: 'acc',
       subcat: 'hairpin',
       colors: [],
-      sizes: ['free'],
+      sizes: ['free(2개1세트)'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/109-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/109-1.webp',
       detailImages: [
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/109-1.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/109-2.webp'
       ],
-      description: ['사이즈 · free']
+      description: ['사이즈 · free(2개1세트)']
     },
     {
       id: 'mamaspapa-110',
@@ -181770,13 +181770,13 @@ window.HYEONMARKET_DATA = {
       itemType: 'acc',
       subcat: 'hairpin',
       colors: [],
-      sizes: ['free'],
+      sizes: ['free(5개1세트)'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/110-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/110-1.webp',
       detailImages: [
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/110-1.webp'
       ],
-      description: ['사이즈 · free']
+      description: ['사이즈 · free(5개1세트)']
     },
     {
       id: 'mamaspapa-111',
@@ -181811,14 +181811,14 @@ window.HYEONMARKET_DATA = {
       itemType: 'acc',
       subcat: 'hairpin',
       colors: [],
-      sizes: ['free'],
+      sizes: ['free(3개1세트)'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/112-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/112-1.webp',
       detailImages: [
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/112-1.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/112-2.webp'
       ],
-      description: ['사이즈 · free']
+      description: ['사이즈 · free(3개1세트)']
     },
     {
       id: 'mamaspapa-113',
@@ -181898,14 +181898,14 @@ window.HYEONMARKET_DATA = {
       itemType: 'acc',
       subcat: 'hairpin',
       colors: [],
-      sizes: ['free'],
+      sizes: ['free(4개1세트)'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/116-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/116-1.webp',
       detailImages: [
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/116-1.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/116-2.webp'
       ],
-      description: ['사이즈 · free']
+      description: ['사이즈 · free(4개1세트)']
     },
     {
       id: 'mamaspapa-117',
@@ -181918,15 +181918,15 @@ window.HYEONMARKET_DATA = {
       categories: ['unisex'],
       itemType: 'acc',
       subcat: 'hairpin',
-      colors: [],
-      sizes: ['free'],
+      colors: ['아이&카키'],
+      sizes: ['free(2개1세트)'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/117-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/117-1.webp',
       detailImages: [
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/117-1.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/117-2.webp'
       ],
-      description: ['사이즈 · free']
+      description: ['색상 · 아이&카키', '사이즈 · free(2개1세트)']
     },
     {
       id: 'mamaspapa-118',
@@ -182012,14 +182012,14 @@ window.HYEONMARKET_DATA = {
       itemType: 'acc',
       subcat: 'hairpin',
       colors: [],
-      sizes: ['free'],
+      sizes: ['free(6개1세트)'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/121-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/121-1.webp',
       detailImages: [
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/121-1.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/121-2.webp'
       ],
-      description: ['사이즈 · free']
+      description: ['사이즈 · free(6개1세트)']
     },
     {
       id: 'mamaspapa-122',
@@ -182265,14 +182265,14 @@ window.HYEONMARKET_DATA = {
       itemType: 'acc',
       subcat: 'hairpin',
       colors: [],
-      sizes: ['free'],
+      sizes: ['free(16개1세트)'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/131-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/131-1.webp',
       detailImages: [
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/131-1.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/131-2.webp'
       ],
-      description: ['사이즈 · free']
+      description: ['사이즈 · free(16개1세트)']
     },
     {
       id: 'mamaspapa-132',
@@ -182391,14 +182391,14 @@ window.HYEONMARKET_DATA = {
       itemType: 'acc',
       subcat: 'hairpin',
       colors: [],
-      sizes: ['free'],
+      sizes: ['free(24개1세트)'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/136-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/136-1.webp',
       detailImages: [
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/136-1.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/136-2.webp'
       ],
-      description: ['사이즈 · free']
+      description: ['사이즈 · free(24개1세트)']
     },
     {
       id: 'mamaspapa-137',
@@ -182630,7 +182630,7 @@ window.HYEONMARKET_DATA = {
       itemType: 'acc',
       subcat: 'hairpin',
       colors: [],
-      sizes: ['free'],
+      sizes: ['free(16개1세트)'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/146-t.jpg',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/146-1.jpg',
       detailImages: [
@@ -182638,7 +182638,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/146-2.jpg',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/146-3.jpg'
       ],
-      description: ['사이즈 · free']
+      description: ['사이즈 · free(16개1세트)']
     },
     {
       id: 'mamaspapa-147',
@@ -182678,14 +182678,14 @@ window.HYEONMARKET_DATA = {
       itemType: 'acc',
       subcat: 'hairpin',
       colors: [],
-      sizes: ['free'],
+      sizes: ['free(2개1세트)'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/148-t.jpg',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/148-1.jpg',
       detailImages: [
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/148-1.jpg',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/148-2.jpg'
       ],
-      description: ['사이즈 · free']
+      description: ['사이즈 · free(2개1세트)']
     },
     {
       id: 'mamaspapa-149',
@@ -182730,7 +182730,7 @@ window.HYEONMARKET_DATA = {
       itemType: 'acc',
       subcat: 'hairpin',
       colors: [],
-      sizes: ['free'],
+      sizes: ['free(4개1세트)'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/150-t.jpg',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/150-1.jpg',
       detailImages: [
@@ -182740,7 +182740,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/150-4.jpg',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/150-5.jpg'
       ],
-      description: ['사이즈 · free']
+      description: ['사이즈 · free(4개1세트)']
     },
     {
       id: 'mamaspapa-151',
@@ -182819,7 +182819,7 @@ window.HYEONMARKET_DATA = {
       itemType: 'acc',
       subcat: 'hairpin',
       colors: [],
-      sizes: ['free'],
+      sizes: ['free(30개1세트)'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/152-t.jpg',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/152-1.jpg',
       detailImages: [
@@ -182828,7 +182828,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/152-3.jpg',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/152-4.jpg'
       ],
-      description: ['사이즈 · free']
+      description: ['사이즈 · free(30개1세트)']
     },
     {
       id: 'mamaspapa-153',
@@ -183027,14 +183027,14 @@ window.HYEONMARKET_DATA = {
       itemType: 'acc',
       subcat: 'hairpin',
       colors: [],
-      sizes: ['free'],
+      sizes: ['free(3개1세트)'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/159-t.jpg',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/159-1.jpg',
       detailImages: [
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/159-1.jpg',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/159-2.jpg'
       ],
-      description: ['사이즈 · free']
+      description: ['사이즈 · free(3개1세트)']
     },
     {
       id: 'mamaspapa-160',
@@ -183048,7 +183048,7 @@ window.HYEONMARKET_DATA = {
       itemType: 'acc',
       subcat: 'hairpin',
       colors: [],
-      sizes: ['free'],
+      sizes: ['free(4개1세트)'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/160-t.jpg',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/160-1.jpg',
       detailImages: [
@@ -183059,7 +183059,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/160-5.jpg',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/160-6.jpg'
       ],
-      description: ['사이즈 · free']
+      description: ['사이즈 · free(4개1세트)']
     },
     {
       id: 'mamaspapa-161',
@@ -183107,7 +183107,7 @@ window.HYEONMARKET_DATA = {
       itemType: 'acc',
       subcat: 'hairpin',
       colors: [],
-      sizes: ['free'],
+      sizes: ['free(3개1세트)'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/162-t.jpg',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/162-1.jpg',
       detailImages: [
@@ -183115,7 +183115,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/162-2.jpg',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/162-3.jpg'
       ],
-      description: ['사이즈 · free']
+      description: ['사이즈 · free(3개1세트)']
     },
     {
       id: 'mamaspapa-163',
@@ -183129,7 +183129,7 @@ window.HYEONMARKET_DATA = {
       itemType: 'acc',
       subcat: 'hairband',
       colors: [],
-      sizes: ['free'],
+      sizes: ['free(2개1세트)'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/163-t.jpg',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/163-1.jpg',
       detailImages: [
@@ -183137,7 +183137,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/163-2.jpg',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/163-3.jpg'
       ],
-      description: ['사이즈 · free']
+      description: ['사이즈 · free(2개1세트)']
     },
     {
       id: 'mamaspapa-164',
@@ -183178,14 +183178,14 @@ window.HYEONMARKET_DATA = {
       itemType: 'acc',
       subcat: 'hairpin',
       colors: [],
-      sizes: ['free'],
+      sizes: ['free(5개1세트)'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/165-t.jpg',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/165-1.jpg',
       detailImages: [
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/165-1.jpg',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/165-2.jpg'
       ],
-      description: ['사이즈 · free']
+      description: ['사이즈 · free(5개1세트)']
     },
     {
       id: 'mamaspapa-166',
@@ -183286,7 +183286,7 @@ window.HYEONMARKET_DATA = {
       itemType: 'acc',
       subcat: 'hairpin',
       colors: [],
-      sizes: ['free'],
+      sizes: ['free(6개1세트)'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/169-t.jpg',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/169-1.jpg',
       detailImages: [
@@ -183297,7 +183297,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/169-5.jpg',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/169-6.jpg'
       ],
-      description: ['사이즈 · free']
+      description: ['사이즈 · free(6개1세트)']
     },
     {
       id: 'mamaspapa-170',
@@ -183311,7 +183311,7 @@ window.HYEONMARKET_DATA = {
       itemType: 'acc',
       subcat: 'hairpin',
       colors: [],
-      sizes: ['free'],
+      sizes: ['free(4개1세트)'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/170-t.jpg',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/170-1.jpg',
       detailImages: [
@@ -183319,7 +183319,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/170-2.jpg',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/170-3.jpg'
       ],
-      description: ['사이즈 · free']
+      description: ['사이즈 · free(4개1세트)']
     },
     {
       id: 'mamaspapa-171',
@@ -183373,7 +183373,7 @@ window.HYEONMARKET_DATA = {
       itemType: 'acc',
       subcat: 'hairpin',
       colors: [],
-      sizes: ['free'],
+      sizes: ['free(4개1세트)'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/172-t.jpg',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/172-1.jpg',
       detailImages: [
@@ -183381,7 +183381,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/172-2.jpg',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/172-3.jpg'
       ],
-      description: ['사이즈 · free']
+      description: ['사이즈 · free(4개1세트)']
     },
     {
       id: 'mamaspapa-173',
@@ -183451,14 +183451,14 @@ window.HYEONMARKET_DATA = {
       itemType: 'acc',
       subcat: 'hairpin',
       colors: [],
-      sizes: ['free'],
+      sizes: ['free(10개1세트)'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/175-t.jpg',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/175-1.jpg',
       detailImages: [
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/175-1.jpg',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/175-2.jpg'
       ],
-      description: ['사이즈 · free']
+      description: ['사이즈 · free(10개1세트)']
     },
     {
       id: 'mamaspapa-176',
@@ -183505,14 +183505,14 @@ window.HYEONMARKET_DATA = {
       itemType: 'acc',
       subcat: 'hairpin',
       colors: [],
-      sizes: ['free'],
+      sizes: ['free(24개1세트)'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/177-t.jpg',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/177-1.jpg',
       detailImages: [
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/177-1.jpg',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/mamaspapa/177-2.jpg'
       ],
-      description: ['사이즈 · free']
+      description: ['사이즈 · free(24개1세트)']
     },
     {
       id: 'mamaspapa-178',
