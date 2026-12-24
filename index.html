@@ -644,9 +644,37 @@
   .copy-box{width:100%;min-height:190px;border:1px solid var(--line);border-radius:14px;padding:13px;font-size:13px;line-height:1.7;font-family:inherit;color:var(--ink);background:var(--soft);resize:vertical;outline:none}
   .copy-lead{font-size:12.5px;color:var(--sub);margin:0 0 10px}
   .copy-body{padding:16px 16px 22px;overflow-y:auto}
+
+  /* 세일 상품 품절 안내 팝업 (첫 진입) */
+  .hyuni-notice-overlay{position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center;padding:20px;box-sizing:border-box}
+  .hyuni-notice-overlay[hidden]{display:none}
+  .hyuni-notice-card{width:100%;max-width:380px;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 18px 48px rgba(0,0,0,.45);font-family:'Gowun Dodum','Apple SD Gothic Neo','Malgun Gothic',sans-serif;color:#2f2620;animation:hyuniNoticeIn .22s ease-out}
+  @keyframes hyuniNoticeIn{from{transform:translateY(14px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+  .hyuni-notice-bar{background:#d92d20;color:#fff;font-weight:700;font-size:15px;text-align:center;padding:11px 12px;letter-spacing:-.01em}
+  .hyuni-notice-body{padding:20px 20px 18px;text-align:center}
+  .hyuni-notice-title{margin:2px 0 14px;font-size:23px;font-weight:700;line-height:1.3;color:#1f1813;letter-spacing:-.02em}
+  .hyuni-notice-alert{margin:0 0 14px;padding:16px 12px;border:2px solid #d92d20;border-radius:12px;background:#fef3f2;color:#b42318;font-weight:700;font-size:21px;line-height:1.35;letter-spacing:-.02em;word-break:keep-all}
+  .hyuni-notice-sub{margin:0 0 18px;font-size:14px;line-height:1.55;color:#5c4f44;word-break:keep-all}
+  .hyuni-notice-ok{display:block;width:100%;border:0;border-radius:12px;background:#2f2620;color:#fff;font-family:inherit;font-weight:700;font-size:17px;padding:15px 12px;cursor:pointer}
+  .hyuni-notice-ok:active{transform:translateY(1px)}
+  .hyuni-notice-hide{display:inline-block;margin-top:12px;padding:4px 8px;border:0;background:none;color:#958a7e;font-family:inherit;font-size:12.5px;text-decoration:underline;cursor:pointer}
 </style>
 </head>
 <body>
+<!-- 첫 진입 안내 팝업: 세일 상품 품절 안내 (오늘 하루 안 보기 = hyuni_sale_notice_hide_date) -->
+<div class="hyuni-notice-overlay" id="hyuni-sale-notice" hidden>
+  <div class="hyuni-notice-card" role="dialog" aria-modal="true" aria-labelledby="hyuni-notice-title">
+    <div class="hyuni-notice-bar">필독! 주문 전 꼭 읽어주세요</div>
+    <div class="hyuni-notice-body">
+      <div class="hyuni-notice-title" id="hyuni-notice-title">세일 상품 품절 속출 중</div>
+      <div class="hyuni-notice-alert">부분 품절 시<br />전체 취소 절대 불가</div>
+      <p class="hyuni-notice-sub">주문하셔도 품절될 수 있으니<br />신중하게 주문해 주세요.</p>
+      <button type="button" class="hyuni-notice-ok" id="hyuni-notice-ok">확인했습니다</button>
+      <button type="button" class="hyuni-notice-hide" id="hyuni-notice-hide">오늘 하루 안 보기</button>
+    </div>
+  </div>
+</div>
+
 
 <!-- 상단 -->
 <header class="topbar">
@@ -831,7 +859,7 @@
 })();
 </script>
 
-<script src="products.js?v=202612241448"></script>
+<script src="products.js?v=202612241518"></script>
 <script>
 (function () {
   'use strict';
@@ -946,7 +974,10 @@
     'lacamel': 1,       // 라카멜 (2026-12-23 시즌세일 30%)
     'normalplay': 1,    // 노멀플레이 (2026-12-23 시즌세일 30%)
     'haru': 1,          // 하루 (2026-12-23 시즌세일 20%)
-    'creambread': 1     // 크림빵 (2026-12-23 시즌세일 30%)
+    'creambread': 1,    // 크림빵 (2026-12-23 시즌세일 30%)
+    'whitesketchbook': 1, // 화이트스케치북 (2026-12-24 시즌세일)
+    'aruaru': 1,        // 아르아르 (2026-12-24 시즌세일 20%)
+    'middlename': 1     // 미들네임 (2026-12-24 시즌세일 20%)
   };
   /* 브랜드 상품 중 세일 상품이 하나라도 있는지 (한 번만 훑어서 기억해 둡니다) */
   var saleBrandIds = null;
@@ -976,7 +1007,7 @@
     '2026-12-21': ['bebeholic', 'bellabambina', 'nrk', 'koikoya', 'amber', 'nunubiel', 'littlehigh', 'hans', 'lovin', 'aosta', 'jejeunocity', 'bamba', 'jaeya', 'nubello', 'godis', 'ccomabee'],
     '2026-12-22': ['kalla', 'bebenine', 'pie', 'andbutter', 'bayvely', 'mamaspapa', 'merrygoround', 'yogurtmansion', 'ninivello', 'aosta', 'bonbonboutique', 'awor'],
     '2026-12-23': ['normalplay', 'haru', 'creambread', 'lacamel', 'ador', 'bunnypowder'],
-    '2026-12-24': ['aoeo']
+    '2026-12-24': ['middlename', 'whitesketchbook', 'aruaru', 'aoeo']
   };
   /* 배열이면 앞쪽일수록 작은 순번, 객체면 적힌 브랜드가 0 — 못 찾으면 맨 뒤 */
   function pinFirstRank(pin, id) {
@@ -2585,6 +2616,33 @@
   s.setAttribute('data-goatcounter', 'https://hyuni-market.goatcounter.com/count');
   s.src = 'https://gc.zgo.at/count.js';
   (document.body || document.head || document.documentElement).appendChild(s);
+})();
+</script>
+
+<script>
+(function () {
+  var KEY = 'hyuni_sale_notice_hide_date';
+  function todayKst() {
+    var now = new Date();
+    var k = new Date(now.getTime() + (now.getTimezoneOffset() + 540) * 60000);
+    var m = String(k.getMonth() + 1); if (m.length < 2) m = '0' + m;
+    var d = String(k.getDate()); if (d.length < 2) d = '0' + d;
+    return k.getFullYear() + '-' + m + '-' + d;
+  }
+  var el = document.getElementById('hyuni-sale-notice');
+  if (!el) return;
+  var hideToday = false;
+  try { hideToday = localStorage.getItem(KEY) === todayKst(); } catch (e) {}
+  if (!hideToday) el.hidden = false;
+  function close() { el.hidden = true; }
+  var ok = document.getElementById('hyuni-notice-ok');
+  var hide = document.getElementById('hyuni-notice-hide');
+  if (ok) ok.addEventListener('click', close);
+  if (hide) hide.addEventListener('click', function () {
+    try { localStorage.setItem(KEY, todayKst()); } catch (e) {}
+    close();
+  });
+  el.addEventListener('click', function (e) { if (e.target === el) close(); });
 })();
 </script>
 </body>
