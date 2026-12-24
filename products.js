@@ -7644,8 +7644,8 @@ window.HYEONMARKET_DATA = {
       categories: ['bebe'],
       itemType: 'acc',
       subcat: 'hat',
-      colors: ['크림', '베이지', '메란지'],
-      colorHex: { '크림': '#f2ede2', '베이지': '#d8c3a5', '메란지': '#9a9a9a' },
+      colors: ['메란지'],
+      colorHex: { '메란지': '#9a9a9a' },
       sizes: ['FREE'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/bebeholic/055-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/bebeholic/055-1.webp',
@@ -7661,7 +7661,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/bebeholic/055-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/bebeholic/055-10.webp'
       ],
-      description: ['색상 · 크림 / 베이지 / 메란지', '사이즈 · FREE']
+      description: ['색상 · 메란지', '사이즈 · FREE']
     },
     {
       id: 'ottobebe-001',
@@ -34774,6 +34774,7 @@ window.HYEONMARKET_DATA = {
       itId: '14C1792411593',
       releaseDate: '2026-10-19',
       price: 12000,
+      soldOut: true,
       categories: ['girl'],
       itemType: 'etc',
       colors: ['꽃'],
@@ -49219,8 +49220,8 @@ window.HYEONMARKET_DATA = {
       categories: ['bebe'],
       itemType: 'acc',
       subcat: 'hairband',
-      colors: ['아이보리', '올리브', '블루'],
-      colorHex: { '아이보리': '#f5efe3', '올리브': '#7d8455', '블루': '#7fb2d9' },
+      colors: ['올리브', '블루'],
+      colorHex: { '올리브': '#7d8455', '블루': '#7fb2d9' },
       sizes: ['베베FREE'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/bellubebe/036-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/bellubebe/036-1.webp',
@@ -49236,7 +49237,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/bellubebe/036-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/bellubebe/036-10.webp'
       ],
-      description: ['색상 · 아이보리 / 올리브 / 블루', '사이즈 · 베베FREE']
+      description: ['색상 · 올리브 / 블루', '사이즈 · 베베FREE']
     },
     {
       id: 'bellubebe-037',
@@ -49702,6 +49703,7 @@ window.HYEONMARKET_DATA = {
       itId: '46C1792677639',
       releaseDate: '2026-12-18',
       price: 10000,
+      soldOut: true,
       sale: true,
       categories: ['bebe'],
       itemType: 'acc',
@@ -65736,6 +65738,7 @@ window.HYEONMARKET_DATA = {
       itId: 'H413-6D029-2',
       releaseDate: '2026-12-21',
       price: 9300,
+      soldOut: true,
       sale: true,
       categories: ['bebe', 'unisex'],
       itemType: 'acc',
@@ -163494,8 +163497,8 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['unisex'],
       itemType: 'outer',
-      colors: ['아이보리', '레드'],
-      colorHex: { '아이보리': '#f5efe3', '레드': '#b23a48' },
+      colors: ['레드'],
+      colorHex: { '레드': '#b23a48' },
       sizes: ['S', 'M', 'L'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-6/main/catalog/aosta/070-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-6/main/catalog/aosta/070-1.webp',
@@ -163511,7 +163514,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-6/main/catalog/aosta/070-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-6/main/catalog/aosta/070-10.webp'
       ],
-      description: ['색상 · 아이보리 / 레드', '사이즈 · S / M / L']
+      description: ['색상 · 레드', '사이즈 · S / M / L']
     },
     {
       id: 'aosta-071',
@@ -173070,8 +173073,8 @@ window.HYEONMARKET_DATA = {
       categories: ['girl'],
       itemType: 'acc',
       subcat: 'hat',
-      colors: ['핑크', '아이'],
-      colorHex: { '핑크': '#e9a7b8', '아이': '#f3ece0' },
+      colors: ['핑크'],
+      colorHex: { '핑크': '#e9a7b8' },
       sizes: ['FREE'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/poisson/022-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/poisson/022-1.webp',
@@ -173087,7 +173090,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/poisson/022-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/poisson/022-10.webp'
       ],
-      description: ['색상 · 핑크 / 아이', '사이즈 · FREE']
+      description: ['색상 · 핑크', '사이즈 · FREE']
     },
     {
       id: 'poisson-023',
@@ -180172,8 +180175,8 @@ window.HYEONMARKET_DATA = {
       categories: ['unisex'],
       itemType: 'acc',
       subcat: 'hat',
-      colors: ['아이', '블루', '버건디', '브라운'],
-      colorHex: { '아이': '#f3ece0', '블루': '#7fb2d9', '버건디': '#7d2b3c', '브라운': '#7b5640' },
+      colors: ['아이', '블루', '브라운'],
+      colorHex: { '아이': '#f3ece0', '블루': '#7fb2d9', '브라운': '#7b5640' },
       sizes: ['free'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/038-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/038-1.webp',
@@ -180189,7 +180192,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/038-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-5/main/catalog/mamaspapa/038-10.webp'
       ],
-      description: ['색상 · 아이 / 블루 / 버건디 / 브라운', '사이즈 · free']
+      description: ['색상 · 아이 / 블루 / 브라운', '사이즈 · free']
     },
     {
       id: 'mamaspapa-039',
