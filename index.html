@@ -646,16 +646,16 @@
   .copy-body{padding:16px 16px 22px;overflow-y:auto}
 
   /* 세일 상품 품절 안내 팝업 (첫 진입) */
-  .hyuni-notice-overlay{position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center;padding:20px;box-sizing:border-box}
+  .hyuni-notice-overlay{position:fixed;inset:0;z-index:9999;background:rgba(74,55,38,.36);display:flex;align-items:center;justify-content:center;padding:20px;box-sizing:border-box}
   .hyuni-notice-overlay[hidden]{display:none}
-  .hyuni-notice-card{width:100%;max-width:380px;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 18px 48px rgba(0,0,0,.45);font-family:'Gowun Dodum','Apple SD Gothic Neo','Malgun Gothic',sans-serif;color:#2f2620;animation:hyuniNoticeIn .22s ease-out}
+  .hyuni-notice-card{width:100%;max-width:380px;background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 14px 36px rgba(74,55,38,.18);font-family:'Gowun Dodum','Apple SD Gothic Neo','Malgun Gothic',sans-serif;color:#2f2620;animation:hyuniNoticeIn .22s ease-out}
   @keyframes hyuniNoticeIn{from{transform:translateY(14px) scale(.97);opacity:0}to{transform:none;opacity:1}}
-  .hyuni-notice-bar{background:#d92d20;color:#fff;font-weight:700;font-size:15px;text-align:center;padding:11px 12px;letter-spacing:-.01em}
-  .hyuni-notice-body{padding:20px 20px 18px;text-align:center}
-  .hyuni-notice-title{margin:2px 0 14px;font-size:23px;font-weight:700;line-height:1.3;color:#1f1813;letter-spacing:-.02em}
-  .hyuni-notice-alert{margin:0 0 14px;padding:16px 12px;border:2px solid #d92d20;border-radius:12px;background:#fef3f2;color:#b42318;font-weight:700;font-size:21px;line-height:1.35;letter-spacing:-.02em;word-break:keep-all}
-  .hyuni-notice-sub{margin:0 0 18px;font-size:14px;line-height:1.55;color:#5c4f44;word-break:keep-all}
-  .hyuni-notice-ok{display:block;width:100%;border:0;border-radius:12px;background:#2f2620;color:#fff;font-family:inherit;font-weight:700;font-size:17px;padding:15px 12px;cursor:pointer}
+  .hyuni-notice-bar{background:#f3ece3;color:#4a3726;border-bottom:1px solid #e7ddd1;font-weight:700;font-size:14.5px;text-align:center;padding:12px 12px;letter-spacing:-.01em}
+  .hyuni-notice-body{padding:22px 20px 18px;text-align:center}
+  .hyuni-notice-title{margin:0 0 14px;font-size:20px;font-weight:700;line-height:1.3;color:#2f2620;letter-spacing:-.02em;word-break:keep-all}
+  .hyuni-notice-alert{margin:0 0 14px;padding:16px 14px;border:1.5px solid #dfd1c0;border-radius:14px;background:#faf6f1;color:#4a3726;font-weight:600;font-size:16.5px;line-height:1.5;letter-spacing:-.02em;word-break:keep-all}
+  .hyuni-notice-sub{margin:0 0 20px;font-size:14px;line-height:1.6;color:#6f6053;word-break:keep-all}
+  .hyuni-notice-ok{display:block;width:100%;border:0;border-radius:12px;background:#4a3726;color:#fff;font-family:inherit;font-weight:700;font-size:16px;padding:15px 12px;cursor:pointer}
   .hyuni-notice-ok:active{transform:translateY(1px)}
   .hyuni-notice-hide{display:inline-block;margin-top:12px;padding:4px 8px;border:0;background:none;color:#958a7e;font-family:inherit;font-size:12.5px;text-decoration:underline;cursor:pointer}
 </style>
@@ -664,12 +664,12 @@
 <!-- 첫 진입 안내 팝업: 세일 상품 품절 안내 (오늘 하루 안 보기 = hyuni_sale_notice_hide_date) -->
 <div class="hyuni-notice-overlay" id="hyuni-sale-notice" hidden>
   <div class="hyuni-notice-card" role="dialog" aria-modal="true" aria-labelledby="hyuni-notice-title">
-    <div class="hyuni-notice-bar">필독! 주문 전 꼭 읽어주세요</div>
+    <div class="hyuni-notice-bar">세일 상품 주문 안내</div>
     <div class="hyuni-notice-body">
-      <div class="hyuni-notice-title" id="hyuni-notice-title">세일 상품 품절 속출 중</div>
-      <div class="hyuni-notice-alert">부분 품절 시<br />전체 취소 절대 불가</div>
-      <p class="hyuni-notice-sub">주문하셔도 품절될 수 있으니<br />신중하게 주문해 주세요.</p>
-      <button type="button" class="hyuni-notice-ok" id="hyuni-notice-ok">확인했습니다</button>
+      <div class="hyuni-notice-title" id="hyuni-notice-title">주문 전 잠깐만 확인해 주세요</div>
+      <div class="hyuni-notice-alert">일부 상품이 품절되더라도<br />나머지 상품의 전체 취소는 어렵습니다.</div>
+      <p class="hyuni-notice-sub">세일 상품은 인기순으로 품절이 빨라요.<br />편하게 둘러보신 뒤 신중하게 주문해 주세요 :)</p>
+      <button type="button" class="hyuni-notice-ok" id="hyuni-notice-ok">확인했어요</button>
       <button type="button" class="hyuni-notice-hide" id="hyuni-notice-hide">오늘 하루 안 보기</button>
     </div>
   </div>
@@ -859,7 +859,7 @@
 })();
 </script>
 
-<script src="products.js?v=202612250813"></script>
+<script src="products.js?v=202612251030"></script>
 <script>
 (function () {
   'use strict';
