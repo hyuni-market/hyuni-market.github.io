@@ -178932,7 +178932,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/pokchips/075-11.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/pokchips/075-12.webp'
       ],
-      description: ['색상 · 여아', '사이즈 · S / M / L']
+      description: ['색상 · 여아', '사이즈 · S / M / L', '한복 사이즈 안내: S(6개월 전후) · M(12개월 전후) · L(18개월 전후) / 브랜드 일반 사이즈표(7~19호)와 다르니 참고해 주세요.']
     },
     {
       id: 'pokchips-076',
@@ -178962,7 +178962,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/pokchips/076-11.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/pokchips/076-12.webp'
       ],
-      description: ['색상 · 남아', '사이즈 · S / M / L']
+      description: ['색상 · 남아', '사이즈 · S / M / L', '한복 사이즈 안내: S(6개월 전후) · M(12개월 전후) · L(18개월 전후) / 브랜드 일반 사이즈표(7~19호)와 다르니 참고해 주세요.']
     },
     {
       id: 'pokchips-077',
@@ -179019,7 +179019,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/pokchips/078-11.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/pokchips/078-12.webp'
       ],
-      description: ['색상 · 여아', '사이즈 · S / M / L']
+      description: ['색상 · 여아', '사이즈 · S / M / L', '한복 사이즈 안내: S(6개월 전후) · M(12개월 전후) · L(18개월 전후) / 브랜드 일반 사이즈표(7~19호)와 다르니 참고해 주세요.']
     },
     {
       id: 'pokchips-079',
@@ -179049,7 +179049,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/pokchips/079-11.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/pokchips/079-12.webp'
       ],
-      description: ['색상 · 남아', '사이즈 · S / M / L']
+      description: ['색상 · 남아', '사이즈 · S / M / L', '한복 사이즈 안내: S(6개월 전후) · M(12개월 전후) · L(18개월 전후) / 브랜드 일반 사이즈표(7~19호)와 다르니 참고해 주세요.']
     },
     {
       id: 'pokchips-080',
@@ -243806,7 +243806,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/awesome/01-6.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/awesome/01-7.webp'
       ],
-      description: ['색상 · 네이비', '사이즈 · XS / S / M / L / XL']
+      description: ['색상 · 네이비', '사이즈 · XS / S / M / L / XL', '한복 사이즈 안내: XS(80) · S(90) · M(100) · L(110) · XL(120) 기준이에요. 브랜드 일반 사이즈표(5~17호)와 다르니 참고해 주세요.']
     },
     {
       id: 'awesome-044',
@@ -243836,7 +243836,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/awesome/02-11.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/awesome/02-12.webp'
       ],
-      description: ['색상 · 색동', '사이즈 · XS(1) / S(2) / M(3)']
+      description: ['색상 · 색동', '사이즈 · XS(1) / S(2) / M(3)', '한복 사이즈 안내: XS(1) 80 · S(2) 90 · M(3) 100 기준이에요. 브랜드 일반 사이즈표(5~17호)와 다르니 참고해 주세요.']
     },
     {
       id: 'awesome-045',
@@ -243866,7 +243866,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/awesome/03-11.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/awesome/03-12.webp'
       ],
-      description: ['색상 · 색동', '사이즈 · XS(1) / S(2) / M(3)']
+      description: ['색상 · 색동', '사이즈 · XS(1) / S(2) / M(3)', '한복 사이즈 안내: XS(1) 80 · S(2) 90 · M(3) 100 기준이에요. 브랜드 일반 사이즈표(5~17호)와 다르니 참고해 주세요.']
     },
     {
       id: 'awesome-046',
@@ -243927,7 +243927,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/awesome/05-11.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/awesome/05-12.webp'
       ],
-      description: ['색상 · 핑크', '사이즈 · XS / S / M / L / XL']
+      description: ['색상 · 핑크', '사이즈 · XS / S / M / L / XL', '한복 사이즈 안내: XS(80) · S(90) · M(100) · L(110) · XL(120) 기준이에요. 브랜드 일반 사이즈표(5~17호)와 다르니 참고해 주세요.']
     },
     {
       id: 'awesome-048',
@@ -243957,7 +243957,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/awesome/06-11.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/awesome/06-12.webp'
       ],
-      description: ['색상 · 여아', '사이즈 · S(XS~S) / M(M~L) / L(XL~2XL)']
+      description: ['색상 · 여아', '사이즈 · S(XS~S) / M(M~L) / L(XL~2XL)', '한복 사이즈 안내: S(XS~S) 80~90 · M(M~L) 100~110 · L(XL~2XL) 120~130 기준이에요. 브랜드 일반 사이즈표(5~17호)와 다르니 참고해 주세요.']
     },
     {
       id: 'awesome-049',
@@ -243986,7 +243986,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/awesome/07-10.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/awesome/07-11.webp'
       ],
-      description: ['색상 · 남아', '사이즈 · S(XS~S) / M(M~L) / L(XL~2XL)']
+      description: ['색상 · 남아', '사이즈 · S(XS~S) / M(M~L) / L(XL~2XL)', '한복 사이즈 안내: S(XS~S) 80~90 · M(M~L) 100~110 · L(XL~2XL) 120~130 기준이에요. 브랜드 일반 사이즈표(5~17호)와 다르니 참고해 주세요.']
     },
     {
       id: 'awesome-050',
@@ -244047,7 +244047,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/awesome/09-11.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/awesome/09-12.webp'
       ],
-      description: ['색상 · 민트', '사이즈 · XS / S / M / L / XL / 2XL']
+      description: ['색상 · 민트', '사이즈 · XS / S / M / L / XL / 2XL', '한복 사이즈 안내: XS(80) · S(90) · M(100) · L(110) · XL(120) · 2XL(130) 기준이에요. 브랜드 일반 사이즈표(5~17호)와 다르니 참고해 주세요.']
     },
     {
       id: 'awesome-052',
@@ -244077,7 +244077,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/awesome/10-11.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/awesome/10-12.webp'
       ],
-      description: ['색상 · 핑크', '사이즈 · XS / S / M']
+      description: ['색상 · 핑크', '사이즈 · XS / S / M', '한복 사이즈 안내: XS(80) · S(90) · M(100) 기준이에요. 브랜드 일반 사이즈표(5~17호)와 다르니 참고해 주세요.']
     },
     {
       id: 'awesome-053',
@@ -244107,7 +244107,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/awesome/11-11.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/awesome/11-12.webp'
       ],
-      description: ['색상 · 민트', '사이즈 · XS / S / M']
+      description: ['색상 · 민트', '사이즈 · XS / S / M', '한복 사이즈 안내: XS(80) · S(90) · M(100) 기준이에요. 브랜드 일반 사이즈표(5~17호)와 다르니 참고해 주세요.']
     },
     {
       id: 'awesome-054',
@@ -244137,7 +244137,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/awesome/12-11.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/awesome/12-12.webp'
       ],
-      description: ['색상 · 민트', '사이즈 · XS / S / M / L / XL']
+      description: ['색상 · 민트', '사이즈 · XS / S / M / L / XL', '한복 사이즈 안내: XS(80) · S(90) · M(100) · L(110) · XL(120) 기준이에요. 브랜드 일반 사이즈표(5~17호)와 다르니 참고해 주세요.']
     },
     {
       id: 'awesome-055',
@@ -244196,7 +244196,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/awesome/14-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/awesome/14-10.webp'
       ],
-      description: ['색상 · 핑크', '사이즈 · XS / S / M / L / XL / 2XL']
+      description: ['색상 · 핑크', '사이즈 · XS / S / M / L / XL / 2XL', '한복 사이즈 안내: XS(80) · S(90) · M(100) · L(110) · XL(120) · 2XL(130) 기준이에요. 브랜드 일반 사이즈표(5~17호)와 다르니 참고해 주세요.']
     },
     {
       id: 'mome-001',
