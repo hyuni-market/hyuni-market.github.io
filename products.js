@@ -2490,7 +2490,8 @@ window.HYEONMARKET_DATA = {
       colors: ['무지레드', '무지핫민트', '무지네이비', '무지퍼플', '멜란챠콜', '멜란오트밀', '멜란연민트'],
       colorHex: { '무지레드': '#b23a48', '무지핫민트': '#79b39a', '무지네이비': '#2b3a5b', '무지퍼플': '#9b7fbf', '멜란챠콜': '#6c6a66', '멜란오트밀': '#cfc3af' },
       sizes: ['XS', 'S', 'M', 'L', 'XL', 'JS', 'JM', 'JL', '엄마'],
-      sizeAdd: { 'XS': 2000, 'S': 2000, 'M': 2000, 'L': 2000, 'XL': 2000, 'JS': 7000, 'JM': 7000, 'JL': 7000, '엄마': 14000 },
+      colorAdd: { '멜란챠콜': 2000, '멜란오트밀': 2000, '멜란연민트': 2000 },
+      sizeAdd: { 'JS': 5000, 'JM': 5000, 'JL': 5000, '엄마': 12000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/koyu/006-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/koyu/006-1.webp',
       detailImages: [
@@ -2505,7 +2506,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/koyu/006-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/koyu/006-10.webp'
       ],
-      description: ['색상 · 무지레드 / 무지핫민트 / 무지네이비 / 무지퍼플 / 멜란챠콜 / 멜란오트밀 / 멜란연민트', '사이즈 · XS / S / M / L / XL / JS / JM / JL 외']
+      description: ['색상 · 무지레드 / 무지핫민트 / 무지네이비 / 무지퍼플 / 멜란챠콜 / 멜란오트밀 / 멜란연민트', '사이즈 · XS / S / M / L / XL / JS / JM / JL 외', '색상 추가금 · 멜란챠콜 +2,000원, 멜란오트밀 +2,000원, 멜란연민트 +2,000원']
     },
     {
       id: 'koyu-007',
@@ -11089,7 +11090,7 @@ window.HYEONMARKET_DATA = {
       itemType: 'bottom',
       colors: ['코튼', '매쉬'],
       sizes: ['S', 'M'],
-      sizeAdd: { 'S': 1000, 'M': 1000 },
+      colorAdd: { '매쉬': 1000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/ottobebe/154-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/ottobebe/154-1.webp',
       detailImages: [
@@ -11104,7 +11105,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/ottobebe/154-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/ottobebe/154-10.webp'
       ],
-      description: ['색상 · 코튼 / 매쉬', '사이즈 · S / M']
+      description: ['색상 · 코튼 / 매쉬', '사이즈 · S / M', '색상 추가금 · 매쉬 +1,000원']
     },
     {
       id: 'ottobebe-155',
@@ -11118,7 +11119,7 @@ window.HYEONMARKET_DATA = {
       itemType: 'etc',
       colors: ['코튼', '매쉬'],
       sizes: ['S', 'M'],
-      sizeAdd: { 'S': 1000, 'M': 1000 },
+      colorAdd: { '매쉬': 1000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/ottobebe/155-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/ottobebe/155-1.webp',
       detailImages: [
@@ -11133,7 +11134,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/ottobebe/155-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/ottobebe/155-10.webp'
       ],
-      description: ['색상 · 코튼 / 매쉬', '사이즈 · S / M']
+      description: ['색상 · 코튼 / 매쉬', '사이즈 · S / M', '색상 추가금 · 매쉬 +1,000원']
     },
     {
       id: 'ottobebe-156',
@@ -11147,7 +11148,7 @@ window.HYEONMARKET_DATA = {
       itemType: 'top',
       colors: ['코튼', '매쉬'],
       sizes: ['S', 'M'],
-      sizeAdd: { 'S': 1000, 'M': 1000 },
+      colorAdd: { '매쉬': 1000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/ottobebe/156-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/ottobebe/156-1.webp',
       detailImages: [
@@ -11162,7 +11163,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/ottobebe/156-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/ottobebe/156-10.webp'
       ],
-      description: ['색상 · 코튼 / 매쉬', '사이즈 · S / M']
+      description: ['색상 · 코튼 / 매쉬', '사이즈 · S / M', '색상 추가금 · 매쉬 +1,000원']
     },
     {
       id: 'ottobebe-157',
@@ -11176,7 +11177,7 @@ window.HYEONMARKET_DATA = {
       itemType: 'etc',
       colors: ['코튼', '매쉬'],
       sizes: ['S', 'M'],
-      sizeAdd: { 'S': 1000, 'M': 1000 },
+      colorAdd: { '매쉬': 1000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/ottobebe/157-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/ottobebe/157-1.webp',
       detailImages: [
@@ -11191,7 +11192,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/ottobebe/157-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/ottobebe/157-10.webp'
       ],
-      description: ['색상 · 코튼 / 매쉬', '사이즈 · S / M']
+      description: ['색상 · 코튼 / 매쉬', '사이즈 · S / M', '색상 추가금 · 매쉬 +1,000원']
     },
     {
       id: 'ottobebe-158',
@@ -11290,7 +11291,7 @@ window.HYEONMARKET_DATA = {
       subcat: 'sock',
       colors: ['패턴', '베이직'],
       sizes: ['뉴본'],
-      sizeAdd: { '뉴본': 2000 },
+      colorAdd: { '패턴': 2000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/ottobebe/161-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/ottobebe/161-1.webp',
       detailImages: [
@@ -11305,7 +11306,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/ottobebe/161-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/ottobebe/161-10.webp'
       ],
-      description: ['색상 · 패턴 / 베이직', '사이즈 · 뉴본']
+      description: ['색상 · 패턴 / 베이직', '사이즈 · 뉴본', '색상 추가금 · 패턴 +2,000원']
     },
     {
       id: 'ottobebe-162',
@@ -11410,7 +11411,7 @@ window.HYEONMARKET_DATA = {
       colors: ['베이지', '브라운', '네이비', '레드', '블랙', '네이비+레드', '베이지+네이비'],
       colorHex: { '베이지': '#d8c3a5', '브라운': '#7b5640', '네이비': '#2b3a5b', '레드': '#b23a48', '블랙': '#2f2b28' },
       sizes: ['2세~초등학생'],
-      sizeAdd: { '2세~초등학생': 1000 },
+      colorAdd: { '네이비+레드': 1000, '베이지+네이비': 1000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/ottobebe/165-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/ottobebe/165-1.webp',
       detailImages: [
@@ -11425,7 +11426,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/ottobebe/165-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/ottobebe/165-10.webp'
       ],
-      description: ['색상 · 베이지 / 브라운 / 네이비 / 레드 / 블랙 / 네이비+레드 / 베이지+네이비', '사이즈 · 2세~초등학생']
+      description: ['색상 · 베이지 / 브라운 / 네이비 / 레드 / 블랙 / 네이비+레드 / 베이지+네이비', '사이즈 · 2세~초등학생', '색상 추가금 · 네이비+레드 +1,000원, 베이지+네이비 +1,000원']
     },
     {
       id: 'ottobebe-166',
@@ -11497,9 +11498,9 @@ window.HYEONMARKET_DATA = {
       categories: ['bebe', 'unisex'],
       itemType: 'acc',
       subcat: 'sock',
-      colors: [],
+      colors: ['베이직세트', '채소세트', '컬러세트', '내추럴세트', '초코렛세트', '어텀세트'],
       sizes: ['XS', 'S', 'M'],
-      sizeAdd: { 'XS': 2500, 'S': 2500, 'M': 2500 },
+      colorAdd: { '채소세트': 4000, '컬러세트': 4000, '내추럴세트': 2500, '초코렛세트': 2500, '어텀세트': 2500 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/ottobebe/168-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/ottobebe/168-1.webp',
       detailImages: [
@@ -11514,7 +11515,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/ottobebe/168-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/ottobebe/168-10.webp'
       ],
-      description: ['사이즈 · XS / S / M']
+      description: ['색상 · 베이직세트 / 채소세트 / 컬러세트 / 내추럴세트 / 초코렛세트 / 어텀세트', '사이즈 · XS / S / M', '색상 추가금 · 채소세트 +4,000원, 컬러세트 +4,000원, 내추럴세트 +2,500원, 초코렛세트 +2,500원, 어텀세트 +2,500원']
     },
     {
       id: 'ottobebe-169',
@@ -45812,7 +45813,7 @@ window.HYEONMARKET_DATA = {
       itemType: 'outer',
       colors: ['퍼플꽃', '블루공룡'],
       sizes: ['XS', 'S', 'M', 'L', 'XL'],
-      sizeAdd: { 'XS': 4000, 'S': 4000, 'M': 4000, 'L': 4000, 'XL': 4000 },
+      colorAdd: { '블루공룡': 4000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/005-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/005-1.webp',
       detailImages: [
@@ -45827,7 +45828,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/005-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/005-10.webp'
       ],
-      description: ['색상 · 퍼플꽃 / 블루공룡', '사이즈 · XS / S / M / L / XL']
+      description: ['색상 · 퍼플꽃 / 블루공룡', '사이즈 · XS / S / M / L / XL', '색상 추가금 · 블루공룡 +4,000원']
     },
     {
       id: 'laraland-006',
@@ -144024,7 +144025,7 @@ window.HYEONMARKET_DATA = {
       colors: ['밤색', '아이보리'],
       colorHex: { '밤색': '#5b3a2b', '아이보리': '#f5efe3' },
       sizes: ['1호(XXS)', '2호(XS)', '3호(S)', '4호(M)', '5호(L)'],
-      sizeAdd: { '1호(XXS)': 4000, '2호(XS)': 4000, '3호(S)': 4000, '4호(M)': 4000, '5호(L)': 4000 },
+      colorAdd: { '아이보리': 4000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/eggtoast/001-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/eggtoast/001-1.webp',
       detailImages: [
@@ -144037,7 +144038,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/eggtoast/001-7.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/eggtoast/001-8.webp'
       ],
-      description: ['색상 · 밤색 / 아이보리', '사이즈 · 1호(XXS) / 2호(XS) / 3호(S) / 4호(M) / 5호(L)']
+      description: ['색상 · 밤색 / 아이보리', '사이즈 · 1호(XXS) / 2호(XS) / 3호(S) / 4호(M) / 5호(L)', '색상 추가금 · 아이보리 +4,000원']
     },
     {
       id: 'eggtoast-002',
@@ -144404,7 +144405,7 @@ window.HYEONMARKET_DATA = {
       colors: ['아이보리', '파랑', '차콜'],
       colorHex: { '아이보리': '#f5efe3', '차콜': '#40403f' },
       sizes: ['1호(XXS)', '2호(XS)', '3호(S)', '4호(M)', '5호(L)'],
-      sizeAdd: { '1호(XXS)': 2000, '2호(XS)': 2000, '3호(S)': 2000, '4호(M)': 2000, '5호(L)': 2000 },
+      colorAdd: { '차콜': 2000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/eggtoast/015-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/eggtoast/015-1.webp',
       detailImages: [
@@ -144417,7 +144418,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/eggtoast/015-7.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/eggtoast/015-8.webp'
       ],
-      description: ['색상 · 아이보리 / 파랑 / 차콜', '사이즈 · 1호(XXS) / 2호(XS) / 3호(S) / 4호(M) / 5호(L)']
+      description: ['색상 · 아이보리 / 파랑 / 차콜', '사이즈 · 1호(XXS) / 2호(XS) / 3호(S) / 4호(M) / 5호(L)', '색상 추가금 · 차콜 +2,000원']
     },
     {
       id: 'eggtoast-016',
@@ -144459,7 +144460,7 @@ window.HYEONMARKET_DATA = {
       colors: ['빨강', '곤색', 'ST'],
       colorHex: { '빨강': '#b23a48', '곤색': '#26324a' },
       sizes: ['1호(XXS)', '2호(XS)', '3호(S)', '4호(M)', '5호(L)'],
-      sizeAdd: { '1호(XXS)': 2000, '2호(XS)': 2000, '3호(S)': 2000, '4호(M)': 2000, '5호(L)': 2000 },
+      colorAdd: { 'ST': 2000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/eggtoast/017-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/eggtoast/017-1.webp',
       detailImages: [
@@ -144472,7 +144473,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/eggtoast/017-7.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/eggtoast/017-8.webp'
       ],
-      description: ['색상 · 빨강 / 곤색 / ST', '사이즈 · 1호(XXS) / 2호(XS) / 3호(S) / 4호(M) / 5호(L)']
+      description: ['색상 · 빨강 / 곤색 / ST', '사이즈 · 1호(XXS) / 2호(XS) / 3호(S) / 4호(M) / 5호(L)', '색상 추가금 · ST +2,000원']
     },
     {
       id: 'eggtoast-018',
@@ -144648,7 +144649,7 @@ window.HYEONMARKET_DATA = {
       colors: ['주황', '블루', 'ST'],
       colorHex: { '블루': '#7fb2d9' },
       sizes: ['1호(XXS)', '2호(XS)', '3호(S)', '4호(M)', '5호(L)'],
-      sizeAdd: { '1호(XXS)': 2000, '2호(XS)': 2000, '3호(S)': 2000, '4호(M)': 2000, '5호(L)': 2000 },
+      colorAdd: { 'ST': 2000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/eggtoast/024-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/eggtoast/024-1.webp',
       detailImages: [
@@ -144661,7 +144662,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/eggtoast/024-7.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/eggtoast/024-8.webp'
       ],
-      description: ['색상 · 주황 / 블루 / ST', '사이즈 · 1호(XXS) / 2호(XS) / 3호(S) / 4호(M) / 5호(L)']
+      description: ['색상 · 주황 / 블루 / ST', '사이즈 · 1호(XXS) / 2호(XS) / 3호(S) / 4호(M) / 5호(L)', '색상 추가금 · ST +2,000원']
     },
     {
       id: 'eggtoast-025',

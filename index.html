@@ -385,7 +385,9 @@
     transition:border-color .16s,background .16s;
   }
   .swatch .dot{width:13px;height:13px;border-radius:50%;border:1px solid rgba(90,64,40,.12)}
+  .swatch small{font-size:11px;font-weight:700;color:#77695b}
   .swatch[aria-pressed="true"]{border-color:var(--accent);background:#fdf6e5;font-weight:800;box-shadow:0 0 0 1px var(--accent) inset}
+  .swatch[aria-pressed="true"] small{color:var(--accent-deep)}
   .sizes{display:flex;flex-wrap:wrap;gap:8px}
   .size-btn{
     min-width:60px;border:1px solid var(--line);background:#fff;border-radius:15px;
@@ -859,7 +861,7 @@
 })();
 </script>
 
-<script src="products.js?v=202612261321"></script>
+<script src="products.js?v=202612271136"></script>
 <script>
 (function () {
   'use strict';
@@ -1064,13 +1066,18 @@
   /* 표·이미지가 없고 안내 문구만 있는 브랜드는 '사이즈 안내'로 부른다 */
   function sizeWord(b) { return (b && (b.sizeImage || b.sizeTable)) ? '사이즈표' : '사이즈 안내'; }
   function sizeChartLabel(p) { var b = brandOf(p); return '📏 ' + b.name + ' ' + sizeWord(b); }
-  /* 사이즈별 추가금이 있는 상품은 옵션 가격이 달라져요 */
-  function unitPrice(p, size) {
+  /* 사이즈·색상별 추가금이 있는 상품은 옵션 가격이 달라져요 */
+  function unitPrice(p, size, color) {
     var add = (p.sizeAdd && size && p.sizeAdd[size]) ? p.sizeAdd[size] : 0;
-    return p.price + add;
+    var cadd = (p.colorAdd && color && p.colorAdd[color]) ? p.colorAdd[color] : 0;
+    return p.price + add + cadd;
   }
   function sizeAddHtml(p, s) {
     var add = (p.sizeAdd && p.sizeAdd[s]) ? p.sizeAdd[s] : 0;
+    return add ? '<small>+' + Number(add).toLocaleString('ko-KR') + '</small>' : '';
+  }
+  function colorAddHtml(p, c) {
+    var add = (p.colorAdd && p.colorAdd[c]) ? p.colorAdd[c] : 0;
     return add ? '<small>+' + Number(add).toLocaleString('ko-KR') + '</small>' : '';
   }
   function optionLabel(color, size) {
@@ -1120,7 +1127,7 @@
   function subtotal() {
     return cart.reduce(function (sum, it) {
       var p = productById(it.productId);
-      return sum + (p ? unitPrice(p, it.size) * it.qty : 0);
+      return sum + (p ? unitPrice(p, it.size, it.color) * it.qty : 0);
     }, 0);
   }
   function shippingFee() {
@@ -1780,7 +1787,7 @@
   function picksTotal(p) {
     var st = detailState;
     if (!st) return 0;
-    return (st.picks || []).reduce(function (n, pk) { return n + unitPrice(p, pk.size) * pk.qty; }, 0);
+    return (st.picks || []).reduce(function (n, pk) { return n + unitPrice(p, pk.size, pk.color) * pk.qty; }, 0);
   }
 
   function renderDetail() {
@@ -1793,12 +1800,12 @@
     var picks = st.picks || [];
     var picksSum = picksTotal(p);
     var picking = (p.colors.length ? !!st.color : true) && (p.sizes.length ? !!st.size : true);
-    var totalNow = picksSum + (picking ? unitPrice(p, st.size) : 0);
+    var totalNow = picksSum + (picking ? unitPrice(p, st.size, st.color) : 0);
 
     var colors = p.colors.map(function (c) {
       var hex = (p.colorHex && p.colorHex[c]) || '#ddd';
       return '<button class="swatch" type="button" data-color="' + esc(c) + '" aria-pressed="' + (st.color === c) + '">' +
-        '<span class="dot" style="background:' + esc(hex) + '"></span>' + esc(c) + '</button>';
+        '<span class="dot" style="background:' + esc(hex) + '"></span>' + esc(c) + colorAddHtml(p, c) + '</button>';
     }).join('');
 
     var sizes = p.sizes.map(function (s) {
@@ -1848,7 +1855,7 @@
                 '<span class="qty">' + pk.qty + '</span>' +
                 '<button type="button" data-pick-qty="1" data-pick="' + i + '" aria-label="수량 늘리기">+</button>' +
               '</div>' +
-              '<span class="pick-price">' + won(unitPrice(p, pk.size) * pk.qty) + '</span>' +
+              '<span class="pick-price">' + won(unitPrice(p, pk.size, pk.color) * pk.qty) + '</span>' +
               '<button class="pick-del" type="button" data-pick-del="' + i + '" aria-label="옵션 삭제">×</button>' +
             '</div>';
           }).join('') +
@@ -2056,7 +2063,7 @@
                 '<span class="qty">' + it.qty + '</span>' +
                 '<button type="button" data-cart-qty="1" aria-label="수량 늘리기">+</button>' +
               '</div>' +
-              '<span class="cart-item-price">' + won(unitPrice(p, it.size) * it.qty) + '</span>' +
+              '<span class="cart-item-price">' + won(unitPrice(p, it.size, it.color) * it.qty) + '</span>' +
             '</div>' +
             '<button class="cart-item-del" type="button" data-cart-del="' + i + '">삭제</button>' +
           '</div>' +
@@ -2150,7 +2157,7 @@
     cart.forEach(function (it, i) {
       var p = productById(it.productId);
       lines.push((i + 1) + ') ' + p.brand + ' ' + p.name);
-      lines.push('   ' + optionLabel(it.color, it.size) + ' / ' + it.qty + '개 · ' + won(unitPrice(p, it.size) * it.qty));
+      lines.push('   ' + optionLabel(it.color, it.size) + ' / ' + it.qty + '개 · ' + won(unitPrice(p, it.size, it.color) * it.qty));
     });
     lines.push('');
     lines.push('상품 합계 ' + won(subtotal()));
