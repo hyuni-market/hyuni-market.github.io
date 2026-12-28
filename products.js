@@ -6701,8 +6701,8 @@ window.HYEONMARKET_DATA = {
       categories: ['bebe'],
       itemType: 'acc',
       subcat: 'hairband',
-      colors: ['크림', '베이지', '브라운', '네이비'],
-      colorHex: { '크림': '#f2ede2', '베이지': '#d8c3a5', '브라운': '#7b5640', '네이비': '#2b3a5b' },
+      colors: ['베이지', '네이비'],
+      colorHex: { '베이지': '#d8c3a5', '네이비': '#2b3a5b' },
       sizes: ['FREE'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/bebeholic/020-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/bebeholic/020-1.webp',
@@ -6718,7 +6718,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/bebeholic/020-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/bebeholic/020-10.webp'
       ],
-      description: ['색상 · 크림 / 베이지 / 브라운 / 네이비', '사이즈 · FREE']
+      description: ['색상 · 베이지 / 네이비', '사이즈 · FREE']
     },
     {
       id: 'bebeholic-021',
@@ -16373,8 +16373,8 @@ window.HYEONMARKET_DATA = {
       categories: ['unisex'],
       itemType: 'acc',
       subcat: 'scarf',
-      colors: ['오트베이지', '그레이', '카키'],
-      colorHex: { '오트베이지': '#d6cbb8', '그레이': '#9a9a9a', '카키': '#8a8a63' },
+      colors: ['카키'],
+      colorHex: { '카키': '#8a8a63' },
       sizes: ['Free'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/minirobe/055-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/minirobe/055-1.webp',
@@ -16392,7 +16392,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/minirobe/055-11.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-12/main/catalog/minirobe/055-12.webp'
       ],
-      description: ['색상 · 오트베이지 / 그레이 / 카키', '사이즈 · Free']
+      description: ['색상 · 카키', '사이즈 · Free']
     },
     {
       id: 'minirobe-056',
@@ -127737,6 +127737,7 @@ window.HYEONMARKET_DATA = {
       itId: '63C1793939309',
       releaseDate: '2026-12-28',
       price: 5600,
+      soldOut: true,
       sale: true,
       categories: ['bebe', 'unisex'],
       itemType: 'acc',
@@ -163325,8 +163326,8 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['unisex'],
       itemType: 'top',
-      colors: ['브라운', '블루', '핑크'],
-      colorHex: { '브라운': '#7b5640', '블루': '#7fb2d9', '핑크': '#e9a7b8' },
+      colors: ['브라운', '핑크'],
+      colorHex: { '브라운': '#7b5640', '핑크': '#e9a7b8' },
       sizes: ['Free'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-6/main/catalog/aosta/006-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-6/main/catalog/aosta/006-1.webp',
@@ -163342,7 +163343,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-6/main/catalog/aosta/006-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-6/main/catalog/aosta/006-10.webp'
       ],
-      description: ['색상 · 브라운 / 블루 / 핑크', '사이즈 · Free']
+      description: ['색상 · 브라운 / 핑크', '사이즈 · Free']
     },
     {
       id: 'aosta-007',
@@ -229136,8 +229137,8 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['unisex'],
       itemType: 'bottom',
-      colors: ['라벤더', '크림'],
-      colorHex: { '라벤더': '#b7a7cf', '크림': '#f2ede2' },
+      colors: ['라벤더'],
+      colorHex: { '라벤더': '#b7a7cf' },
       sizes: ['1번(XS~M)', '2번(L~JS)'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/bananaj/034-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/bananaj/034-1.webp',
@@ -229153,7 +229154,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/bananaj/034-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-11/main/catalog/bananaj/034-10.webp'
       ],
-      description: ['색상 · 라벤더 / 크림', '사이즈 · 1번(XS~M) / 2번(L~JS)']
+      description: ['색상 · 라벤더', '사이즈 · 1번(XS~M) / 2번(L~JS)']
     },
 
     {
