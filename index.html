@@ -861,7 +861,7 @@
 })();
 </script>
 
-<script src="products.js?v=202612272315"></script>
+<script src="products.js?v=202612280957"></script>
 <script>
 (function () {
   'use strict';
@@ -991,7 +991,10 @@
     'secondmoment': 1,   // 세컨드모먼트 (2026-12-27 시즌세일 30%)
     'koyu': 1,           // 고유 (2026-12-27 시즌세일 30%)
     'koyu-bebe': 1,      // 고유 베베 (2026-12-27 시즌세일 30%)
-    'oahu': 1            // 오아후 (2026-12-27 시즌세일 30%)
+    'oahu': 1,           // 오아후 (2026-12-27 시즌세일 30%)
+    'aoeo': 1,           // 아오에오 (2026-12-28 시즌세일 20%)
+    'scoop': 1,          // 스쿱 (2026-12-28 시즌세일 30%)
+    'titi': 1            // 티티 (2026-12-28 시즌세일 10~20%)
   };
   /* 브랜드 상품 중 세일 상품이 하나라도 있는지 (한 번만 훑어서 기억해 둡니다) */
   var saleBrandIds = null;
@@ -1024,7 +1027,8 @@
     '2026-12-24': ['middlename', 'whitesketchbook', 'aruaru', 'aoeo', 'bananaj'],
     '2026-12-25': ['pokchips', 'cldmaman', 'minirobe', 'digreen', 'atome', 'fromi', 'creambread'],
     '2026-12-26': ['dot', 'pokchips'],
-    '2026-12-27': ['oahu', 'secondmoment', 'koyu', 'koyu-bebe', 'milkbam']
+    '2026-12-27': ['oahu', 'secondmoment', 'koyu', 'koyu-bebe', 'milkbam'],
+    '2026-12-28': ['aoeo', 'scoop', 'titi']
   };
   /* 배열이면 앞쪽일수록 작은 순번, 객체면 적힌 브랜드가 0 — 못 찾으면 맨 뒤 */
   function pinFirstRank(pin, id) {
