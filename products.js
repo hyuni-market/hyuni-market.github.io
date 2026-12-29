@@ -13045,8 +13045,8 @@ window.HYEONMARKET_DATA = {
       price: 18400,
       categories: ['girl'],
       itemType: 'top',
-      colors: ['옐로우', '핑크'],
-      colorHex: { '옐로우': '#e8c95a', '핑크': '#e9a7b8' },
+      colors: ['핑크'],
+      colorHex: { '핑크': '#e9a7b8' },
       sizes: ['90', '100', '110', '120', '130', '140'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-3/main/catalog/flo/006-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-3/main/catalog/flo/006-1.webp',
@@ -13062,7 +13062,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-3/main/catalog/flo/006-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-3/main/catalog/flo/006-10.webp'
       ],
-      description: ['색상 · 옐로우 / 핑크', '사이즈 · 90 / 100 / 110 / 120 / 130 / 140']
+      description: ['색상 · 핑크', '사이즈 · 90 / 100 / 110 / 120 / 130 / 140']
     },
     {
       id: 'flo-007',
@@ -13872,8 +13872,7 @@ window.HYEONMARKET_DATA = {
       price: 20500,
       categories: ['girl'],
       itemType: 'outer',
-      colors: ['크림', '모카'],
-      colorHex: { '크림': '#f2ede2' },
+      colors: ['모카'],
       sizes: ['90', '100', '110', '120', '130', '140'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-3/main/catalog/flo/034-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-3/main/catalog/flo/034-1.webp',
@@ -13889,7 +13888,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-3/main/catalog/flo/034-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-3/main/catalog/flo/034-10.webp'
       ],
-      description: ['색상 · 크림 / 모카', '사이즈 · 90 / 100 / 110 / 120 / 130 / 140']
+      description: ['색상 · 모카', '사이즈 · 90 / 100 / 110 / 120 / 130 / 140']
     },
     {
       id: 'flo-035',
@@ -13902,8 +13901,8 @@ window.HYEONMARKET_DATA = {
       price: 13500,
       categories: ['girl'],
       itemType: 'top',
-      colors: ['크림', '핑크', '검정'],
-      colorHex: { '크림': '#f2ede2', '핑크': '#e9a7b8', '검정': '#2f2b28' },
+      colors: ['크림', '핑크'],
+      colorHex: { '크림': '#f2ede2', '핑크': '#e9a7b8' },
       sizes: ['90', '100', '110', '120', '130', '140'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-3/main/catalog/flo/035-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-3/main/catalog/flo/035-1.webp',
@@ -13919,7 +13918,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-3/main/catalog/flo/035-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-3/main/catalog/flo/035-10.webp'
       ],
-      description: ['색상 · 크림 / 핑크 / 검정', '사이즈 · 90 / 100 / 110 / 120 / 130 / 140']
+      description: ['색상 · 크림 / 핑크', '사이즈 · 90 / 100 / 110 / 120 / 130 / 140']
     },
     {
       id: 'flo-036',
@@ -14142,8 +14141,8 @@ window.HYEONMARKET_DATA = {
       price: 12800,
       categories: ['girl'],
       itemType: 'top',
-      colors: ['크림', '라임', '핑크'],
-      colorHex: { '크림': '#f2ede2', '핑크': '#e9a7b8' },
+      colors: ['라임', '핑크'],
+      colorHex: { '핑크': '#e9a7b8' },
       sizes: ['90', '100', '110', '120', '130', '140'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-3/main/catalog/flo/043-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-3/main/catalog/flo/043-1.webp',
@@ -14159,7 +14158,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-3/main/catalog/flo/043-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-3/main/catalog/flo/043-10.webp'
       ],
-      description: ['색상 · 크림 / 라임 / 핑크', '사이즈 · 90 / 100 / 110 / 120 / 130 / 140']
+      description: ['색상 · 라임 / 핑크', '사이즈 · 90 / 100 / 110 / 120 / 130 / 140']
     },
     {
       id: 'flo-044',
@@ -14260,6 +14259,7 @@ window.HYEONMARKET_DATA = {
       releaseDate: '2026-12-14',
       sale: true,
       price: 19800,
+      soldOut: true,
       categories: ['girl'],
       itemType: 'top',
       colors: ['크림', '핑크', '민트'],
@@ -14470,8 +14470,8 @@ window.HYEONMARKET_DATA = {
       price: 18400,
       categories: ['girl'],
       itemType: 'bottom',
-      colors: ['크림', '핑크', '라임', '블루'],
-      colorHex: { '크림': '#f2ede2', '핑크': '#e9a7b8', '블루': '#7fb2d9' },
+      colors: ['크림', '라임', '블루'],
+      colorHex: { '크림': '#f2ede2', '블루': '#7fb2d9' },
       sizes: ['90', '100', '110', '120', '130', '140'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-3/main/catalog/flo/054-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-3/main/catalog/flo/054-1.webp',
@@ -14487,7 +14487,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-3/main/catalog/flo/054-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-3/main/catalog/flo/054-10.webp'
       ],
-      description: ['색상 · 크림 / 핑크 / 라임 / 블루', '사이즈 · 90 / 100 / 110 / 120 / 130 / 140']
+      description: ['색상 · 크림 / 라임 / 블루', '사이즈 · 90 / 100 / 110 / 120 / 130 / 140']
     },
     {
       id: 'flo-055',
@@ -14707,8 +14707,8 @@ window.HYEONMARKET_DATA = {
       price: 12800,
       categories: ['girl'],
       itemType: 'top',
-      colors: ['크림', '핑크', '블루'],
-      colorHex: { '크림': '#f2ede2', '핑크': '#e9a7b8', '블루': '#7fb2d9' },
+      colors: ['핑크'],
+      colorHex: { '핑크': '#e9a7b8' },
       sizes: ['90', '100', '110', '120', '130', '140'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-3/main/catalog/flo/062-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-3/main/catalog/flo/062-1.webp',
@@ -14724,7 +14724,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-3/main/catalog/flo/062-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-3/main/catalog/flo/062-10.webp'
       ],
-      description: ['색상 · 크림 / 핑크 / 블루', '사이즈 · 90 / 100 / 110 / 120 / 130 / 140']
+      description: ['색상 · 핑크', '사이즈 · 90 / 100 / 110 / 120 / 130 / 140']
     },
     {
       id: 'flo-063',
@@ -14737,8 +14737,8 @@ window.HYEONMARKET_DATA = {
       price: 19800,
       categories: ['girl'],
       itemType: 'bottom',
-      colors: ['베이지', '핑크', '퍼플'],
-      colorHex: { '베이지': '#d8c3a5', '핑크': '#e9a7b8', '퍼플': '#9b7fbf' },
+      colors: ['베이지', '퍼플'],
+      colorHex: { '베이지': '#d8c3a5', '퍼플': '#9b7fbf' },
       sizes: ['90', '100', '110', '120', '130', '140'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-3/main/catalog/flo/063-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-3/main/catalog/flo/063-1.webp',
@@ -14754,7 +14754,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-3/main/catalog/flo/063-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-3/main/catalog/flo/063-10.webp'
       ],
-      description: ['색상 · 베이지 / 핑크 / 퍼플', '사이즈 · 90 / 100 / 110 / 120 / 130 / 140']
+      description: ['색상 · 베이지 / 퍼플', '사이즈 · 90 / 100 / 110 / 120 / 130 / 140']
     },
     {
       id: 'minirobe-001',
@@ -41718,8 +41718,8 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['girl'],
       itemType: 'top',
-      colors: ['크림', '블랙'],
-      colorHex: { '크림': '#f2ede2', '블랙': '#2f2b28' },
+      colors: ['블랙'],
+      colorHex: { '블랙': '#2f2b28' },
       sizes: ['S', 'M', 'L', 'XL', '2XL'],
       sizeAdd: { '2XL': 2000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/sera/001-t.webp',
@@ -41736,7 +41736,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/sera/001-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/sera/001-10.webp'
       ],
-      description: ['색상 · 크림 / 블랙', '사이즈 · S / M / L / XL / 2XL']
+      description: ['색상 · 블랙', '사이즈 · S / M / L / XL / 2XL']
     },
     {
       id: 'sera-002',
@@ -41810,8 +41810,8 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['girl'],
       itemType: 'top',
-      colors: ['크림', '핑크'],
-      colorHex: { '크림': '#f2ede2', '핑크': '#e9a7b8' },
+      colors: ['핑크'],
+      colorHex: { '핑크': '#e9a7b8' },
       sizes: ['S', 'M', 'L', 'XL', '2XL'],
       sizeAdd: { '2XL': 2000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/sera/004-t.webp',
@@ -41828,7 +41828,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/sera/004-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/sera/004-10.webp'
       ],
-      description: ['색상 · 크림 / 핑크', '사이즈 · S / M / L / XL / 2XL']
+      description: ['색상 · 핑크', '사이즈 · S / M / L / XL / 2XL']
     },
     {
       id: 'sera-005',
@@ -41933,8 +41933,8 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['girl'],
       itemType: 'bottom',
-      colors: ['크림', '블랙'],
-      colorHex: { '크림': '#f2ede2', '블랙': '#2f2b28' },
+      colors: ['크림'],
+      colorHex: { '크림': '#f2ede2' },
       sizes: ['S', 'M', 'L', 'XL', '2XL'],
       sizeAdd: { '2XL': 2000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/sera/008-t.webp',
@@ -41951,7 +41951,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/sera/008-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/sera/008-10.webp'
       ],
-      description: ['색상 · 크림 / 블랙', '사이즈 · S / M / L / XL / 2XL']
+      description: ['색상 · 크림', '사이즈 · S / M / L / XL / 2XL']
     },
     {
       id: 'sera-009',
@@ -41961,6 +41961,7 @@ window.HYEONMARKET_DATA = {
       itId: '10C1793482916',
       releaseDate: '2026-12-17',
       price: 14000,
+      soldOut: true,
       sale: true,
       categories: ['girl'],
       itemType: 'bottom',
@@ -41995,8 +41996,8 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['girl'],
       itemType: 'top',
-      colors: ['크림', '레드', '핑크'],
-      colorHex: { '크림': '#f2ede2', '레드': '#b23a48', '핑크': '#e9a7b8' },
+      colors: ['크림', '핑크'],
+      colorHex: { '크림': '#f2ede2', '핑크': '#e9a7b8' },
       sizes: ['S', 'M', 'L', 'XL', '2XL'],
       sizeAdd: { '2XL': 2000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/sera/010-t.webp',
@@ -42013,7 +42014,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/sera/010-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/sera/010-10.webp'
       ],
-      description: ['색상 · 크림 / 레드 / 핑크', '사이즈 · S / M / L / XL / 2XL']
+      description: ['색상 · 크림 / 핑크', '사이즈 · S / M / L / XL / 2XL']
     },
     {
       id: 'sera-011',
@@ -42510,8 +42511,8 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['girl'],
       itemType: 'bottom',
-      colors: ['레드', '핑크'],
-      colorHex: { '레드': '#b23a48', '핑크': '#e9a7b8' },
+      colors: ['레드'],
+      colorHex: { '레드': '#b23a48' },
       sizes: ['S', 'M', 'L', 'XL', '2XL'],
       sizeAdd: { '2XL': 2000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/sera/027-t.webp',
@@ -42528,7 +42529,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/sera/027-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/sera/027-10.webp'
       ],
-      description: ['색상 · 레드 / 핑크', '사이즈 · S / M / L / XL / 2XL']
+      description: ['색상 · 레드', '사이즈 · S / M / L / XL / 2XL']
     },
     {
       id: 'sera-028',
@@ -42573,8 +42574,8 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['girl'],
       itemType: 'bottom',
-      colors: ['레드', '핑크'],
-      colorHex: { '레드': '#b23a48', '핑크': '#e9a7b8' },
+      colors: ['핑크'],
+      colorHex: { '핑크': '#e9a7b8' },
       sizes: ['S', 'M', 'L', 'XL', '2XL'],
       sizeAdd: { '2XL': 2000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/sera/029-t.webp',
@@ -42591,7 +42592,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/sera/029-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/sera/029-10.webp'
       ],
-      description: ['색상 · 레드 / 핑크', '사이즈 · S / M / L / XL / 2XL']
+      description: ['색상 · 핑크', '사이즈 · S / M / L / XL / 2XL']
     },
     {
       id: 'sera-030',
@@ -42695,8 +42696,7 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['girl'],
       itemType: 'bottom',
-      colors: ['레드', '연노랑'],
-      colorHex: { '레드': '#b23a48' },
+      colors: ['연노랑'],
       sizes: ['S', 'M', 'L', 'XL', '2XL'],
       sizeAdd: { '2XL': 2000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/sera/033-t.webp',
@@ -42713,7 +42713,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/sera/033-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/sera/033-10.webp'
       ],
-      description: ['색상 · 레드 / 연노랑', '사이즈 · S / M / L / XL / 2XL']
+      description: ['색상 · 연노랑', '사이즈 · S / M / L / XL / 2XL']
     },
     {
       id: 'sera-034',
@@ -42726,8 +42726,7 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['girl'],
       itemType: 'top',
-      colors: ['아이보리', '연노랑'],
-      colorHex: { '아이보리': '#f5efe3' },
+      colors: ['연노랑'],
       sizes: ['S', 'M', 'L', 'XL', '2XL'],
       sizeAdd: { '2XL': 2000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/sera/034-t.webp',
@@ -42744,7 +42743,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/sera/034-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/sera/034-10.webp'
       ],
-      description: ['색상 · 아이보리 / 연노랑', '사이즈 · S / M / L / XL / 2XL']
+      description: ['색상 · 연노랑', '사이즈 · S / M / L / XL / 2XL']
     },
     {
       id: 'sera-035',
@@ -42754,6 +42753,7 @@ window.HYEONMARKET_DATA = {
       itId: '36C1793482916',
       releaseDate: '2026-12-17',
       price: 15000,
+      soldOut: true,
       sale: true,
       categories: ['girl'],
       itemType: 'bottom',
@@ -42788,7 +42788,7 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['girl'],
       itemType: 'top',
-      colors: ['연노랑', '레드'],
+      colors: ['레드'],
       colorHex: { '레드': '#b23a48' },
       sizes: ['S', 'M', 'L', 'XL', '2XL'],
       sizeAdd: { '2XL': 2000 },
@@ -42806,7 +42806,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/sera/036-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/sera/036-10.webp'
       ],
-      description: ['색상 · 연노랑 / 레드', '사이즈 · S / M / L / XL / 2XL']
+      description: ['색상 · 레드', '사이즈 · S / M / L / XL / 2XL']
     },
     {
       id: 'sera-037',
@@ -42816,6 +42816,7 @@ window.HYEONMARKET_DATA = {
       itId: '38C1793482916',
       releaseDate: '2026-12-17',
       price: 13000,
+      soldOut: true,
       sale: true,
       categories: ['girl'],
       itemType: 'bottom',
@@ -42939,8 +42940,8 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['girl'],
       itemType: 'top',
-      colors: ['브라운', '크림', '블랙'],
-      colorHex: { '브라운': '#7b5640', '크림': '#f2ede2', '블랙': '#2f2b28' },
+      colors: ['브라운', '블랙'],
+      colorHex: { '브라운': '#7b5640', '블랙': '#2f2b28' },
       sizes: ['S', 'M', 'L', 'XL', '2XL'],
       sizeAdd: { '2XL': 2000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/sera/041-t.webp',
@@ -42957,7 +42958,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/sera/041-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/sera/041-10.webp'
       ],
-      description: ['색상 · 브라운 / 크림 / 블랙', '사이즈 · S / M / L / XL / 2XL']
+      description: ['색상 · 브라운 / 블랙', '사이즈 · S / M / L / XL / 2XL']
     },
     {
       id: 'sera-042',
@@ -68590,8 +68591,8 @@ window.HYEONMARKET_DATA = {
       categories: ['unisex'],
       itemType: 'acc',
       subcat: 'scarf',
-      colors: ['레드', '그레이'],
-      colorHex: { '레드': '#b23a48', '그레이': '#9a9a9a' },
+      colors: ['그레이'],
+      colorHex: { '그레이': '#9a9a9a' },
       sizes: ['FREE'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/yogurtmansion/012-t.jpg',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/yogurtmansion/012-1.jpg',
@@ -68614,7 +68615,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/yogurtmansion/012-16.jpg',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/yogurtmansion/012-17.jpg'
       ],
-      description: ['색상 · 레드 / 그레이', '사이즈 · FREE']
+      description: ['색상 · 그레이', '사이즈 · FREE']
     },
     {
       id: 'yogurtmansion-013',
@@ -69231,8 +69232,8 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['bebe', 'unisex'],
       itemType: 'etc',
-      colors: ['블루', '레드'],
-      colorHex: { '블루': '#7fb2d9', '레드': '#b23a48' },
+      colors: ['블루'],
+      colorHex: { '블루': '#7fb2d9' },
       sizes: ['FREE'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/yogurtmansion/029-t.jpg',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/yogurtmansion/029-1.jpg',
@@ -69257,7 +69258,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/yogurtmansion/029-18.jpg',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-14/main/catalog/yogurtmansion/029-19.jpg'
       ],
-      description: ['색상 · 블루 / 레드', '사이즈 · FREE']
+      description: ['색상 · 블루', '사이즈 · FREE']
     },
     {
       id: 'yogurtmansion-030',
@@ -72614,6 +72615,7 @@ window.HYEONMARKET_DATA = {
       itId: 'IMID-6D001-4',
       releaseDate: '2026-12-24',
       price: 12600,
+      soldOut: true,
       sale: true,
       categories: ['bebe', 'unisex'],
       itemType: 'acc',
@@ -105744,6 +105746,7 @@ window.HYEONMARKET_DATA = {
       releaseDate: '2026-12-14',
       sale: true,
       price: 36600,
+      soldOut: true,
       categories: ['girl'],
       itemType: 'outer',
       colors: ['크림', '핑크'],
@@ -106327,8 +106330,8 @@ window.HYEONMARKET_DATA = {
       price: 20500,
       categories: ['girl'],
       itemType: 'bottom',
-      colors: ['핑크', '민트'],
-      colorHex: { '핑크': '#e9a7b8', '민트': '#8aa87e' },
+      colors: ['핑크'],
+      colorHex: { '핑크': '#e9a7b8' },
       sizes: ['S', 'M', 'L', 'XL'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/oren/057-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/oren/057-1.webp',
@@ -106342,7 +106345,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/oren/057-7.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/oren/057-8.webp'
       ],
-      description: ['색상 · 핑크 / 민트', '사이즈 · S / M / L / XL']
+      description: ['색상 · 핑크', '사이즈 · S / M / L / XL']
     },
     {
       id: 'oren-058',
@@ -106411,7 +106414,7 @@ window.HYEONMARKET_DATA = {
       price: 32400,
       categories: ['girl'],
       itemType: 'dress',
-      colors: ['브릭카라+크림꽃', '베이지카라+브릭꽃'],
+      colors: ['베이지카라+브릭꽃'],
       sizes: ['S', 'M', 'L', 'XL'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/oren/060-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/oren/060-1.webp',
@@ -106425,7 +106428,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/oren/060-7.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/oren/060-8.webp'
       ],
-      description: ['색상 · 브릭카라+크림꽃 / 베이지카라+브릭꽃', '사이즈 · S / M / L / XL']
+      description: ['색상 · 베이지카라+브릭꽃', '사이즈 · S / M / L / XL']
     },
     {
       id: 'oren-061',
@@ -106542,6 +106545,7 @@ window.HYEONMARKET_DATA = {
       releaseDate: '2026-12-14',
       sale: true,
       price: 18400,
+      soldOut: true,
       categories: ['girl'],
       itemType: 'top',
       colors: ['핑크', '연두', '브라운'],
@@ -106707,6 +106711,7 @@ window.HYEONMARKET_DATA = {
       releaseDate: '2026-12-14',
       sale: true,
       price: 23300,
+      soldOut: true,
       categories: ['girl'],
       itemType: 'set',
       colors: ['크림', '핑크'],
@@ -106790,6 +106795,7 @@ window.HYEONMARKET_DATA = {
       releaseDate: '2026-12-14',
       sale: true,
       price: 32400,
+      soldOut: true,
       categories: ['girl'],
       itemType: 'dress',
       colors: ['와인카라', '그린카라'],
@@ -107068,8 +107074,8 @@ window.HYEONMARKET_DATA = {
       price: 21900,
       categories: ['girl'],
       itemType: 'outer',
-      colors: ['크림', '라벤더'],
-      colorHex: { '크림': '#f2ede2', '라벤더': '#b7a7cf' },
+      colors: ['라벤더'],
+      colorHex: { '라벤더': '#b7a7cf' },
       sizes: ['S', 'M', 'L', 'XL'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/oren/084-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/oren/084-1.webp',
@@ -107083,7 +107089,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/oren/084-7.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/oren/084-8.webp'
       ],
-      description: ['색상 · 크림 / 라벤더', '사이즈 · S / M / L / XL']
+      description: ['색상 · 라벤더', '사이즈 · S / M / L / XL']
     },
     {
       id: 'oren-085',
@@ -123841,8 +123847,8 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['unisex'],
       itemType: 'top',
-      colors: ['머스타드', '메란지', '브라운', '블랙', '블루', '아이보리'],
-      colorHex: { '머스타드': '#d5a93f', '메란지': '#9a9a9a', '브라운': '#7b5640', '블랙': '#2f2b28', '블루': '#7fb2d9', '아이보리': '#f5efe3' },
+      colors: ['머스타드', '메란지', '브라운', '블랙', '블루'],
+      colorHex: { '머스타드': '#d5a93f', '메란지': '#9a9a9a', '브라운': '#7b5640', '블랙': '#2f2b28', '블루': '#7fb2d9' },
       sizes: ['FREE'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-7/main/catalog/aoeo/067-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-7/main/catalog/aoeo/067-1.webp',
@@ -123855,7 +123861,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-7/main/catalog/aoeo/067-6.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-7/main/catalog/aoeo/067-7.webp'
       ],
-      description: ['색상 · 머스타드 / 메란지 / 브라운 / 블랙 / 블루 / 아이보리', '사이즈 · FREE']
+      description: ['색상 · 머스타드 / 메란지 / 브라운 / 블랙 / 블루', '사이즈 · FREE']
     },
     {
       id: 'aoeo-068',
@@ -137798,8 +137804,8 @@ window.HYEONMARKET_DATA = {
       price: 21200,
       categories: ['unisex'],
       itemType: 'bottom',
-      colors: ['핑크', '블루', '옐로우'],
-      colorHex: { '핑크': '#e9a7b8', '블루': '#7fb2d9', '옐로우': '#e8c95a' },
+      colors: ['핑크', '옐로우'],
+      colorHex: { '핑크': '#e9a7b8', '옐로우': '#e8c95a' },
       sizes: ['FREE'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/bailey/024-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/bailey/024-1.webp',
@@ -137813,7 +137819,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/bailey/024-7.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/bailey/024-8.webp'
       ],
-      description: ['색상 · 핑크 / 블루 / 옐로우', '사이즈 · FREE']
+      description: ['색상 · 핑크 / 옐로우', '사이즈 · FREE']
     },
     {
       id: 'bailey-025',
@@ -151055,8 +151061,8 @@ window.HYEONMARKET_DATA = {
       price: 17400,
       categories: ['unisex'],
       itemType: 'top',
-      colors: ['노랑', '크림'],
-      colorHex: { '노랑': '#e8c95a', '크림': '#f2ede2' },
+      colors: ['크림'],
+      colorHex: { '크림': '#f2ede2' },
       sizes: ['XXS', 'XS', 'S', 'M', 'L'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/koenko/001-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/koenko/001-1.webp',
@@ -151070,7 +151076,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/koenko/001-7.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/koenko/001-8.webp'
       ],
-      description: ['색상 · 노랑 / 크림', '사이즈 · XXS / XS / S / M / L']
+      description: ['색상 · 크림', '사이즈 · XXS / XS / S / M / L']
     },
     {
       id: 'koenko-002',
@@ -151081,6 +151087,7 @@ window.HYEONMARKET_DATA = {
       releaseDate: '2026-12-15',
       sale: true,
       price: 14700,
+      soldOut: true,
       categories: ['unisex'],
       itemType: 'bottom',
       colors: ['핑크하트', '소라', '연두', '크림'],
@@ -151167,6 +151174,7 @@ window.HYEONMARKET_DATA = {
       releaseDate: '2026-12-15',
       sale: true,
       price: 14700,
+      soldOut: true,
       categories: ['unisex'],
       itemType: 'bottom',
       colors: ['소라', '노랑', '핑크꽃'],
@@ -151224,6 +151232,7 @@ window.HYEONMARKET_DATA = {
       releaseDate: '2026-12-15',
       sale: true,
       price: 21000,
+      soldOut: true,
       categories: ['unisex'],
       itemType: 'outer',
       colors: ['연두', '베이지', '멜란지'],
@@ -151254,8 +151263,8 @@ window.HYEONMARKET_DATA = {
       price: 12900,
       categories: ['unisex'],
       itemType: 'bottom',
-      colors: ['베이지', '코코아', '핑크', '멜란지'],
-      colorHex: { '베이지': '#d8c3a5', '핑크': '#e9a7b8', '멜란지': '#9a9a9a' },
+      colors: ['멜란지'],
+      colorHex: { '멜란지': '#9a9a9a' },
       sizes: ['XXS', 'XS'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/koenko/008-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/koenko/008-1.webp',
@@ -151269,7 +151278,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/koenko/008-7.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/koenko/008-8.webp'
       ],
-      description: ['색상 · 베이지 / 코코아 / 핑크 / 멜란지', '사이즈 · XXS / XS']
+      description: ['색상 · 멜란지', '사이즈 · XXS / XS']
     },
     {
       id: 'koenko-009',
@@ -151280,6 +151289,7 @@ window.HYEONMARKET_DATA = {
       releaseDate: '2026-12-16',
       sale: true,
       price: 17400,
+      soldOut: true,
       categories: ['unisex'],
       itemType: 'outer',
       colors: ['오렌지', '브라운', '블루', '자주'],
@@ -151308,6 +151318,7 @@ window.HYEONMARKET_DATA = {
       releaseDate: '2026-12-16',
       sale: true,
       price: 15600,
+      soldOut: true,
       categories: ['unisex'],
       itemType: 'outer',
       colors: ['멜란지'],
@@ -151336,6 +151347,7 @@ window.HYEONMARKET_DATA = {
       releaseDate: '2026-12-16',
       sale: true,
       price: 13800,
+      soldOut: true,
       categories: ['unisex'],
       itemType: 'bottom',
       colors: ['머스타드', '퍼플', '소라', '네이비'],
@@ -151362,6 +151374,7 @@ window.HYEONMARKET_DATA = {
       releaseDate: '2026-12-16',
       sale: true,
       price: 13800,
+      soldOut: true,
       categories: ['unisex'],
       itemType: 'outer',
       colors: ['베이지', '핑크', '소라', '멜란지'],
@@ -151390,6 +151403,7 @@ window.HYEONMARKET_DATA = {
       releaseDate: '2026-12-16',
       sale: true,
       price: 22800,
+      soldOut: true,
       categories: ['unisex'],
       itemType: 'outer',
       colors: ['크림', '노랑', '핑크'],
@@ -151418,6 +151432,7 @@ window.HYEONMARKET_DATA = {
       releaseDate: '2026-12-16',
       sale: true,
       price: 23700,
+      soldOut: true,
       categories: ['unisex'],
       itemType: 'outer',
       colors: ['멜란지', '브라운'],
@@ -151448,8 +151463,8 @@ window.HYEONMARKET_DATA = {
       price: 13800,
       categories: ['unisex'],
       itemType: 'bottom',
-      colors: ['브라운', '카키', '머스타드', '핑크'],
-      colorHex: { '브라운': '#7b5640', '카키': '#8a8a63', '머스타드': '#d5a93f', '핑크': '#e9a7b8' },
+      colors: ['브라운'],
+      colorHex: { '브라운': '#7b5640' },
       sizes: ['XXS', 'XS'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/koenko/015-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/koenko/015-1.webp',
@@ -151463,7 +151478,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/koenko/015-7.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/koenko/015-8.webp'
       ],
-      description: ['색상 · 브라운 / 카키 / 머스타드 / 핑크', '사이즈 · XXS / XS']
+      description: ['색상 · 브라운', '사이즈 · XXS / XS']
     },
     {
       id: 'creambread-001',
@@ -191768,15 +191783,15 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['unisex'],
       itemType: 'bottom',
-      colors: ['아이', '브라운'],
-      colorHex: { '아이': '#f4f1e8', '브라운': '#8b6a4f' },
+      colors: ['아이'],
+      colorHex: { '아이': '#f4f1e8' },
       sizes: ['1', '2', '3', '4', '5'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/aruaru/1246152-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/aruaru/1246152-1.webp',
       detailImages: [
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-4/main/catalog/aruaru/1246152-1.webp'
       ],
-      description: ['색상 · 아이 / 브라운', '사이즈 · 1 / 2 / 3 / 4 / 5']
+      description: ['색상 · 아이', '사이즈 · 1 / 2 / 3 / 4 / 5']
     },
     {
       id: 'aruaru-029',
@@ -196022,6 +196037,7 @@ window.HYEONMARKET_DATA = {
       releaseDate: '2026-12-15',
       sale: true,
       price: 12900,
+      soldOut: true,
       categories: ['unisex'],
       itemType: 'top',
       colors: ['크림', '연두', '머스타드', '브릭', '브라운', '네이비'],
@@ -246222,6 +246238,7 @@ window.HYEONMARKET_DATA = {
       releaseDate: '2026-12-16',
       sale: true,
       price: 12900,
+      soldOut: true,
       categories: ['unisex'],
       itemType: 'bottom',
       colors: [],
