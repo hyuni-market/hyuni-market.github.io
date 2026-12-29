@@ -46214,6 +46214,7 @@ window.HYEONMARKET_DATA = {
       itId: '79C1793465014',
       releaseDate: '2026-12-28',
       price: 11400,
+      soldOut: true,
       sale: true,
       categories: ['unisex'],
       itemType: 'acc',
@@ -46248,8 +46249,8 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['bebe', 'unisex'],
       itemType: 'bottom',
-      colors: ['네이비', '브라운'],
-      colorHex: { '네이비': '#2b3a5b', '브라운': '#7b5640' },
+      colors: ['브라운'],
+      colorHex: { '브라운': '#7b5640' },
       sizes: ['XS', 'S', 'M', 'L', 'XL'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/012-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/012-1.webp',
@@ -46265,7 +46266,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/012-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/012-10.webp'
       ],
-      description: ['색상 · 네이비 / 브라운', '사이즈 · XS / S / M / L / XL']
+      description: ['색상 · 브라운', '사이즈 · XS / S / M / L / XL']
     },
     {
       id: 'laraland-013',
@@ -46304,6 +46305,7 @@ window.HYEONMARKET_DATA = {
       itId: '82C1793465014',
       releaseDate: '2026-12-28',
       price: 10000,
+      soldOut: true,
       sale: true,
       categories: ['bebe', 'unisex'],
       itemType: 'bottom',
@@ -46337,8 +46339,7 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['bebe', 'unisex'],
       itemType: 'top',
-      colors: ['메란', '오트밀'],
-      colorHex: { '오트밀': '#d6cbb8' },
+      colors: ['메란'],
       sizes: ['XS', 'S', 'M', 'L', 'XL'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/015-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/015-1.webp',
@@ -46354,7 +46355,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/015-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/015-10.webp'
       ],
-      description: ['색상 · 메란 / 오트밀', '사이즈 · XS / S / M / L / XL']
+      description: ['색상 · 메란', '사이즈 · XS / S / M / L / XL']
     },
     {
       id: 'laraland-016',
@@ -46515,8 +46516,8 @@ window.HYEONMARKET_DATA = {
       categories: ['unisex'],
       itemType: 'acc',
       subcat: 'scarf',
-      colors: ['아이보리', '네이비'],
-      colorHex: { '아이보리': '#f5efe3', '네이비': '#2b3a5b' },
+      colors: ['아이보리'],
+      colorHex: { '아이보리': '#f5efe3' },
       sizes: ['FREE'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/021-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/021-1.webp',
@@ -46532,7 +46533,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/021-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/021-10.webp'
       ],
-      description: ['색상 · 아이보리 / 네이비', '사이즈 · FREE']
+      description: ['색상 · 아이보리', '사이즈 · FREE']
     },
     {
       id: 'laraland-022',
@@ -46843,8 +46844,8 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['bebe', 'unisex'],
       itemType: 'top',
-      colors: ['핑크', '카키'],
-      colorHex: { '핑크': '#e9a7b8', '카키': '#8a8a63' },
+      colors: ['카키'],
+      colorHex: { '카키': '#8a8a63' },
       sizes: ['6m', '12m', '18m'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/032-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/032-1.webp',
@@ -46860,7 +46861,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/032-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/032-10.webp'
       ],
-      description: ['색상 · 핑크 / 카키', '사이즈 · 6m / 12m / 18m']
+      description: ['색상 · 카키', '사이즈 · 6m / 12m / 18m']
     },
     {
       id: 'laraland-033',
@@ -46902,8 +46903,8 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['bebe', 'unisex'],
       itemType: 'bottom',
-      colors: ['밤색', '크림', '올리브'],
-      colorHex: { '밤색': '#5b3a2b', '크림': '#f2ede2', '올리브': '#7d8455' },
+      colors: ['밤색', '크림'],
+      colorHex: { '밤색': '#5b3a2b', '크림': '#f2ede2' },
       sizes: ['6m', '12m', '18m'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/034-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/034-1.webp',
@@ -46919,7 +46920,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/034-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/034-10.webp'
       ],
-      description: ['색상 · 밤색 / 크림 / 올리브', '사이즈 · 6m / 12m / 18m']
+      description: ['색상 · 밤색 / 크림', '사이즈 · 6m / 12m / 18m']
     },
     {
       id: 'laraland-035',
@@ -47175,8 +47176,8 @@ window.HYEONMARKET_DATA = {
       categories: ['bebe', 'unisex'],
       itemType: 'acc',
       subcat: 'hat',
-      colors: ['밤색', '크림'],
-      colorHex: { '밤색': '#5b3a2b', '크림': '#f2ede2' },
+      colors: ['밤색'],
+      colorHex: { '밤색': '#5b3a2b' },
       sizes: ['FREE'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/043-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/043-1.webp',
@@ -47192,7 +47193,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/043-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/043-10.webp'
       ],
-      description: ['색상 · 밤색 / 크림', '사이즈 · FREE']
+      description: ['색상 · 밤색', '사이즈 · FREE']
     },
     {
       id: 'laraland-044',
@@ -47413,7 +47414,7 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['bebe', 'unisex'],
       itemType: 'bottom',
-      colors: ['청록', '퍼플', '노랑'],
+      colors: ['퍼플', '노랑'],
       colorHex: { '퍼플': '#9b7fbf', '노랑': '#e8c95a' },
       sizes: ['6m', '12m', '18m'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/051-t.webp',
@@ -47430,7 +47431,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/051-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/051-10.webp'
       ],
-      description: ['색상 · 청록 / 퍼플 / 노랑', '사이즈 · 6m / 12m / 18m']
+      description: ['색상 · 퍼플 / 노랑', '사이즈 · 6m / 12m / 18m']
     },
     {
       id: 'laraland-052',
@@ -47443,8 +47444,7 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['bebe', 'unisex'],
       itemType: 'goods',
-      colors: ['청록', '퍼플'],
-      colorHex: { '퍼플': '#9b7fbf' },
+      colors: ['청록'],
       sizes: ['FREE'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/052-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/052-1.webp',
@@ -47460,7 +47460,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/052-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/052-10.webp'
       ],
-      description: ['색상 · 청록 / 퍼플', '사이즈 · FREE']
+      description: ['색상 · 청록', '사이즈 · FREE']
     },
     {
       id: 'laraland-053',
@@ -47474,8 +47474,8 @@ window.HYEONMARKET_DATA = {
       categories: ['bebe', 'unisex'],
       itemType: 'acc',
       subcat: 'scarf',
-      colors: ['청록', '퍼플'],
-      colorHex: { '청록': '#2f8f8a', '퍼플': '#9b7fbf' },
+      colors: ['청록'],
+      colorHex: { '청록': '#2f8f8a' },
       sizes: ['FREE'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/053-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/053-1.webp',
@@ -47491,7 +47491,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/053-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/053-10.webp'
       ],
-      description: ['색상 · 청록 / 퍼플', '사이즈 · FREE']
+      description: ['색상 · 청록', '사이즈 · FREE']
     },
     {
       id: 'laraland-054',
@@ -47504,7 +47504,7 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['bebe', 'unisex'],
       itemType: 'bottom',
-      colors: ['청록', '노랑', '퍼플'],
+      colors: ['노랑', '퍼플'],
       colorHex: { '노랑': '#e8c95a', '퍼플': '#9b7fbf' },
       sizes: ['6m', '12m', '18m'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/054-t.webp',
@@ -47521,7 +47521,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/054-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/054-10.webp'
       ],
-      description: ['색상 · 청록 / 노랑 / 퍼플', '사이즈 · 6m / 12m / 18m']
+      description: ['색상 · 노랑 / 퍼플', '사이즈 · 6m / 12m / 18m']
     },
     {
       id: 'laraland-055',
@@ -47924,8 +47924,8 @@ window.HYEONMARKET_DATA = {
       categories: ['unisex'],
       itemType: 'acc',
       subcat: 'sock',
-      colors: ['아이보리', '브라운'],
-      colorHex: { '아이보리': '#f5efe3', '브라운': '#7b5640' },
+      colors: ['브라운'],
+      colorHex: { '브라운': '#7b5640' },
       sizes: ['FREE'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/068-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/068-1.webp',
@@ -47941,7 +47941,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/068-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/068-10.webp'
       ],
-      description: ['색상 · 아이보리 / 브라운', '사이즈 · FREE']
+      description: ['색상 · 브라운', '사이즈 · FREE']
     },
     {
       id: 'laraland-069',
@@ -47985,8 +47985,8 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['bebe', 'unisex'],
       itemType: 'bottom',
-      colors: ['브라운', '차콜'],
-      colorHex: { '브라운': '#7b5640', '차콜': '#40403f' },
+      colors: ['브라운'],
+      colorHex: { '브라운': '#7b5640' },
       sizes: ['XS', 'S', 'M', 'L', 'XL'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/070-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/070-1.webp',
@@ -48002,7 +48002,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/070-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/070-10.webp'
       ],
-      description: ['색상 · 브라운 / 차콜', '사이즈 · XS / S / M / L / XL']
+      description: ['색상 · 브라운', '사이즈 · XS / S / M / L / XL']
     },
     {
       id: 'laraland-071',
@@ -48015,8 +48015,8 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['bebe', 'unisex'],
       itemType: 'bottom',
-      colors: ['브라운', '차콜'],
-      colorHex: { '브라운': '#7b5640', '차콜': '#40403f' },
+      colors: ['차콜'],
+      colorHex: { '차콜': '#40403f' },
       sizes: ['XS', 'S', 'M', 'L', 'XL'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/071-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/071-1.webp',
@@ -48032,7 +48032,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/071-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/071-10.webp'
       ],
-      description: ['색상 · 브라운 / 차콜', '사이즈 · XS / S / M / L / XL']
+      description: ['색상 · 차콜', '사이즈 · XS / S / M / L / XL']
     },
     {
       id: 'laraland-072',
@@ -48134,7 +48134,7 @@ window.HYEONMARKET_DATA = {
       categories: ['unisex'],
       itemType: 'goods',
       subcat: 'bag',
-      colors: ['아이보리', '체크덤블'],
+      colors: ['아이보리'],
       colorHex: { '아이보리': '#f5efe3' },
       sizes: ['FREE'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/075-t.webp',
@@ -48151,7 +48151,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/075-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/075-10.webp'
       ],
-      description: ['색상 · 아이보리 / 체크덤블', '사이즈 · FREE']
+      description: ['색상 · 아이보리', '사이즈 · FREE']
     },
     {
       id: 'laraland-076',
@@ -48194,8 +48194,8 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['bebe', 'unisex'],
       itemType: 'bottom',
-      colors: ['올리브', '보라', '아이보리', '소라', '네이비'],
-      colorHex: { '올리브': '#7d8455', '보라': '#9b7fbf', '아이보리': '#f5efe3', '소라': '#8fc4dd', '네이비': '#2b3a5b' },
+      colors: ['올리브', '아이보리', '소라', '네이비'],
+      colorHex: { '올리브': '#7d8455', '아이보리': '#f5efe3', '소라': '#8fc4dd', '네이비': '#2b3a5b' },
       sizes: ['XS', 'S', 'M', 'L', 'XL'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/077-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/077-1.webp',
@@ -48211,7 +48211,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/077-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/077-10.webp'
       ],
-      description: ['색상 · 올리브 / 보라 / 아이보리 / 소라 / 네이비', '사이즈 · XS / S / M / L / XL']
+      description: ['색상 · 올리브 / 아이보리 / 소라 / 네이비', '사이즈 · XS / S / M / L / XL']
     },
     {
       id: 'laraland-078',
@@ -48488,6 +48488,7 @@ window.HYEONMARKET_DATA = {
       itId: '33C1793465012',
       releaseDate: '2026-12-28',
       price: 12100,
+      soldOut: true,
       sale: true,
       categories: ['bebe', 'unisex'],
       itemType: 'top',
@@ -164072,6 +164073,7 @@ window.HYEONMARKET_DATA = {
       itId: '61C1794181104',
       releaseDate: '2026-12-21',
       price: 12000,
+      soldOut: true,
       sale: true,
       categories: ['unisex'],
       itemType: 'top',
@@ -164102,6 +164104,7 @@ window.HYEONMARKET_DATA = {
       itId: '60C1794181100',
       releaseDate: '2026-12-21',
       price: 17400,
+      soldOut: true,
       sale: true,
       categories: ['unisex'],
       itemType: 'outer',
@@ -165128,7 +165131,7 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['unisex'],
       itemType: 'bottom',
-      colors: ['블루도트', '베이지꽃', '그린체크', '블랙도트'],
+      colors: ['베이지꽃', '그린체크', '블랙도트'],
       sizes: ['S', 'M', 'L', 'XL', 'XXL'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-6/main/catalog/aosta/051-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-6/main/catalog/aosta/051-1.webp',
@@ -165144,7 +165147,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-6/main/catalog/aosta/051-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-6/main/catalog/aosta/051-10.webp'
       ],
-      description: ['색상 · 블루도트 / 베이지꽃 / 그린체크 / 블랙도트', '사이즈 · S / M / L / XL / XXL']
+      description: ['색상 · 베이지꽃 / 그린체크 / 블랙도트', '사이즈 · S / M / L / XL / XXL']
     },
     {
       id: 'aosta-052',
