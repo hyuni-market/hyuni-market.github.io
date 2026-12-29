@@ -78336,8 +78336,8 @@ window.HYEONMARKET_DATA = {
       sale: true,
       categories: ['unisex'],
       itemType: 'etc',
-      colors: ['핑크', '블루', '그린', '검정'],
-      colorHex: { '핑크': '#e9a7b8', '블루': '#7fb2d9', '그린': '#6f9e74', '검정': '#2f2b28' },
+      colors: ['핑크', '블루', '검정'],
+      colorHex: { '핑크': '#e9a7b8', '블루': '#7fb2d9', '검정': '#2f2b28' },
       sizes: ['FREE'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/atome/044-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/atome/044-1.webp',
@@ -78353,7 +78353,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/atome/044-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/atome/044-10.webp'
       ],
-      description: ['색상 · 핑크 / 블루 / 그린 / 검정', '사이즈 · FREE']
+      description: ['색상 · 핑크 / 블루 / 검정', '사이즈 · FREE']
     },
     {
       id: 'atome-045',
@@ -92179,8 +92179,8 @@ window.HYEONMARKET_DATA = {
       price: 12100,
       categories: ['unisex'],
       itemType: 'top',
-      colors: ['핑크', '올리브', '브라운'],
-      colorHex: { '핑크': '#e9a7b8', '올리브': '#7d8455', '브라운': '#7b5640' },
+      colors: ['핑크', '올리브'],
+      colorHex: { '핑크': '#e9a7b8', '올리브': '#7d8455' },
       sizes: ['XS', 'S', 'M', 'L', 'XL', 'JS', 'JM'],
       sizeAdd: { 'JS': 3000, 'JM': 3000 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-3/main/catalog/growb/021-t.webp',
@@ -92197,7 +92197,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-3/main/catalog/growb/021-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-3/main/catalog/growb/021-10.webp'
       ],
-      description: ['색상 · 핑크 / 올리브 / 브라운', '사이즈 · XS / S / M / L / XL / JS / JM']
+      description: ['색상 · 핑크 / 올리브', '사이즈 · XS / S / M / L / XL / JS / JM']
     },
     {
       id: 'growb-022',
@@ -92239,6 +92239,7 @@ window.HYEONMARKET_DATA = {
       releaseDate: '2026-12-14',
       sale: true,
       price: 9300,
+      soldOut: true,
       categories: ['unisex'],
       itemType: 'acc',
       subcat: 'scarf',
@@ -92332,6 +92333,7 @@ window.HYEONMARKET_DATA = {
       releaseDate: '2026-12-14',
       sale: true,
       price: 17700,
+      soldOut: true,
       categories: ['unisex'],
       itemType: 'bottom',
       colors: ['그린'],
@@ -101972,8 +101974,8 @@ window.HYEONMARKET_DATA = {
       price: 12100,
       categories: ['girl'],
       itemType: 'bottom',
-      colors: ['핑크', '그레이'],
-      colorHex: { '핑크': '#e9a7b8', '그레이': '#9a9a9a' },
+      colors: ['그레이'],
+      colorHex: { '그레이': '#9a9a9a' },
       sizes: ['XS', 'S', 'M', 'L', 'XL'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/milkpowder/006-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/milkpowder/006-1.webp',
@@ -101987,7 +101989,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/milkpowder/006-7.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/milkpowder/006-8.webp'
       ],
-      description: ['색상 · 핑크 / 그레이', '사이즈 · XS / S / M / L / XL']
+      description: ['색상 · 그레이', '사이즈 · XS / S / M / L / XL']
     },
     {
       id: 'milkpowder-007',
@@ -102000,8 +102002,8 @@ window.HYEONMARKET_DATA = {
       price: 14900,
       categories: ['girl'],
       itemType: 'outer',
-      colors: ['핑크', '그레이'],
-      colorHex: { '핑크': '#e9a7b8', '그레이': '#9a9a9a' },
+      colors: ['그레이'],
+      colorHex: { '그레이': '#9a9a9a' },
       sizes: ['XS', 'S', 'M', 'L', 'XL'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/milkpowder/007-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/milkpowder/007-1.webp',
@@ -102015,7 +102017,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/milkpowder/007-7.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/milkpowder/007-8.webp'
       ],
-      description: ['색상 · 핑크 / 그레이', '사이즈 · XS / S / M / L / XL']
+      description: ['색상 · 그레이', '사이즈 · XS / S / M / L / XL']
     },
     {
       id: 'milkpowder-008',
@@ -102112,8 +102114,8 @@ window.HYEONMARKET_DATA = {
       price: 9300,
       categories: ['girl'],
       itemType: 'top',
-      colors: ['아이보리', '옐로우', '챠콜'],
-      colorHex: { '아이보리': '#f5efe3', '옐로우': '#e8c95a', '챠콜': '#40403f' },
+      colors: ['옐로우'],
+      colorHex: { '옐로우': '#e8c95a' },
       sizes: ['XS', 'S', 'M', 'L', 'XL', 'JS'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/milkpowder/011-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/milkpowder/011-1.webp',
@@ -102127,7 +102129,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/milkpowder/011-7.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/milkpowder/011-8.webp'
       ],
-      description: ['색상 · 아이보리 / 옐로우 / 챠콜', '사이즈 · XS / S / M / L / XL / JS']
+      description: ['색상 · 옐로우', '사이즈 · XS / S / M / L / XL / JS']
     },
     {
       id: 'milkpowder-012',
@@ -194883,6 +194885,7 @@ window.HYEONMARKET_DATA = {
       itId: '7C1795311942',
       releaseDate: '2026-12-23',
       price: 12100,
+      soldOut: true,
       sale: true,
       categories: ['unisex'],
       itemType: 'top',
@@ -201697,7 +201700,7 @@ window.HYEONMARKET_DATA = {
       price: 12600,
       categories: ['unisex'],
       itemType: 'top',
-      colors: ['레드', '블루', '아이'],
+      colors: ['레드', '블루'],
       sizes: ['5', '7', '9', '11', '13', '15'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-9/main/catalog/peanutshouse/peanutshouse-009-t.webp',
       detailImages: [
