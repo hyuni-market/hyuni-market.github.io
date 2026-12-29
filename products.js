@@ -1512,8 +1512,8 @@ window.HYEONMARKET_DATA = {
       categories: ['bebe'],
       itemType: 'acc',
       subcat: 'scarf',
-      colors: ['레드', '챠콜', '오트밀', '핫민트', '네이비', '퍼플', '연민트'],
-      colorHex: { '레드': '#b23a48', '챠콜': '#40403f', '오트밀': '#d6cbb8', '핫민트': '#79b39a', '네이비': '#2b3a5b', '퍼플': '#9b7fbf', '연민트': '#bcd6c2' },
+      colors: ['레드', '챠콜', '핫민트', '네이비', '퍼플', '연민트'],
+      colorHex: { '레드': '#b23a48', '챠콜': '#40403f', '핫민트': '#79b39a', '네이비': '#2b3a5b', '퍼플': '#9b7fbf', '연민트': '#bcd6c2' },
       sizes: ['1호', '2호'],
       sizeAdd: { '2호': 700 },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/koyu-bebe/004-t.webp',
@@ -1530,7 +1530,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/koyu-bebe/004-9.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/koyu-bebe/004-10.webp'
       ],
-      description: ['색상 · 레드 / 챠콜 / 오트밀 / 핫민트 / 네이비 / 퍼플 / 연민트', '사이즈 · 1호 / 2호']
+      description: ['색상 · 레드 / 챠콜 / 핫민트 / 네이비 / 퍼플 / 연민트', '사이즈 · 1호 / 2호']
     },
     {
       id: 'koyu-bebe-005',
@@ -200434,7 +200434,7 @@ window.HYEONMARKET_DATA = {
       categories: ['unisex'],
       itemType: 'acc',
       subcat: 'scarf',
-      colors: ['레드줄', '블루줄', '그린', '블랙'],
+      colors: ['블루줄', '그린', '블랙'],
       sizes: ['FREE'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-9/main/catalog/bonbonboutique/bonbonboutique-014-t.webp',
       detailImages: [
@@ -222782,8 +222782,8 @@ window.HYEONMARKET_DATA = {
       categories: ['unisex'],
       itemType: 'acc',
       subcat: 'hat',
-      colors: ['레드', '그린'],
-      colorHex: { '레드': '#b23a48', '그린': '#6f9e74' },
+      colors: ['레드'],
+      colorHex: { '레드': '#b23a48' },
       sizes: ['FREE'],
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/soyu/003-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/soyu/003-1.webp',
@@ -222801,7 +222801,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/soyu/003-11.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-13/main/catalog/soyu/003-12.webp'
       ],
-      description: ['색상 · 레드 / 그린', '사이즈 · FREE']
+      description: ['색상 · 레드', '사이즈 · FREE']
     },
     {
       id: 'soyu-004',
