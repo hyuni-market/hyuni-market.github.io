@@ -388,6 +388,9 @@
   .swatch small{font-size:11px;font-weight:700;color:#77695b}
   .swatch[aria-pressed="true"]{border-color:var(--accent);background:#fdf6e5;font-weight:800;box-shadow:0 0 0 1px var(--accent) inset}
   .swatch[aria-pressed="true"] small{color:var(--accent-deep)}
+  .swatch.is-sold,.swatch:disabled{background:var(--soft);color:#b3a594;border-style:dashed;cursor:not-allowed;opacity:.78}
+  .swatch.is-sold .dot,.swatch:disabled .dot{filter:grayscale(.65);opacity:.6}
+  .swatch .sold-mark{font-size:10.5px;font-weight:800;color:#a3937f;letter-spacing:.02em}
   .sizes{display:flex;flex-wrap:wrap;gap:8px}
   .size-btn{
     min-width:60px;border:1px solid var(--line);background:#fff;border-radius:15px;
@@ -397,6 +400,10 @@
   .size-btn small{display:block;font-size:11px;font-weight:700;color:#77695b;margin-top:2px}
   .size-btn[aria-pressed="true"]{border-color:var(--accent);background:#fdf6e5;box-shadow:0 0 0 1px var(--accent) inset}
   .size-btn[aria-pressed="true"] small{color:var(--accent-deep)}
+  .size-btn.is-sold,.size-btn:disabled{background:var(--soft);border-style:dashed;color:#b3a594;cursor:not-allowed}
+  .size-btn.is-sold .size-txt{text-decoration:line-through;text-decoration-color:rgba(150,130,105,.55);text-decoration-thickness:1px}
+  .size-btn.is-sold small{color:#b3a594}
+  .size-btn .sold-mark{display:block;font-size:10.5px;font-weight:800;color:#a3937f;margin-top:2px;letter-spacing:.02em}
   .qty-row{display:flex;align-items:center;justify-content:space-between;margin-top:22px;gap:12px}
   .stepper{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}
   .stepper button{width:38px;height:38px;border:0;background:#fff;font-size:16px;font-weight:700;color:#6b5d4e;cursor:pointer}
@@ -863,7 +870,7 @@
 })();
 </script>
 
-<script src="products.js?v=202612300755"></script>
+<script src="products.js?v=202612300807"></script>
 <script>
 (function () {
   'use strict';
@@ -1098,6 +1105,44 @@
   function colorAddHtml(p, c) {
     var add = (p.colorAdd && p.colorAdd[c]) ? p.colorAdd[c] : 0;
     return add ? '<small>+' + Number(add).toLocaleString('ko-KR') + '</small>' : '';
+  }
+  /* 색상×사이즈 조합별 개별 품절 — soldOutOptions: { '색상': ['M', 'L'] }. 없는 상품은 늘 false로 기존과 같아요 */
+  function optKey(x) { return String(x == null ? '' : x).trim().toLowerCase(); }
+  function isOptionSoldOut(p, color, size) {
+    if (!p || !p.soldOutOptions) return false;
+    var map = p.soldOutOptions;
+    var keys = Object.keys(map);
+    var s = optKey(size), c = optKey(color);
+    var i, j, k, arr;
+    if (c) {
+      for (i = 0; i < keys.length; i++) {
+        if (optKey(keys[i]) !== c) continue;
+        arr = map[keys[i]] || [];
+        for (j = 0; j < arr.length; j++) if (optKey(arr[j]) === s) return true;
+        return false;
+      }
+      return false;
+    }
+    /* 색상을 아직 안 골랐을 때는 모든 색상에서 품절인 사이즈만 품절로 봐요 */
+    var cols = (p.colors && p.colors.length) ? p.colors : [''];
+    for (i = 0; i < cols.length; i++) {
+      var hit = false;
+      for (j = 0; j < keys.length; j++) {
+        if (optKey(keys[j]) !== optKey(cols[i])) continue;
+        arr = map[keys[j]] || [];
+        for (k = 0; k < arr.length; k++) if (optKey(arr[k]) === s) { hit = true; break; }
+        break;
+      }
+      if (!hit) return false;
+    }
+    return true;
+  }
+  function isColorSoldOut(p, color) {
+    if (!p || !p.colors || !p.colors.length || !p.sizes || !p.sizes.length) return false;
+    for (var i = 0; i < p.sizes.length; i++) {
+      if (!isOptionSoldOut(p, color, p.sizes[i])) return false;
+    }
+    return true;
   }
   function optionLabel(color, size) {
     return [color, size].filter(function (x) { return x; }).join(' / ');
@@ -1771,7 +1816,7 @@
     trackEvent('/상품/' + p.brand + '/' + p.name, p.brand + ' · ' + p.name);
     detailState = {
       productId: p.id,
-      color: (p.colors && p.colors.length === 1) ? p.colors[0] : '',
+      color: (p.colors && p.colors.length === 1 && !isColorSoldOut(p, p.colors[0])) ? p.colors[0] : '',
       size: null,
       qty: 1,
       picks: []            // [{color, size, qty}] — 형제 옵션을 여러 개 담을 수 있어요
@@ -1793,13 +1838,14 @@
     if (p.sizes.length && !st.size) return;
     var color = hasColors ? st.color : '';
     var size = st.size || '';
+    if (isOptionSoldOut(p, color, size)) return;
     var found = null;
     for (var i = 0; i < st.picks.length; i++) {
       if (st.picks[i].color === color && st.picks[i].size === size) { found = st.picks[i]; break; }
     }
     if (found) found.qty = Math.min(99, found.qty + 1);
     else st.picks.push({ color: color, size: size, qty: 1 });
-    st.color = (hasColors && p.colors.length === 1) ? p.colors[0] : '';
+    st.color = (hasColors && p.colors.length === 1 && !isColorSoldOut(p, p.colors[0])) ? p.colors[0] : '';
     st.size = null;
   }
 
@@ -1823,14 +1869,16 @@
 
     var colors = p.colors.map(function (c) {
       var hex = (p.colorHex && p.colorHex[c]) || '#ddd';
-      return '<button class="swatch" type="button" data-color="' + esc(c) + '" aria-pressed="' + (st.color === c) + '">' +
-        '<span class="dot" style="background:' + esc(hex) + '"></span>' + esc(c) + colorAddHtml(p, c) + '</button>';
+      var gone = isColorSoldOut(p, c);
+      return '<button class="swatch' + (gone ? ' is-sold' : '') + '" type="button" data-color="' + esc(c) + '" aria-pressed="' + (st.color === c) + '"' + (gone ? ' disabled' : '') + '>' +
+        '<span class="dot" style="background:' + esc(hex) + '"></span>' + esc(c) + colorAddHtml(p, c) + (gone ? '<span class="sold-mark">품절</span>' : '') + '</button>';
     }).join('');
 
     var sizes = p.sizes.map(function (s) {
+      var gone = isOptionSoldOut(p, st.color, s);
       var hint = (p.sizeHints && p.sizeHints[s]) ? '<small>' + esc(p.sizeHints[s]) + '</small>' : '';
-      return '<button class="size-btn" type="button" data-size="' + esc(s) + '" aria-pressed="' + (st.size === s) + '">' +
-        esc(s) + hint + sizeAddHtml(p, s) + '</button>';
+      return '<button class="size-btn' + (gone ? ' is-sold' : '') + '" type="button" data-size="' + esc(s) + '" aria-pressed="' + (st.size === s && !gone) + '"' + (gone ? ' disabled' : '') + '>' +
+        '<span class="size-txt">' + esc(s) + '</span>' + (gone ? '<span class="sold-mark">품절</span>' : '') + hint + sizeAddHtml(p, s) + '</button>';
     }).join('');
 
     var gallery = p.detailImages && p.detailImages.length
@@ -1966,13 +2014,19 @@
     }
     if (colorBtn) {
       var c = colorBtn.getAttribute('data-color');
+      if (colorBtn.disabled || isColorSoldOut(p, c)) { toast('이 색상은 전 사이즈 품절이에요'); return; }
       detailState.color = (detailState.color === c && p.colors.length > 1) ? '' : c;   // 한 번 더 누르면 선택 해제(단일 색상은 해제하지 않음)
+      if (detailState.size && isOptionSoldOut(p, detailState.color, detailState.size)) {
+        detailState.size = null;   // 바꾼 색상에서 품절된 사이즈면 선택을 풀어요
+        toast('선택한 사이즈는 이 색상에서 품절이에요');
+      }
       autoPick();
       renderDetail();
       return;
     }
     if (sizeBtn) {
       var s = sizeBtn.getAttribute('data-size');
+      if (sizeBtn.disabled || isOptionSoldOut(p, detailState.color, s)) { toast('품절된 옵션이에요'); return; }
       detailState.size = (detailState.size === s) ? null : s;   // 한 번 더 누르면 선택 해제
       autoPick();
       renderDetail();
@@ -1993,6 +2047,10 @@
         }
         picks = [{ color: colorVal, size: detailState.size || '', qty: 1 }];
       }
+      /* 최종 방어선: 품절된 색상×사이즈 조합은 담지 않아요 */
+      for (var pkIdx = 0; pkIdx < picks.length; pkIdx++) {
+        if (isOptionSoldOut(p, picks[pkIdx].color, picks[pkIdx].size)) { toast('품절된 옵션이에요'); return; }
+      }
       picks.forEach(function (pk) { addToCart(p.id, pk.color, pk.size, pk.qty); });
       closeModal('detail');
       toast('장바구니에 담았어요 · 총 ' + cartCount() + '개');
@@ -2002,6 +2060,8 @@
 
   /* ── 장바구니 ─────────────────────────────────────────── */
   function addToCart(productId, color, size, qty) {
+    var gp = productById(productId);
+    if (gp && isOptionSoldOut(gp, color, size)) return;
     var found = null;
     for (var i = 0; i < cart.length; i++) {
       if (cart[i].productId === productId && cart[i].color === color && cart[i].size === size) { found = cart[i]; break; }
