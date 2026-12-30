@@ -44,6 +44,9 @@
     --paper:#fffdf8;
     --shadow:0 14px 38px rgba(120,86,52,.10);
     --r:20px;
+    --sold:#c93d37;
+    --sold-bg:#fff1f0;
+    --sold-line:#f6cbc8;
   }
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
   [hidden]{display:none !important}
@@ -90,6 +93,7 @@
   .pill-size:hover{background:#ffefcf}
   .pill-size:active{transform:scale(.97)}
   .cart-btn{
+    position:relative;
     display:inline-flex;align-items:center;gap:6px;
     background:#fff;border:1px solid var(--line);border-radius:999px;
     padding:8px 12px;font-size:13px;font-weight:800;cursor:pointer;white-space:nowrap;
@@ -101,6 +105,12 @@
     display:inline-grid;place-items:center;
   }
   .cart-badge[data-empty="true"]{background:#e7dccb;color:#fff}
+  .cart-sold-badge{
+    position:absolute;top:-6px;right:-4px;z-index:1;
+    background:var(--sold);color:#fff;font-size:10px;font-weight:800;
+    padding:1px 6px;border-radius:999px;border:2px solid var(--paper);
+    line-height:1.3;white-space:nowrap;pointer-events:none;
+  }
 
   /* ── 히어로 ────────────────────────────────────────────── */
   .wrap{max-width:1080px;margin:0 auto;padding:0 16px}
@@ -282,6 +292,10 @@
   .cart-fab b{
     display:grid;place-items:center;min-width:22px;height:22px;padding:0 6px;
     border-radius:999px;background:#fff;color:#9F6234;font-size:12.5px;font-weight:800;
+  }
+  .cart-fab .fab-sold{
+    background:var(--sold);color:#fff;font-size:10.5px;font-weight:800;
+    padding:2px 7px;border-radius:999px;border:1.5px solid #fff;white-space:nowrap;
   }
   .cart-fab[hidden]{display:none}
   body.lock .cart-fab{display:none}
@@ -501,6 +515,69 @@
     text-decoration:underline;text-underline-offset:2px;cursor:pointer;padding:0;
   }
   .cart-item-del:hover{color:#8c5a3c}
+  /* ── 품절 안내 (담아 둔 상품이 품절됐을 때) ─────────────── */
+  .sold-banner{
+    max-width:1080px;width:calc(100% - 32px);margin:10px auto 0;
+    padding:11px 13px;border-radius:14px;
+    background:var(--sold-bg);border:1px solid var(--sold-line);
+    display:flex;align-items:center;justify-content:space-between;gap:10px;
+    box-shadow:0 4px 12px rgba(201,61,55,.08);
+  }
+  .sold-banner-txt{font-size:12.5px;color:#7a2320;font-weight:800;line-height:1.4}
+  .sold-banner-txt small{display:block;font-size:11px;font-weight:600;color:#a0433f;margin-top:1px}
+  .sold-banner-btn{
+    flex:0 0 auto;background:var(--sold);color:#fff;border:0;border-radius:999px;
+    padding:8px 13px;font-size:12px;font-weight:800;white-space:nowrap;cursor:pointer;
+  }
+  .sold-banner-btn:active{transform:scale(.97)}
+
+  .cart-sold-alert{
+    background:var(--sold-bg);border:1px solid var(--sold-line);border-radius:14px;
+    padding:12px 13px;margin:10px 16px 8px;
+  }
+  .cart-sold-alert-title{font-size:13px;font-weight:800;color:#7a2320}
+  .cart-sold-alert-desc{font-size:11.5px;color:#9b3e3a;margin-top:4px;line-height:1.45}
+  .cart-sold-alert-btn{
+    margin-top:9px;width:100%;border:0;border-radius:10px;
+    background:var(--sold);color:#fff;padding:10px 12px;font-size:12.5px;font-weight:800;cursor:pointer;
+  }
+  .cart-sold-alert-btn:active{transform:scale(.99)}
+
+  .cart-item.is-sold{background:#faf8f6}
+  .cart-item-thumb{position:relative;width:60px;height:74px;flex:0 0 auto;border-radius:12px;overflow:hidden;background:var(--soft);cursor:pointer}
+  .cart-item-thumb .cart-item-img{width:100%;height:100%;display:block;border-radius:0;filter:grayscale(65%);opacity:.52}
+  .cart-item-sold-tag{
+    position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+    background:rgba(74,55,50,.82);color:#fff;font-size:10px;font-weight:800;
+    padding:2px 6px;border-radius:6px;line-height:1.3;letter-spacing:.02em;white-space:nowrap;
+  }
+  .cart-item.is-sold .cart-item-brand{color:#9a8e86}
+  .cart-item-sold-pill{
+    display:inline-block;margin-left:5px;background:var(--sold);color:#fff;
+    font-size:9.5px;font-weight:800;padding:1px 5px;border-radius:6px;
+    letter-spacing:0;vertical-align:1px;line-height:1.35;
+  }
+  .cart-item.is-sold .cart-item-name{text-decoration:line-through;color:#8e827a}
+  .cart-item.is-sold .cart-item-opt{color:#a85652;font-weight:700;white-space:normal;overflow:visible;text-overflow:clip}
+  .cart-item-sold-reason{font-style:normal;color:var(--sold);font-weight:800}
+  .cart-item .stepper.is-off{opacity:.42;background:#f2eeea}
+  .cart-item .stepper.is-off button{cursor:not-allowed}
+  .cart-item-sold-price{display:inline-flex;align-items:baseline;gap:5px;white-space:nowrap}
+  .cart-sold-note{font-size:10.5px;font-weight:800;color:var(--sold)}
+  .cart-item.is-sold .cart-item-price{color:#9a8e86;text-decoration:line-through;font-weight:600;font-size:12.5px}
+
+  .cart-foot-sum{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 8px}
+  .cart-foot-sum span{font-size:12px;font-weight:700;color:#81725f}
+  .cart-foot-sum b{font-size:18px;font-weight:800;color:var(--accent-deep);letter-spacing:-.5px}
+  .cart-foot-warn{
+    font-size:11.5px;color:#a23d38;font-weight:800;text-align:center;line-height:1.4;
+    margin:0 0 8px;background:var(--sold-bg);padding:6px 8px;border-radius:9px;
+  }
+  .sum-row.excl{color:var(--sold);font-weight:800}
+  .btn-primary.is-blocked{background:#d8d0c8;color:#7d736b;box-shadow:none}
+  .btn-primary.is-blocked:hover{background:#d8d0c8}
+  .cart-actions .btn-primary.is-blocked{font-size:12.5px;white-space:normal;line-height:1.3;padding:10px 8px}
+
   .cart-foot{border-top:1px solid var(--line);padding:9px 16px calc(11px + env(safe-area-inset-bottom));background:#fff;flex:0 0 auto;
     box-shadow:0 -10px 20px rgba(120,86,52,.06)}
   .cart-foot.is-empty{display:none}
@@ -698,10 +775,20 @@
       <button class="cart-btn" id="openCartBtn" type="button" aria-label="장바구니 열기">
         <span>장바구니</span>
         <span class="cart-badge" id="cartCount" data-empty="true">0</span>
+        <span class="cart-sold-badge" id="cartSoldBadge" hidden>품절 0</span>
       </button>
     </div>
   </div>
 </header>
+
+<!-- 담아 둔 상품이 품절됐을 때 상단 안내 배너 (품절 0건이면 숨김) -->
+<div class="sold-banner" id="soldBanner" hidden>
+  <div class="sold-banner-txt">
+    <span id="soldBannerTitle">⚠️ 담아 둔 상품 0건이 품절됐어요</span>
+    <small>장바구니에서 품절 목록을 확인하고 빼 주세요</small>
+  </div>
+  <button class="sold-banner-btn" id="soldBannerBtn" type="button">확인하기 ›</button>
+</div>
 
 <main>
   <div class="wrap">
@@ -827,7 +914,7 @@
   </div>
 </div>
 
-<button class="cart-fab" id="cartFab" type="button" hidden>장바구니 <b id="cartFabCount">0</b></button>
+<button class="cart-fab" id="cartFab" type="button" hidden>장바구니 <b id="cartFabCount">0</b><span class="fab-sold" id="cartFabSold" hidden>품절 0</span></button>
 <button class="back-fab" id="backFab" type="button" hidden>← 뒤로</button>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -870,7 +957,7 @@
 })();
 </script>
 
-<script src="products.js?v=202612301225"></script>
+<script src="products.js?v=202612301233"></script>
 <script>
 (function () {
   'use strict';
@@ -1146,6 +1233,33 @@
     }
     return true;
   }
+  /* 장바구니 항목이 품절인지: 상품 전체 품절이거나 담은 색상×사이즈 옵션이 품절 */
+  function isCartItemSoldOut(it) {
+    var p = productById(it && it.productId);
+    if (!p) return true;
+    if (p.soldOut) return true;
+    return isOptionSoldOut(p, it.color || '', it.size || '');
+  }
+  /* 품절 항목 수(줄 수) — 안내 문구·배지의 'N건' */
+  function cartSoldCount() {
+    return cart.reduce(function (n, it) { return n + (isCartItemSoldOut(it) ? 1 : 0); }, 0);
+  }
+  /* 살 수 있는 상품 수량 합 — 요약의 'X개' */
+  function cartAvailQty() {
+    return cart.reduce(function (n, it) { return n + (isCartItemSoldOut(it) ? 0 : it.qty); }, 0);
+  }
+  /* 품절이라 합계에서 빠지는 수량 합 — 요약의 'Y개' */
+  function cartSoldQty() {
+    return cart.reduce(function (n, it) { return n + (isCartItemSoldOut(it) ? it.qty : 0); }, 0);
+  }
+  /* 품절이라 합계에서 빠지는 금액 */
+  function cartSoldAmount() {
+    return cart.reduce(function (sum, it) {
+      if (!isCartItemSoldOut(it)) return sum;
+      var p = productById(it.productId);
+      return sum + (p ? unitPrice(p, it.size, it.color) * it.qty : 0);
+    }, 0);
+  }
   function optionLabel(color, size) {
     return [color, size].filter(function (x) { return x; }).join(' / ');
   }
@@ -1191,12 +1305,16 @@
     return cart.reduce(function (n, it) { return n + it.qty; }, 0);
   }
   function subtotal() {
+    /* 품절 항목은 합계에서 자동 제외 */
     return cart.reduce(function (sum, it) {
+      if (isCartItemSoldOut(it)) return sum;
       var p = productById(it.productId);
       return sum + (p ? unitPrice(p, it.size, it.color) * it.qty : 0);
     }, 0);
   }
   function shippingFee() {
+    /* 살 수 있는 상품이 하나도 없으면 배송비 0원 */
+    if (cart.length && cartAvailQty() === 0) return 0;
     return delivery === 'combined' ? SHOP.combinedShippingFee : SHOP.shippingFee;
   }
   function shippingLabel() {
@@ -2083,6 +2201,7 @@
   function setQty(index, delta) {
     var it = cart[index];
     if (!it) return;
+    if (isCartItemSoldOut(it)) return;
     it.qty = Math.max(1, Math.min(99, it.qty + delta));
     save();
     renderCart();
@@ -2097,6 +2216,17 @@
     toast('장바구니에서 삭제했어요');
   }
 
+  /* 품절 상품만 한 번에 빼기 */
+  function removeSoldOutItems() {
+    var removed = cartSoldCount();
+    if (!removed) return;
+    cart = cart.filter(function (it) { return !isCartItemSoldOut(it); });
+    save();
+    renderCart();
+    renderBadge();
+    toast('품절 상품 ' + removed + '건을 뺐어요');
+  }
+
   function renderBadge() {
     var n = cartCount();
     var badge = document.getElementById('cartCount');
@@ -2109,6 +2239,20 @@
     if (fab) fab.hidden = n === 0;
     if (fabN) fabN.textContent = n;
     document.body.classList.toggle('has-cart', n > 0);
+    renderSoldUi();
+  }
+
+  /* 품절 항목이 1건 이상이면: 상단 안내 배너 + 상·하단 장바구니 버튼의 빨간 '품절 N' 배지 */
+  function renderSoldUi() {
+    var s = cartSoldCount();
+    var banner = document.getElementById('soldBanner');
+    if (banner) banner.hidden = s === 0;
+    var bannerTitle = document.getElementById('soldBannerTitle');
+    if (bannerTitle) bannerTitle.textContent = '⚠️ 담아 둔 상품 ' + s + '건이 품절됐어요';
+    var topBadge = document.getElementById('cartSoldBadge');
+    if (topBadge) { topBadge.hidden = s === 0; topBadge.textContent = '품절 ' + s; }
+    var fabBadge = document.getElementById('cartFabSold');
+    if (fabBadge) { fabBadge.hidden = s === 0; fabBadge.textContent = '품절 ' + s; }
   }
 
   function renderCart() {
@@ -2126,56 +2270,112 @@
     }
     foot.classList.remove('is-empty');
 
+    var soldN = cartSoldCount();
+    var availQty = cartAvailQty();
+    var soldQty = cartSoldQty();
+
     body.innerHTML =
-      '<div class="cart-list-head"><span>담은 상품 ' + cartCount() + '개</span>' +
+      (soldN
+        ? '<div class="cart-sold-alert">' +
+            '<div class="cart-sold-alert-title">⚠️ 품절된 상품 ' + soldN + '건이 있어요</div>' +
+            '<div class="cart-sold-alert-desc">합계에서는 자동 제외됐어요. 아래 품절 목록을 확인하고 삭제하셔야 주문서를 복사할 수 있어요.</div>' +
+            '<button class="cart-sold-alert-btn" type="button" id="removeSoldOutBtn">품절 상품 한 번에 빼기 (' + soldN + '건)</button>' +
+          '</div>'
+        : '') +
+      '<div class="cart-list-head"><span>' +
+        (soldN ? '구매 가능 ' + availQty + '개 · 품절 ' + soldQty + '개' : '담은 상품 ' + cartCount() + '개') +
+      '</span>' +
         '<button class="cart-clear" type="button" id="clearCartBtn">장바구니 비우기</button></div>' +
       cart.map(function (it, i) {
       var p = productById(it.productId);
-      return '' +
-        '<div class="cart-item" data-index="' + i + '">' +
-          '<img class="cart-item-img cart-item-clickable" src="' + esc(p.thumb) + '" alt="" />' +
-          '<div class="cart-item-main">' +
-            '<span class="cart-item-brand cart-item-clickable">' + esc(p.brand) + '</span>' +
-            '<span class="cart-item-name cart-item-clickable">' + esc(p.name) + '</span>' +
-            '<span class="cart-item-opt cart-item-clickable">' + esc(optionLabel(it.color, it.size)) + '</span>' +
-            '<div class="cart-item-bottom">' +
-              '<div class="stepper" role="group" aria-label="수량">' +
-                '<button type="button" data-cart-qty="-1" aria-label="수량 줄이기"' + (it.qty <= 1 ? ' disabled' : '') + '>−</button>' +
-                '<span class="qty">' + it.qty + '</span>' +
-                '<button type="button" data-cart-qty="1" aria-label="수량 늘리기">+</button>' +
+      var sold = isCartItemSoldOut(it);
+      if (!sold && p) {
+        return '' +
+          '<div class="cart-item" data-index="' + i + '">' +
+            '<img class="cart-item-img cart-item-clickable" src="' + esc(p.thumb) + '" alt="" />' +
+            '<div class="cart-item-main">' +
+              '<span class="cart-item-brand cart-item-clickable">' + esc(p.brand) + '</span>' +
+              '<span class="cart-item-name cart-item-clickable">' + esc(p.name) + '</span>' +
+              '<span class="cart-item-opt cart-item-clickable">' + esc(optionLabel(it.color, it.size)) + '</span>' +
+              '<div class="cart-item-bottom">' +
+                '<div class="stepper" role="group" aria-label="수량">' +
+                  '<button type="button" data-cart-qty="-1" aria-label="수량 줄이기"' + (it.qty <= 1 ? ' disabled' : '') + '>−</button>' +
+                  '<span class="qty">' + it.qty + '</span>' +
+                  '<button type="button" data-cart-qty="1" aria-label="수량 늘리기">+</button>' +
+                '</div>' +
+                '<span class="cart-item-price">' + won(unitPrice(p, it.size, it.color) * it.qty) + '</span>' +
               '</div>' +
-              '<span class="cart-item-price">' + won(unitPrice(p, it.size, it.color) * it.qty) + '</span>' +
+              '<button class="cart-item-del" type="button" data-cart-del="' + i + '">삭제</button>' +
+            '</div>' +
+          '</div>';
+      }
+      /* 품절 항목: 썸네일 흐림 + 품절 표시, 수량 버튼 비활성, 가격 취소선(합계 제외) */
+      var sp = p || { brand: '', name: '품절된 상품', thumb: '', price: 0, sizes: [], colors: [] };
+      var soldPrice = p ? unitPrice(p, it.size, it.color) * it.qty : 0;
+      var optTxt = optionLabel(it.color, it.size);
+      var reason = (p && p.soldOut) ? '품절된 상품이에요' : '이 옵션이 품절됐어요';
+      return '' +
+        '<div class="cart-item is-sold" data-index="' + i + '">' +
+          '<div class="cart-item-thumb cart-item-clickable">' +
+            '<img class="cart-item-img" src="' + esc(sp.thumb) + '" alt="" />' +
+            '<span class="cart-item-sold-tag">품절</span>' +
+          '</div>' +
+          '<div class="cart-item-main">' +
+            '<span class="cart-item-brand cart-item-clickable">' + esc(sp.brand) + '<span class="cart-item-sold-pill">품절</span></span>' +
+            '<span class="cart-item-name cart-item-clickable">' + esc(sp.name) + '</span>' +
+            '<span class="cart-item-opt cart-item-clickable">' + esc(optTxt) + (optTxt ? ' ' : '') + '<em class="cart-item-sold-reason">' + (optTxt ? '· ' : '') + reason + '</em></span>' +
+            '<div class="cart-item-bottom">' +
+              '<div class="stepper is-off" role="group" aria-label="수량">' +
+                '<button type="button" data-cart-qty="-1" aria-label="수량 줄이기" disabled>−</button>' +
+                '<span class="qty">' + it.qty + '</span>' +
+                '<button type="button" data-cart-qty="1" aria-label="수량 늘리기" disabled>+</button>' +
+              '</div>' +
+              '<span class="cart-item-sold-price"><span class="cart-sold-note">합계 제외</span><span class="cart-item-price">' + won(soldPrice) + '</span></span>' +
             '</div>' +
             '<button class="cart-item-del" type="button" data-cart-del="' + i + '">삭제</button>' +
           '</div>' +
         '</div>';
     }).join('') +
-      '<div class="delivery-block">' +
-        '<p class="delivery-title">배송 방법</p>' +
-        '<div class="ship-base' + (delivery === 'normal' ? ' is-on' : '') + '">' +
-          '<span>' + (delivery === 'combined' ? '추가 합배송' : '기본 배송비') + '</span>' +
-          '<span class="price">' + won(shippingFee()) + '</span>' +
-        '</div>' +
-        '<label class="ship-combine">' +
-          '<input type="checkbox" data-ship-combine="1"' + (delivery === 'combined' ? ' checked' : '') + ' />' +
-          '<span>이미 주문·입금한 내역이 있어요 (추가 합배송 0원)</span>' +
-        '</label>' +
-        '<p class="delivery-hint">※ 첫 주문이시면 체크하지 마세요! 이미 이번 회차에 배송비 ' + won(SHOP.shippingFee) + '을 입금하신 분만 체크해 주세요.</p>' +
-      '</div>' +
+      (availQty > 0
+        ? '<div class="delivery-block">' +
+            '<p class="delivery-title">배송 방법</p>' +
+            '<div class="ship-base' + (delivery === 'normal' ? ' is-on' : '') + '">' +
+              '<span>' + (delivery === 'combined' ? '추가 합배송' : '기본 배송비') + '</span>' +
+              '<span class="price">' + won(shippingFee()) + '</span>' +
+            '</div>' +
+            '<label class="ship-combine">' +
+              '<input type="checkbox" data-ship-combine="1"' + (delivery === 'combined' ? ' checked' : '') + ' />' +
+              '<span>이미 주문·입금한 내역이 있어요 (추가 합배송 0원)</span>' +
+            '</label>' +
+            '<p class="delivery-hint">※ 첫 주문이시면 체크하지 마세요! 이미 이번 회차에 배송비 ' + won(SHOP.shippingFee) + '을 입금하신 분만 체크해 주세요.</p>' +
+          '</div>'
+        : '') +
       '<div class="summary">' +
-        '<div class="sum-row"><span>상품 합계</span><span>' + won(subtotal()) + '</span></div>' +
-        '<div class="sum-row"><span>배송비 (' + shippingLabel() + ')</span><span>' + won(shippingFee()) + '</span></div>' +
+        (soldN
+          ? '<div class="sum-row"><span>구매 가능 상품금액 (' + availQty + '개)</span><span>' + won(subtotal()) + '</span></div>' +
+            '<div class="sum-row excl"><span>품절 자동 제외 (' + soldQty + '개)</span><span>-' + won(cartSoldAmount()) + '</span></div>' +
+            '<div class="sum-row"><span>배송비 (' + shippingLabel() + ')</span><span>' + won(shippingFee()) + '</span></div>' +
+            '<div class="sum-row total"><span>예상 결제금액</span><b>' + won(grandTotal()) + '</b></div>'
+          : '<div class="sum-row"><span>상품 합계</span><span>' + won(subtotal()) + '</span></div>' +
+            '<div class="sum-row"><span>배송비 (' + shippingLabel() + ')</span><span>' + won(shippingFee()) + '</span></div>') +
       '</div>' +
       '<p class="copy-hint">1:1 채팅방에 복사한 주문서와 함께 성함, 연락처, 주소를 보내주시면 입금 안내 드립니다.</p>';
 
     if (keepTop) body.scrollTop = keepTop;
 
     foot.innerHTML = '' +
-      '<div class="cart-actions">' +
-        '<div class="cart-bar-total"><span>총 결제금액</span><b id="cartTotal">' + won(grandTotal()) + '</b></div>' +
-        '<button class="btn btn-ghost btn-continue" type="button" data-close="cart">계속 쇼핑</button>' +
-        '<button class="btn btn-primary" type="button" id="copyOrderBtn">주문서 복사하기</button>' +
-      '</div>';
+      (soldN
+        ? '<div class="cart-foot-sum"><span>총 결제금액 (품절 제외)</span><b id="cartTotal">' + won(grandTotal()) + '</b></div>' +
+          '<div class="cart-foot-warn">품절 상품 ' + soldN + '건을 먼저 빼야 주문서를 복사할 수 있어요</div>' +
+          '<div class="cart-actions">' +
+            '<button class="btn btn-ghost btn-continue" type="button" data-close="cart">계속 쇼핑</button>' +
+            '<button class="btn btn-primary is-blocked" type="button" id="copyOrderBtn" aria-disabled="true">주문서 복사하기 (품절 제외 필요)</button>' +
+          '</div>'
+        : '<div class="cart-actions">' +
+            '<div class="cart-bar-total"><span>총 결제금액</span><b id="cartTotal">' + won(grandTotal()) + '</b></div>' +
+            '<button class="btn btn-ghost btn-continue" type="button" data-close="cart">계속 쇼핑</button>' +
+            '<button class="btn btn-primary" type="button" id="copyOrderBtn">주문서 복사하기</button>' +
+          '</div>');
   }
 
   function clearCart() {
@@ -2190,10 +2390,12 @@
 
   document.getElementById('cartBody').addEventListener('click', function (e) {
     if (e.target.closest('#clearCartBtn')) { clearCart(); return; }
+    if (e.target.closest('#removeSoldOutBtn')) { removeSoldOutItems(); return; }
     var qbtn = e.target.closest('[data-cart-qty]');
     var dbtn = e.target.closest('[data-cart-del]');
     if (qbtn) {
       var row = qbtn.closest('.cart-item');
+      if (row.classList.contains('is-sold')) return;
       setQty(parseInt(row.getAttribute('data-index'), 10), parseInt(qbtn.getAttribute('data-cart-qty'), 10));
       return;
     }
@@ -2281,6 +2483,12 @@
   }
 
   function copyOrder() {
+    /* 최종 방어선: 품절 상품이 남아 있으면 주문서를 복사하지 않아요 */
+    var copySoldN = cartSoldCount();
+    if (copySoldN > 0) {
+      toast('품절된 상품 ' + copySoldN + '건을 먼저 빼야 주문서를 복사할 수 있어요', 2600);
+      return;
+    }
     if (!cart.length) {
       toast('장바구니가 비어 있어요');
       return;
@@ -2659,6 +2867,11 @@
     renderCart();
     openModal('cart');
   });
+  var soldBannerBtn = document.getElementById('soldBannerBtn');
+  if (soldBannerBtn) soldBannerBtn.addEventListener('click', function () {
+    renderCart();
+    openModal('cart');
+  });
 
   /* ── 시작 ─────────────────────────────────────────────── */
   load();
@@ -2678,6 +2891,7 @@
     getCart: function () { return cart.slice(); },
     getDelivery: function () { return delivery; },
     subtotal: subtotal,
+    soldCount: cartSoldCount,
     shippingFee: shippingFee,
     total: grandTotal,
     buildOrderText: buildOrderText,
