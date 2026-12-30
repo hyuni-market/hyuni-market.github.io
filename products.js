@@ -204023,7 +204023,7 @@ window.HYEONMARKET_DATA = {
       brand: '퐁듀',
       name: '(세일) 체리샤베트블랑',
       itId: '9C1795565365',
-      releaseDate: '2026-12-19',
+      releaseDate: '2026-12-31',
       price: 14900,
       sale: true,
       categories: ['bebe'],
