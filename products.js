@@ -143352,7 +143352,7 @@ window.HYEONMARKET_DATA = {
       colorHex: { '핑크': '#e9a7b8', '네이비': '#2b3a5b', '차콜': '#40403f' },
       sizes: ['S', 'M', 'L', 'JS', 'JL', 'JXL'],
       sizeAdd: { 'JS': 4200, 'JL': 4200, 'JXL': 4200 },
-      soldOutOptions: { '네이비': ['JL'] },
+      soldOutOptions: { '네이비': ['JL', 'L', 'JS', 'JXL'], '차콜': ['JL', 'JXL'] },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/awor/022-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/awor/022-1.webp',
       detailImages: [
@@ -143382,7 +143382,7 @@ window.HYEONMARKET_DATA = {
       colorHex: { '오트밀': '#d6cbb8', '그레이': '#9a9a9a', '네이비': '#2b3a5b', '차콜': '#40403f', '검정': '#2f2b28' },
       sizes: ['S', 'M', 'L', 'XL', 'JS', 'JM', 'JL', 'JXL'],
       sizeAdd: { 'JS': 4200, 'JM': 4200, 'JL': 4200, 'JXL': 4200 },
-      soldOutOptions: { '오트밀': ['XL', 'JM', 'JL'], '그레이': ['JM'], '차콜': ['JL', 'JXL'], '검정': ['JS', 'JM', 'JL'] },
+      soldOutOptions: { '오트밀': ['XL', 'JM', 'JL'], '그레이': ['JM', 'JXL'], '차콜': ['JL', 'JXL'], '검정': ['JS', 'JM', 'JL'] },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/awor/023-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets/main/catalog/awor/023-1.webp',
       detailImages: [
