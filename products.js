@@ -46726,7 +46726,7 @@ window.HYEONMARKET_DATA = {
       colors: ['퍼플', '청록', '노랑'],
       colorHex: { '퍼플': '#9b7fbf', '노랑': '#e8c95a' },
       sizes: ['XS', 'S', 'M', 'L', 'XL'],
-      soldOutOptions: { '퍼플': ['XS', 'XL'], '청록': ['S', 'M'] },
+      soldOutOptions: { '퍼플': ['XS', 'XL'], '청록': ['XS', 'S', 'M'] },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/019-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/019-1.webp',
       detailImages: [
@@ -47432,6 +47432,7 @@ window.HYEONMARKET_DATA = {
       colors: ['브라운', '아이보리'],
       colorHex: { '브라운': '#7b5640', '아이보리': '#f5efe3' },
       sizes: ['FREE'],
+      soldOutOptions: { '아이보리': ['FREE'] },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/042-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-2/main/catalog/laraland/042-1.webp',
       detailImages: [
