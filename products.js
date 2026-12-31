@@ -245509,6 +245509,7 @@ window.HYEONMARKET_DATA = {
       releaseDate: '2026-12-14',
       sale: true,
       price: 9400,
+      soldOut: true,
       categories: ['unisex'],
       itemType: 'acc',
       subcat: 'hat',
