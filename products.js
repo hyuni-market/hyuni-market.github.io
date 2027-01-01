@@ -211792,9 +211792,10 @@ window.HYEONMARKET_DATA = {
       price: 13000,
       categories: ['bebe', 'unisex'],
       itemType: 'set',
-      colors: ['핑크물결', '레드눈꽃', '베이지눈꽃', '곰돌이', '토끼', '강아지', '크림베어'],
-      colorHex: { '핑크물결': '#e9b6c2', '레드눈꽃': '#b8555f', '베이지눈꽃': '#e4d6bd', '곰돌이': '#c9a276', '토끼': '#e7d9c8', '강아지': '#d9c6ae', '크림베어': '#efe2cd' },
+      colors: ['호피', '핑크물결', '레드눈꽃', '베이지눈꽃', '곰돌이', '토끼', '강아지', '크림베어'],
+      colorHex: { '호피': '#b08a5a', '핑크물결': '#e9b6c2', '레드눈꽃': '#b8555f', '베이지눈꽃': '#e4d6bd', '곰돌이': '#c9a276', '토끼': '#e7d9c8', '강아지': '#d9c6ae', '크림베어': '#efe2cd' },
       sizes: ['3', '5', '7', '9', '11'],
+      soldOutOptions: { '호피': ['3', '5', '7', '9', '11'] },
       thumb: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-9/main/catalog/aker/aker-003-t.webp',
       image: 'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-9/main/catalog/aker/aker-003-1.webp',
       detailImages: [
@@ -211807,7 +211808,7 @@ window.HYEONMARKET_DATA = {
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-9/main/catalog/aker/aker-003-7.webp',
         'https://raw.githubusercontent.com/hyuni-market/hyuni-assets-9/main/catalog/aker/aker-003-8.webp'
       ],
-      description: ['색상 · 핑크물결 / 레드눈꽃 / 베이지눈꽃 / 곰돌이 / 토끼 / 강아지 / 크림베어', '사이즈 · 3 / 5 / 7 / 9 / 11']
+      description: ['색상 · 호피 / 핑크물결 / 레드눈꽃 / 베이지눈꽃 / 곰돌이 / 토끼 / 강아지 / 크림베어', '사이즈 · 3 / 5 / 7 / 9 / 11']
     },
     {
       id: 'aker-004',
